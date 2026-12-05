@@ -1,0 +1,15 @@
+{
+  "schema": "enhancer.motifs.v1",
+  "patterns": {
+    "GATA1": "[AT]GATA[AG]",
+    "TAL1": "CAG[ACGT]TG",
+    "HNF4A": "AGGTCA",
+    "FOXA1": "TGTTT[AG]",
+    "IRF": "GAAA",
+    "NFKB1": "GGG[AG][ACGT][CT][CT]CC",
+    "SPI1": "GGAA",
+    "ETS": "[AC]GGAA",
+    "AP1": "TGA[CG]TCA"
+  },
+  "caveat": "Consensus proxies on both strands, not TF occupancy or a PWM."
+}

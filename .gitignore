@@ -1,0 +1,42 @@
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Root build and container scratch
+/build/
+/dist/
+/docker-scratch/
+/tmp/
+
+# Harbor run artifacts
+/jobs/
+/runs/
+/Dogmabench/
+
+# Private authoring/audit archives and local reference examples
+/authoring/
+/private_archive/
+/tbs_example/
+eval/task_fingerprints.private.json
+
+# Editor and runtime scratch
+.DS_Store
+*.swp
+*.swo
+*.log

@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+biopython==1.86
+openpyxl==3.1.5
+pytest==8.4.1
+pytest-json-ctrf==0.3.5

@@ -1,0 +1,16 @@
+variant_id	mutations	mutation_count	volume_delta	polar_delta	aromatic_delta
+Hyd_low1	D52N	1	3	0	0
+Hyd_low2	S91V	1	51	-1	0
+Hyd_low3	L95E	1	-28.3	1	0
+GPCR_TARGET_A	WT	0	0	0	0
+Hyd_high4	L95M	1	-3.8	0	0
+Hyd_high1	L48A	1	-78.1	0	0
+Hyd_high5	L95Q	1	-22.9	1	0
+Hyd_high10	L48A:S91T:L194M:I238Y:V239L:A243L	6	76.9	0	1
+Hyd_high8	L48A:L194M:I238Y:V239L:A243L	5	49.8	0	1
+Hyd_high2	D52N:N284D	2	0	0	0
+Hyd_high6	I238Y	1	26.9	0	1
+hydration_construct_07	L48A:S91T:L95M:L194M:I238Y:V239L:A243L	7	73.1	0	1
+Hyd_high3	S91T	1	27.1	0	0
+Hyd_high11	I16N:L48A:S91T:L95M:L194M:I238Y:V239L:A243L	8	20.5	1	1
+Hyd_high9	L48A:S91T:L95Q:L194M:I238Y:V239L:A243L	7	54	1	1

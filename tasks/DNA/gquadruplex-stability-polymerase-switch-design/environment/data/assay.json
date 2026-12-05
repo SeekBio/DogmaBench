@@ -1,0 +1,41 @@
+{
+  "schema": "g4.assay.v1",
+  "sequence_length": 240,
+  "bins": [
+    [
+      50,
+      90
+    ],
+    [
+      90,
+      130
+    ],
+    [
+      130,
+      170
+    ]
+  ],
+  "conditions": [
+    "K",
+    "KPDS"
+  ],
+  "units": "percent mismatches, length-weighted mean over completely observed bases",
+  "bg4": "HaCaT untreated RNase-treated common peak overlap, human only; fly has no chromatin labels",
+  "design": {
+    "pools": 8,
+    "select_per_pool": 3,
+    "gc_min": 0.25,
+    "gc_max": 0.8,
+    "max_homopolymer": 9,
+    "forbidden_core_motifs": [
+      "TATAAA",
+      "TATATA",
+      "CCAAT",
+      "ATTGG",
+      "CACGTG",
+      "GACGTC"
+    ],
+    "min_hamming": 18,
+    "basal_penalty": 1.5
+  }
+}

@@ -1,0 +1,7 @@
+# Local scientific taxonomy, separate from upstream reviewer assignment.
+# New capabilities require source-grounded curation before adding them here.
+[molecules]
+RNA = ["folding", "design", "binding", "analysis"]
+DNA = ["design", "regulation", "analysis", "interaction", "structure"]
+Protein = ["analysis", "structure", "design", "interaction"]
+crossmodal = ["design", "interaction", "localization", "regulation", "structure"]

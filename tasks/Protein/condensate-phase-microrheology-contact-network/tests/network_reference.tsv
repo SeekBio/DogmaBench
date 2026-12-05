@@ -1,0 +1,442 @@
+model_id	source_kind	scope	residue_pair	contact_count	stoichiometry_denominator	q_norm	pi_pi_contacts	cation_pi_contacts	electrostatic_contacts	backbone_hbond_proxy
+1	snapshot	inter	DD	0	3750	0	0	0	0	0
+1	snapshot	inter	DG	0	15000	0	0	0	0	0
+1	snapshot	inter	DP	15	7500	0.002	0	0	0	1
+1	snapshot	inter	DR	15	7500	0.002	0	0	15	0
+1	snapshot	inter	DS	11	15000	0.000733333333333	0	0	0	0
+1	snapshot	inter	DY	4	7500	0.000533333333333	0	0	0	0
+1	snapshot	inter	GG	0	15000	0	0	0	0	0
+1	snapshot	inter	GP	5	15000	0.000333333333333	0	0	0	0
+1	snapshot	inter	GR	21	15000	0.0014	0	0	0	0
+1	snapshot	inter	GS	12	30000	0.0004	0	0	0	1
+1	snapshot	inter	GY	36	15000	0.0024	0	0	0	0
+1	snapshot	inter	PP	0	3750	0	0	0	0	0
+1	snapshot	inter	PR	0	7500	0	0	0	0	0
+1	snapshot	inter	PS	11	15000	0.000733333333333	0	0	0	0
+1	snapshot	inter	PY	0	7500	0	0	0	0	0
+1	snapshot	inter	RR	26	3750	0.00693333333333	0	0	0	0
+1	snapshot	inter	RS	18	15000	0.0012	0	0	0	0
+1	snapshot	inter	RY	35	7500	0.00466666666667	0	35	0	0
+1	snapshot	inter	SS	15	15000	0.001	0	0	0	0
+1	snapshot	inter	SY	4	15000	0.000266666666667	0	0	0	0
+1	snapshot	inter	YY	9	3750	0.0024	9	0	0	0
+1	snapshot	intra	DD	26	2500	0.0104	0	0	0	0
+1	snapshot	intra	DG	159	5000	0.0318	0	0	0	0
+1	snapshot	intra	DP	53	2500	0.0212	0	0	0	0
+1	snapshot	intra	DR	371	2500	0.1484	0	0	371	1
+1	snapshot	intra	DS	260	5000	0.052	0	0	0	2
+1	snapshot	intra	DY	324	2500	0.1296	0	0	0	2
+1	snapshot	intra	GG	139	10000	0.0139	0	0	0	8
+1	snapshot	intra	GP	287	5000	0.0574	0	0	0	14
+1	snapshot	intra	GR	292	5000	0.0584	0	0	0	4
+1	snapshot	intra	GS	458	10000	0.0458	0	0	0	10
+1	snapshot	intra	GY	554	5000	0.1108	0	0	0	8
+1	snapshot	intra	PP	41	2500	0.0164	0	0	0	0
+1	snapshot	intra	PR	371	2500	0.1484	0	0	0	3
+1	snapshot	intra	PS	106	5000	0.0212	0	0	0	0
+1	snapshot	intra	PY	188	2500	0.0752	0	0	0	0
+1	snapshot	intra	RR	119	2500	0.0476	0	0	0	1
+1	snapshot	intra	RS	886	5000	0.1772	0	0	0	15
+1	snapshot	intra	RY	1033	2500	0.4132	0	1033	0	10
+1	snapshot	intra	SS	434	10000	0.0434	0	0	0	7
+1	snapshot	intra	SY	328	5000	0.0656	0	0	0	2
+1	snapshot	intra	YY	37	2500	0.0148	37	0	0	0
+2	snapshot	inter	GG	0	15000	0	0	0	0	0
+2	snapshot	inter	GN	0	15000	0	0	0	0	0
+2	snapshot	inter	GP	0	15000	0	0	0	0	0
+2	snapshot	inter	GR	0	15000	0	0	0	0	0
+2	snapshot	inter	GS	0	30000	0	0	0	0	0
+2	snapshot	inter	GY	1	15000	6.66666666667e-05	0	0	0	0
+2	snapshot	inter	NN	0	3750	0	0	0	0	0
+2	snapshot	inter	NP	0	7500	0	0	0	0	0
+2	snapshot	inter	NR	0	7500	0	0	0	0	0
+2	snapshot	inter	NS	0	15000	0	0	0	0	0
+2	snapshot	inter	NY	43	7500	0.00573333333333	0	0	0	0
+2	snapshot	inter	PP	0	3750	0	0	0	0	0
+2	snapshot	inter	PR	0	7500	0	0	0	0	0
+2	snapshot	inter	PS	0	15000	0	0	0	0	0
+2	snapshot	inter	PY	0	7500	0	0	0	0	0
+2	snapshot	inter	RR	0	3750	0	0	0	0	0
+2	snapshot	inter	RS	0	15000	0	0	0	0	0
+2	snapshot	inter	RY	0	7500	0	0	0	0	0
+2	snapshot	inter	SS	0	15000	0	0	0	0	0
+2	snapshot	inter	SY	6	15000	0.0004	0	0	0	0
+2	snapshot	inter	YY	0	3750	0	0	0	0	0
+2	snapshot	intra	GG	78	10000	0.0078	0	0	0	2
+2	snapshot	intra	GN	282	5000	0.0564	0	0	0	7
+2	snapshot	intra	GP	279	5000	0.0558	0	0	0	12
+2	snapshot	intra	GR	193	5000	0.0386	0	0	0	3
+2	snapshot	intra	GS	463	10000	0.0463	0	0	0	20
+2	snapshot	intra	GY	415	5000	0.083	0	0	0	7
+2	snapshot	intra	NN	122	2500	0.0488	0	0	0	1
+2	snapshot	intra	NP	143	2500	0.0572	0	0	0	1
+2	snapshot	intra	NR	232	2500	0.0928	0	0	0	2
+2	snapshot	intra	NS	317	5000	0.0634	0	0	0	5
+2	snapshot	intra	NY	612	2500	0.2448	0	0	0	3
+2	snapshot	intra	PP	12	2500	0.0048	0	0	0	0
+2	snapshot	intra	PR	256	2500	0.1024	0	0	0	1
+2	snapshot	intra	PS	117	5000	0.0234	0	0	0	1
+2	snapshot	intra	PY	256	2500	0.1024	0	0	0	1
+2	snapshot	intra	RR	69	2500	0.0276	0	0	0	0
+2	snapshot	intra	RS	515	5000	0.103	0	0	0	7
+2	snapshot	intra	RY	1342	2500	0.5368	0	1342	0	9
+2	snapshot	intra	SS	287	10000	0.0287	0	0	0	9
+2	snapshot	intra	SY	534	5000	0.1068	0	0	0	1
+2	snapshot	intra	YY	197	2500	0.0788	197	0	0	0
+3	snapshot	inter	DD	0	3750	0	0	0	0	0
+3	snapshot	inter	DG	0	15000	0	0	0	0	0
+3	snapshot	inter	DP	0	7500	0	0	0	0	0
+3	snapshot	inter	DQ	0	7500	0	0	0	0	0
+3	snapshot	inter	DS	0	15000	0	0	0	0	0
+3	snapshot	inter	DY	0	7500	0	0	0	0	0
+3	snapshot	inter	GG	0	15000	0	0	0	0	0
+3	snapshot	inter	GP	0	15000	0	0	0	0	0
+3	snapshot	inter	GQ	0	15000	0	0	0	0	0
+3	snapshot	inter	GS	0	30000	0	0	0	0	0
+3	snapshot	inter	GY	0	15000	0	0	0	0	0
+3	snapshot	inter	PP	0	3750	0	0	0	0	0
+3	snapshot	inter	PQ	0	7500	0	0	0	0	0
+3	snapshot	inter	PS	0	15000	0	0	0	0	0
+3	snapshot	inter	PY	0	7500	0	0	0	0	0
+3	snapshot	inter	QQ	0	3750	0	0	0	0	0
+3	snapshot	inter	QS	0	15000	0	0	0	0	0
+3	snapshot	inter	QY	0	7500	0	0	0	0	0
+3	snapshot	inter	SS	0	15000	0	0	0	0	0
+3	snapshot	inter	SY	0	15000	0	0	0	0	0
+3	snapshot	inter	YY	0	3750	0	0	0	0	0
+3	snapshot	intra	DD	33	2500	0.0132	0	0	0	0
+3	snapshot	intra	DG	171	5000	0.0342	0	0	0	3
+3	snapshot	intra	DP	93	2500	0.0372	0	0	0	0
+3	snapshot	intra	DQ	117	2500	0.0468	0	0	0	1
+3	snapshot	intra	DS	304	5000	0.0608	0	0	0	5
+3	snapshot	intra	DY	553	2500	0.2212	0	0	0	8
+3	snapshot	intra	GG	64	10000	0.0064	0	0	0	1
+3	snapshot	intra	GP	237	5000	0.0474	0	0	0	9
+3	snapshot	intra	GQ	130	5000	0.026	0	0	0	0
+3	snapshot	intra	GS	374	10000	0.0374	0	0	0	12
+3	snapshot	intra	GY	618	5000	0.1236	0	0	0	5
+3	snapshot	intra	PP	54	2500	0.0216	0	0	0	0
+3	snapshot	intra	PQ	245	2500	0.098	0	0	0	4
+3	snapshot	intra	PS	140	5000	0.028	0	0	0	0
+3	snapshot	intra	PY	603	2500	0.2412	0	0	0	3
+3	snapshot	intra	QQ	58	2500	0.0232	0	0	0	1
+3	snapshot	intra	QS	528	5000	0.1056	0	0	0	5
+3	snapshot	intra	QY	828	2500	0.3312	0	0	0	7
+3	snapshot	intra	SS	431	10000	0.0431	0	0	0	12
+3	snapshot	intra	SY	779	5000	0.1558	0	0	0	3
+3	snapshot	intra	YY	407	2500	0.1628	407	0	0	1
+4	snapshot	inter	FF	22	3750	0.00586666666667	22	0	0	0
+4	snapshot	inter	FG	12	15000	0.0008	0	0	0	0
+4	snapshot	inter	FN	27	7500	0.0036	0	0	0	0
+4	snapshot	inter	FP	17	7500	0.00226666666667	0	0	0	1
+4	snapshot	inter	FR	1	7500	0.000133333333333	0	1	0	0
+4	snapshot	inter	FS	10	15000	0.000666666666667	0	0	0	0
+4	snapshot	inter	GG	0	15000	0	0	0	0	0
+4	snapshot	inter	GN	11	15000	0.000733333333333	0	0	0	0
+4	snapshot	inter	GP	3	15000	0.0002	0	0	0	0
+4	snapshot	inter	GR	0	15000	0	0	0	0	0
+4	snapshot	inter	GS	8	30000	0.000266666666667	0	0	0	0
+4	snapshot	inter	NN	11	3750	0.00293333333333	0	0	0	0
+4	snapshot	inter	NP	11	7500	0.00146666666667	0	0	0	0
+4	snapshot	inter	NR	7	7500	0.000933333333333	0	0	0	0
+4	snapshot	inter	NS	34	15000	0.00226666666667	0	0	0	1
+4	snapshot	inter	PP	8	3750	0.00213333333333	0	0	0	0
+4	snapshot	inter	PR	0	7500	0	0	0	0	0
+4	snapshot	inter	PS	14	15000	0.000933333333333	0	0	0	1
+4	snapshot	inter	RR	0	3750	0	0	0	0	0
+4	snapshot	inter	RS	0	15000	0	0	0	0	0
+4	snapshot	inter	SS	2	15000	0.000133333333333	0	0	0	0
+4	snapshot	intra	FF	104	2500	0.0416	104	0	0	0
+4	snapshot	intra	FG	385	5000	0.077	0	0	0	11
+4	snapshot	intra	FN	382	2500	0.1528	0	0	0	0
+4	snapshot	intra	FP	83	2500	0.0332	0	0	0	0
+4	snapshot	intra	FR	957	2500	0.3828	0	957	0	17
+4	snapshot	intra	FS	219	5000	0.0438	0	0	0	1
+4	snapshot	intra	GG	62	10000	0.0062	0	0	0	2
+4	snapshot	intra	GN	307	5000	0.0614	0	0	0	9
+4	snapshot	intra	GP	255	5000	0.051	0	0	0	11
+4	snapshot	intra	GR	143	5000	0.0286	0	0	0	1
+4	snapshot	intra	GS	381	10000	0.0381	0	0	0	13
+4	snapshot	intra	NN	32	2500	0.0128	0	0	0	0
+4	snapshot	intra	NP	71	2500	0.0284	0	0	0	1
+4	snapshot	intra	NR	214	2500	0.0856	0	0	0	1
+4	snapshot	intra	NS	275	5000	0.055	0	0	0	3
+4	snapshot	intra	PP	62	2500	0.0248	0	0	0	0
+4	snapshot	intra	PR	341	2500	0.1364	0	0	0	0
+4	snapshot	intra	PS	79	5000	0.0158	0	0	0	1
+4	snapshot	intra	RR	93	2500	0.0372	0	0	0	1
+4	snapshot	intra	RS	589	5000	0.1178	0	0	0	10
+4	snapshot	intra	SS	401	10000	0.0401	0	0	0	9
+5	snapshot	inter	GG	0	15000	0	0	0	0	0
+5	snapshot	inter	GN	0	15000	0	0	0	0	0
+5	snapshot	inter	GP	0	15000	0	0	0	0	0
+5	snapshot	inter	GR	0	15000	0	0	0	0	0
+5	snapshot	inter	GS	0	30000	0	0	0	0	0
+5	snapshot	inter	GW	0	15000	0	0	0	0	0
+5	snapshot	inter	NN	0	3750	0	0	0	0	0
+5	snapshot	inter	NP	0	7500	0	0	0	0	0
+5	snapshot	inter	NR	0	7500	0	0	0	0	0
+5	snapshot	inter	NS	0	15000	0	0	0	0	0
+5	snapshot	inter	NW	0	7500	0	0	0	0	0
+5	snapshot	inter	PP	0	3750	0	0	0	0	0
+5	snapshot	inter	PR	0	7500	0	0	0	0	0
+5	snapshot	inter	PS	0	15000	0	0	0	0	0
+5	snapshot	inter	PW	0	7500	0	0	0	0	0
+5	snapshot	inter	RR	0	3750	0	0	0	0	0
+5	snapshot	inter	RS	0	15000	0	0	0	0	0
+5	snapshot	inter	RW	0	7500	0	0	0	0	0
+5	snapshot	inter	SS	0	15000	0	0	0	0	0
+5	snapshot	inter	SW	0	15000	0	0	0	0	0
+5	snapshot	inter	WW	0	3750	0	0	0	0	0
+5	snapshot	intra	GG	50	10000	0.005	0	0	0	1
+5	snapshot	intra	GN	193	5000	0.0386	0	0	0	5
+5	snapshot	intra	GP	259	5000	0.0518	0	0	0	13
+5	snapshot	intra	GR	172	5000	0.0344	0	0	0	1
+5	snapshot	intra	GS	345	10000	0.0345	0	0	0	11
+5	snapshot	intra	GW	610	5000	0.122	0	0	0	14
+5	snapshot	intra	NN	141	2500	0.0564	0	0	0	0
+5	snapshot	intra	NP	93	2500	0.0372	0	0	0	0
+5	snapshot	intra	NR	160	2500	0.064	0	0	0	1
+5	snapshot	intra	NS	260	5000	0.052	0	0	0	4
+5	snapshot	intra	NW	703	2500	0.2812	0	0	0	6
+5	snapshot	intra	PP	2	2500	0.0008	0	0	0	0
+5	snapshot	intra	PR	311	2500	0.1244	0	0	0	1
+5	snapshot	intra	PS	71	5000	0.0142	0	0	0	0
+5	snapshot	intra	PW	187	2500	0.0748	0	0	0	0
+5	snapshot	intra	RR	157	2500	0.0628	0	0	0	1
+5	snapshot	intra	RS	616	5000	0.1232	0	0	0	9
+5	snapshot	intra	RW	1560	2500	0.624	0	1560	0	20
+5	snapshot	intra	SS	413	10000	0.0413	0	0	0	15
+5	snapshot	intra	SW	420	5000	0.084	0	0	0	0
+5	snapshot	intra	WW	132	2500	0.0528	132	0	0	0
+WT_dense	native_average	pooled	GG	235.50551	2500	0.094202204				
+WT_dense	native_average	pooled	GR	350.446305	1250	0.280357044				
+WT_dense	native_average	pooled	DG	234.704697	1250	0.1877637576				
+WT_dense	native_average	pooled	GS	427.454688	2500	0.1709818752				
+WT_dense	native_average	pooled	GP	269.990027	1250	0.2159920216				
+WT_dense	native_average	pooled	GY	504.866992	1250	0.4038935936				
+WT_dense	native_average	pooled	RR	474.505366	625	0.7592085856				
+WT_dense	native_average	pooled	DR	580.906992	625	0.9294511872				
+WT_dense	native_average	pooled	RS	724.79785	1250	0.57983828				
+WT_dense	native_average	pooled	PR	379.568437	625	0.6073094992				
+WT_dense	native_average	pooled	RY	1009.029304	625	1.6144468864				
+WT_dense	native_average	pooled	DD	125.192448	625	0.2003079168				
+WT_dense	native_average	pooled	DS	343.237796	1250	0.2745902368				
+WT_dense	native_average	pooled	DP	145.488076	625	0.2327809216				
+WT_dense	native_average	pooled	DY	479.995266	625	0.7679924256				
+WT_dense	native_average	pooled	SS	685.736549	2500	0.2742946196				
+WT_dense	native_average	pooled	PS	204.562746	1250	0.1636501968				
+WT_dense	native_average	pooled	SY	605.567227	1250	0.4844537816				
+WT_dense	native_average	pooled	PP	120.110786	625	0.1921772576				
+WT_dense	native_average	pooled	PY	385.063071	625	0.6161009136				
+WT_dense	native_average	pooled	YY	634.192051	625	1.0147072816				
+WT_dilute	native_average	pooled	GG	46.417273	144	0.322342173611				
+WT_dilute	native_average	pooled	GR	49.283401	72	0.684491680556				
+WT_dilute	native_average	pooled	DG	31.003681	72	0.430606680556				
+WT_dilute	native_average	pooled	GS	88.982609	144	0.617934784722				
+WT_dilute	native_average	pooled	GP	45.709104	72	0.634848666667				
+WT_dilute	native_average	pooled	GY	86.328586	72	1.19900813889				
+WT_dilute	native_average	pooled	RR	46.274359	36	1.28539886111				
+WT_dilute	native_average	pooled	DR	46.371743	36	1.28810397222				
+WT_dilute	native_average	pooled	RS	134.476968	72	1.86773566667				
+WT_dilute	native_average	pooled	PR	55.418821	36	1.53941169444				
+WT_dilute	native_average	pooled	RY	182.830173	36	5.07861591667				
+WT_dilute	native_average	pooled	DD	8.71025	36	0.241951388889				
+WT_dilute	native_average	pooled	DS	41.521405	72	0.576686180556				
+WT_dilute	native_average	pooled	DP	13.228508	36	0.367458555556				
+WT_dilute	native_average	pooled	DY	51.023312	36	1.41731422222				
+WT_dilute	native_average	pooled	SS	145.424128	144	1.00988977778				
+WT_dilute	native_average	pooled	PS	18.179216	72	0.252489111111				
+WT_dilute	native_average	pooled	SY	82.975167	72	1.152432875				
+WT_dilute	native_average	pooled	PP	6.614494	36	0.183735944444				
+WT_dilute	native_average	pooled	PY	47.34747	36	1.3152075				
+WT_dilute	native_average	pooled	YY	73.938652	36	2.05385144444				
+N_dense	native_average	pooled	GG	152.07364	2500	0.060829456				
+N_dense	native_average	pooled	GR	217.895772	1250	0.1743166176				
+N_dense	native_average	pooled	GN	253.706269	1250	0.2029650152				
+N_dense	native_average	pooled	GS	348.836513	2500	0.1395346052				
+N_dense	native_average	pooled	GP	215.687335	1250	0.172549868				
+N_dense	native_average	pooled	GY	405.748871	1250	0.3245990968				
+N_dense	native_average	pooled	RR	262.451816	625	0.4199229056				
+N_dense	native_average	pooled	NR	269.64065	625	0.43142504				
+N_dense	native_average	pooled	RS	517.97084	1250	0.414376672				
+N_dense	native_average	pooled	PR	280.860289	625	0.4493764624				
+N_dense	native_average	pooled	RY	877.782963	625	1.4044527408				
+N_dense	native_average	pooled	NN	208.155556	625	0.3330488896				
+N_dense	native_average	pooled	NS	354.737398	1250	0.2837899184				
+N_dense	native_average	pooled	NP	150.368329	625	0.2405893264				
+N_dense	native_average	pooled	NY	479.242565	625	0.766788104				
+N_dense	native_average	pooled	SS	575.506269	2500	0.2302025076				
+N_dense	native_average	pooled	PS	165.701807	1250	0.1325614456				
+N_dense	native_average	pooled	SY	464.465565	1250	0.371572452				
+N_dense	native_average	pooled	PP	100.728672	625	0.1611658752				
+N_dense	native_average	pooled	PY	303.195556	625	0.4851128896				
+N_dense	native_average	pooled	YY	491.941283	625	0.7871060528				
+Q_dense	native_average	pooled	GG	200.44749	2500	0.080178996				
+Q_dense	native_average	pooled	GQ	251.726436	1250	0.2013811488				
+Q_dense	native_average	pooled	DG	204.824016	1250	0.1638592128				
+Q_dense	native_average	pooled	GS	381.625876	2500	0.1526503504				
+Q_dense	native_average	pooled	GP	243.953052	1250	0.1951624416				
+Q_dense	native_average	pooled	GY	463.822553	1250	0.3710580424				
+Q_dense	native_average	pooled	QQ	314.013109	625	0.5024209744				
+Q_dense	native_average	pooled	DQ	209.250108	625	0.3348001728				
+Q_dense	native_average	pooled	QS	479.598808	1250	0.3836790464				
+Q_dense	native_average	pooled	PQ	276.337143	625	0.4421394288				
+Q_dense	native_average	pooled	QY	746.985482	625	1.1951767712				
+Q_dense	native_average	pooled	DD	133.182232	625	0.2130915712				
+Q_dense	native_average	pooled	DS	289.039816	1250	0.2312318528				
+Q_dense	native_average	pooled	DP	119.294438	625	0.1908711008				
+Q_dense	native_average	pooled	DY	383.087631	625	0.6129402096				
+Q_dense	native_average	pooled	SS	617.895847	2500	0.2471583388				
+Q_dense	native_average	pooled	PS	192.383857	1250	0.1539070856				
+Q_dense	native_average	pooled	SY	554.27983	1250	0.443423864				
+Q_dense	native_average	pooled	PP	117.250343	625	0.1876005488				
+Q_dense	native_average	pooled	PY	391.850596	625	0.6269609536				
+Q_dense	native_average	pooled	YY	658.254352	625	1.0532069632				
+F_dense	native_average	pooled	GG	152.990063	2500	0.0611960252				
+F_dense	native_average	pooled	GR	206.829467	1250	0.1654635736				
+F_dense	native_average	pooled	GN	255.633911	1250	0.2045071288				
+F_dense	native_average	pooled	GS	361.068112	2500	0.1444272448				
+F_dense	native_average	pooled	GP	226.598717	1250	0.1812789736				
+F_dense	native_average	pooled	FG	298.365456	1250	0.2386923648				
+F_dense	native_average	pooled	RR	248.370732	625	0.3973931712				
+F_dense	native_average	pooled	NR	257.275303	625	0.4116404848				
+F_dense	native_average	pooled	RS	492.686323	1250	0.3941490584				
+F_dense	native_average	pooled	PR	281.949467	625	0.4511191472				
+F_dense	native_average	pooled	FR	676.38542	625	1.082216672				
+F_dense	native_average	pooled	NN	199.783089	625	0.3196529424				
+F_dense	native_average	pooled	NS	350.168546	1250	0.2801348368				
+F_dense	native_average	pooled	NP	143.110154	625	0.2289762464				
+F_dense	native_average	pooled	FN	375.410009	625	0.6006560144				
+F_dense	native_average	pooled	SS	619.246107	2500	0.2476984428				
+F_dense	native_average	pooled	PS	150.856766	1250	0.1206854128				
+F_dense	native_average	pooled	FS	307.777706	1250	0.2462221648				
+F_dense	native_average	pooled	PP	83.865763	625	0.1341852208				
+F_dense	native_average	pooled	FP	183.758537	625	0.2940136592				
+F_dense	native_average	pooled	FF	290.389991	625	0.4646239856				
+W_dense	native_average	pooled	GG	157.056663	2500	0.0628226652				
+W_dense	native_average	pooled	GR	207.157945	1250	0.165726356				
+W_dense	native_average	pooled	GN	272.59173	1250	0.218073384				
+W_dense	native_average	pooled	GS	378.544908	2500	0.1514179632				
+W_dense	native_average	pooled	GP	218.365457	1250	0.1746923656				
+W_dense	native_average	pooled	GW	495.977573	1250	0.3967820584				
+W_dense	native_average	pooled	RR	254.705923	625	0.4075294768				
+W_dense	native_average	pooled	NR	274.899549	625	0.4398392784				
+W_dense	native_average	pooled	RS	497.541224	1250	0.3980329792				
+W_dense	native_average	pooled	PR	282.768906	625	0.4524302496				
+W_dense	native_average	pooled	RW	1072.860925	625	1.71657748				
+W_dense	native_average	pooled	NN	212.078259	625	0.3393252144				
+W_dense	native_average	pooled	NS	385.071416	1250	0.3080571328				
+W_dense	native_average	pooled	NP	146.387902	625	0.2342206432				
+W_dense	native_average	pooled	NW	568.849819	625	0.9101597104				
+W_dense	native_average	pooled	SS	714.486566	2500	0.2857946264				
+W_dense	native_average	pooled	PS	158.024973	1250	0.1264199784				
+W_dense	native_average	pooled	SW	555.970874	1250	0.4447766992				
+W_dense	native_average	pooled	PP	95.085302	625	0.1521364832				
+W_dense	native_average	pooled	PW	359.246009	625	0.5747936144				
+W_dense	native_average	pooled	WW	640.679523	625	1.0250872368				
+WT_copy_d	native_average	pooled	GG	235.50551	2500	0.094202204				
+WT_copy_d	native_average	pooled	GR	350.446305	1250	0.280357044				
+WT_copy_d	native_average	pooled	DG	234.704697	1250	0.1877637576				
+WT_copy_d	native_average	pooled	GS	427.454688	2500	0.1709818752				
+WT_copy_d	native_average	pooled	GP	269.990027	1250	0.2159920216				
+WT_copy_d	native_average	pooled	GY	504.866992	1250	0.4038935936				
+WT_copy_d	native_average	pooled	RR	474.505366	625	0.7592085856				
+WT_copy_d	native_average	pooled	DR	580.906992	625	0.9294511872				
+WT_copy_d	native_average	pooled	RS	724.79785	1250	0.57983828				
+WT_copy_d	native_average	pooled	PR	379.568437	625	0.6073094992				
+WT_copy_d	native_average	pooled	RY	1009.029304	625	1.6144468864				
+WT_copy_d	native_average	pooled	DD	125.192448	625	0.2003079168				
+WT_copy_d	native_average	pooled	DS	343.237796	1250	0.2745902368				
+WT_copy_d	native_average	pooled	DP	145.488076	625	0.2327809216				
+WT_copy_d	native_average	pooled	DY	479.995266	625	0.7679924256				
+WT_copy_d	native_average	pooled	SS	685.736549	2500	0.2742946196				
+WT_copy_d	native_average	pooled	PS	204.562746	1250	0.1636501968				
+WT_copy_d	native_average	pooled	SY	605.567227	1250	0.4844537816				
+WT_copy_d	native_average	pooled	PP	120.110786	625	0.1921772576				
+WT_copy_d	native_average	pooled	PY	385.063071	625	0.6161009136				
+WT_copy_d	native_average	pooled	YY	634.192051	625	1.0147072816				
+WT_copy_13a	native_average	pooled	GG	235.50551	2500	0.094202204				
+WT_copy_13a	native_average	pooled	GR	350.446305	1250	0.280357044				
+WT_copy_13a	native_average	pooled	DG	234.704697	1250	0.1877637576				
+WT_copy_13a	native_average	pooled	GS	427.454688	2500	0.1709818752				
+WT_copy_13a	native_average	pooled	GP	269.990027	1250	0.2159920216				
+WT_copy_13a	native_average	pooled	GY	504.866992	1250	0.4038935936				
+WT_copy_13a	native_average	pooled	RR	474.505366	625	0.7592085856				
+WT_copy_13a	native_average	pooled	DR	580.906992	625	0.9294511872				
+WT_copy_13a	native_average	pooled	RS	724.79785	1250	0.57983828				
+WT_copy_13a	native_average	pooled	PR	379.568437	625	0.6073094992				
+WT_copy_13a	native_average	pooled	RY	1009.0293	625	1.61444688				
+WT_copy_13a	native_average	pooled	DD	125.192448	625	0.2003079168				
+WT_copy_13a	native_average	pooled	DS	343.237796	1250	0.2745902368				
+WT_copy_13a	native_average	pooled	DP	145.488076	625	0.2327809216				
+WT_copy_13a	native_average	pooled	DY	479.995266	625	0.7679924256				
+WT_copy_13a	native_average	pooled	SS	685.736549	2500	0.2742946196				
+WT_copy_13a	native_average	pooled	PS	204.562746	1250	0.1636501968				
+WT_copy_13a	native_average	pooled	SY	605.567227	1250	0.4844537816				
+WT_copy_13a	native_average	pooled	PP	120.110786	625	0.1921772576				
+WT_copy_13a	native_average	pooled	PY	385.063071	625	0.6161009136				
+WT_copy_13a	native_average	pooled	YY	634.192051	625	1.0147072816				
+WT_copy_13b	native_average	pooled	GG	235.50551	2500	0.094202204				
+WT_copy_13b	native_average	pooled	GR	350.446305	1250	0.280357044				
+WT_copy_13b	native_average	pooled	DG	234.704697	1250	0.1877637576				
+WT_copy_13b	native_average	pooled	GS	427.454688	2500	0.1709818752				
+WT_copy_13b	native_average	pooled	GP	269.990027	1250	0.2159920216				
+WT_copy_13b	native_average	pooled	GY	504.866992	1250	0.4038935936				
+WT_copy_13b	native_average	pooled	RR	474.505366	625	0.7592085856				
+WT_copy_13b	native_average	pooled	DR	580.906992	625	0.9294511872				
+WT_copy_13b	native_average	pooled	RS	724.79785	1250	0.57983828				
+WT_copy_13b	native_average	pooled	PR	379.568437	625	0.6073094992				
+WT_copy_13b	native_average	pooled	RY	1009.029304	625	1.6144468864				
+WT_copy_13b	native_average	pooled	DD	125.192448	625	0.2003079168				
+WT_copy_13b	native_average	pooled	DS	343.237796	1250	0.2745902368				
+WT_copy_13b	native_average	pooled	DP	145.488076	625	0.2327809216				
+WT_copy_13b	native_average	pooled	DY	479.995266	625	0.7679924256				
+WT_copy_13b	native_average	pooled	SS	685.736549	2500	0.2742946196				
+WT_copy_13b	native_average	pooled	PS	204.562746	1250	0.1636501968				
+WT_copy_13b	native_average	pooled	SY	605.567227	1250	0.4844537816				
+WT_copy_13b	native_average	pooled	PP	120.110786	625	0.1921772576				
+WT_copy_13b	native_average	pooled	PY	385.063071	625	0.6161009136				
+WT_copy_13b	native_average	pooled	YY	634.192051	625	1.0147072816				
+N_copy_15a	native_average	pooled	GG	152.07364	2500	0.060829456				
+N_copy_15a	native_average	pooled	GR	217.895772	1250	0.1743166176				
+N_copy_15a	native_average	pooled	GN	253.706269	1250	0.2029650152				
+N_copy_15a	native_average	pooled	GS	348.836513	2500	0.1395346052				
+N_copy_15a	native_average	pooled	GP	215.687335	1250	0.172549868				
+N_copy_15a	native_average	pooled	GY	405.748871	1250	0.3245990968				
+N_copy_15a	native_average	pooled	RR	262.451816	625	0.4199229056				
+N_copy_15a	native_average	pooled	NR	269.64065	625	0.43142504				
+N_copy_15a	native_average	pooled	RS	517.97084	1250	0.414376672				
+N_copy_15a	native_average	pooled	PR	280.860289	625	0.4493764624				
+N_copy_15a	native_average	pooled	RY	877.782963	625	1.4044527408				
+N_copy_15a	native_average	pooled	NN	208.155556	625	0.3330488896				
+N_copy_15a	native_average	pooled	NS	354.737398	1250	0.2837899184				
+N_copy_15a	native_average	pooled	NP	150.368329	625	0.2405893264				
+N_copy_15a	native_average	pooled	NY	479.242565	625	0.766788104				
+N_copy_15a	native_average	pooled	SS	575.506269	2500	0.2302025076				
+N_copy_15a	native_average	pooled	PS	165.701807	1250	0.1325614456				
+N_copy_15a	native_average	pooled	SY	464.465565	1250	0.371572452				
+N_copy_15a	native_average	pooled	PP	100.728672	625	0.1611658752				
+N_copy_15a	native_average	pooled	PY	303.195556	625	0.4851128896				
+N_copy_15a	native_average	pooled	YY	491.941283	625	0.7871060528				
+N_copy_15b	native_average	pooled	GG	152.07364	2500	0.060829456				
+N_copy_15b	native_average	pooled	GR	217.895772	1250	0.1743166176				
+N_copy_15b	native_average	pooled	GN	253.706269	1250	0.2029650152				
+N_copy_15b	native_average	pooled	GS	348.836513	2500	0.1395346052				
+N_copy_15b	native_average	pooled	GP	215.687335	1250	0.172549868				
+N_copy_15b	native_average	pooled	GY	405.748871	1250	0.3245990968				
+N_copy_15b	native_average	pooled	RR	262.451816	625	0.4199229056				
+N_copy_15b	native_average	pooled	NR	269.64065	625	0.43142504				
+N_copy_15b	native_average	pooled	RS	517.97084	1250	0.414376672				
+N_copy_15b	native_average	pooled	PR	280.860289	625	0.4493764624				
+N_copy_15b	native_average	pooled	RY	877.782963	625	1.4044527408				
+N_copy_15b	native_average	pooled	NN	208.155556	625	0.3330488896				
+N_copy_15b	native_average	pooled	NS	354.737398	1250	0.2837899184				
+N_copy_15b	native_average	pooled	NP	150.368329	625	0.2405893264				
+N_copy_15b	native_average	pooled	NY	479.242565	625	0.766788104				
+N_copy_15b	native_average	pooled	SS	575.506269	2500	0.2302025076				
+N_copy_15b	native_average	pooled	PS	165.701807	1250	0.1325614456				
+N_copy_15b	native_average	pooled	SY	464.465565	1250	0.371572452				
+N_copy_15b	native_average	pooled	PP	100.728672	625	0.1611658752				
+N_copy_15b	native_average	pooled	PY	303.195556	625	0.4851128896				
+N_copy_15b	native_average	pooled	YY	491.941283	625	0.7871060528				

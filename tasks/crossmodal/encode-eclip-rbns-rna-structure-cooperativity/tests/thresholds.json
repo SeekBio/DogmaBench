@@ -1,0 +1,12 @@
+{
+  "result_cont": 0.55,
+  "auroc": 0.85,
+  "ap_skill": 0.65,
+  "brier_skill": 0.35,
+  "sigma_ratio_low": 0.85,
+  "sigma_ratio_high": 1.15,
+  "coverage90": 0.85,
+  "coverage90_high": 0.95,
+  "occluded_specificity": 0.90,
+  "sigma_error_rank": 0.80
+}

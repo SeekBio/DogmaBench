@@ -1,0 +1,6 @@
+path	source_archive	source_member	numbering
+ligand_assets/active_ligand.fa.pdb	design_inputs_bundle	designs/HIGH1/active_ligand.fa.pdb	native_Rosetta_pose
+ligand_assets/inactive_ligand.fa.pdb	design_inputs_bundle	designs/HIGH1/inactive_ligand.fa.pdb	native_Rosetta_pose
+topology/STRUCTURE.span	design_inputs_bundle	designs/HIGH7/STRUCTURE.span	native_Rosetta_pose
+topology/active_des.hyfile	design_inputs_bundle	designs/HIGH7/active_des.hyfile	native_Rosetta_pose
+topology/inactive_des.hyfile	design_inputs_bundle	designs/HIGH7/inactive_des.hyfile	native_Rosetta_pose

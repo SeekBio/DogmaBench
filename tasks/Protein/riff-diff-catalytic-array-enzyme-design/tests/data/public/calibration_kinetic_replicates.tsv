@@ -1,0 +1,4 @@
+design_id	replicate	source_row_index	source_row	kcat_s_1	km_uM	kcat_raw	km_raw
+LYASE_13	2	46	13 repl. 2	5.2e-05	190	5.2E-05 ± 0.2E05	190 ± 20
+LYASE_17	2	47	17 repl. 2	6.5e-05	220	6.5E-05 ± 0.7E-05	220 ± 60
+LYASE_36	2	51	36 repl. 2	5.6e-05	210	5.6E-5 ± 0.1E-05	210 ± 10

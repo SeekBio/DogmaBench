@@ -1,0 +1,6 @@
+{
+  "tam_motif_5to3": "TTGAT",
+  "tam_strand_chain_id": "D",
+  "tam_strand_role": "non_target_strand",
+  "note": "5-nt motif recognized on the non-target DNA strand (chain D, ordered ascending by auth_seq_id)."
+}

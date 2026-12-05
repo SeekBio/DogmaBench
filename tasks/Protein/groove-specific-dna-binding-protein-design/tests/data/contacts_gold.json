@@ -1,0 +1,2102 @@
+{
+  "experimental_structures": [
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 3.1680631801042183,
+          "dna_atom": "OP1",
+          "dna_residue": "D:104::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "E:201::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.030861382188079,
+          "dna_atom": "C7",
+          "dna_residue": "D:105::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "E:203::ASN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.022812271020116,
+          "dna_atom": "C7",
+          "dna_residue": "B:113::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "E:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.8961639373016803,
+          "dna_atom": "C7",
+          "dna_residue": "D:105::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CZ",
+          "protein_residue": "E:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.9033587950676387,
+          "dna_atom": "O6",
+          "dna_residue": "D:106::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "E:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.0297113573347882,
+          "dna_atom": "N4",
+          "dna_residue": "D:107::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "E:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.940958797583932,
+          "dna_atom": "N7",
+          "dna_residue": "D:106::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "E:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.964294734376904,
+          "dna_atom": "C7",
+          "dna_residue": "D:103::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG1",
+          "protein_residue": "E:207::VAL",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.6348247541943195,
+          "dna_atom": "C7",
+          "dna_residue": "D:105::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG2",
+          "protein_residue": "E:207::VAL",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.812144126003666,
+          "dna_atom": "OP2",
+          "dna_residue": "D:103::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "E:208::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.18895925666526,
+          "dna_atom": "N4",
+          "dna_residue": "B:115::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "E:210::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.212914359760995,
+          "dna_atom": "O4",
+          "dna_residue": "D:105::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "E:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.12131440903861,
+          "dna_atom": "O6",
+          "dna_residue": "D:104::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "E:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.801561175280743,
+          "dna_atom": "O4",
+          "dna_residue": "D:105::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "E:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.9027624143223454,
+          "dna_atom": "C7",
+          "dna_residue": "D:103::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "E:211::GLU",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.065045314264807,
+          "dna_atom": "C7",
+          "dna_residue": "D:103::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "E:211::GLU",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.5745008617142697,
+          "dna_atom": "OP2",
+          "dna_residue": "B:113::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "E:221::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9224495134818635,
+          "dna_atom": "OP1",
+          "dna_residue": "C:4::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "F:201::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.037651951817162,
+          "dna_atom": "C7",
+          "dna_residue": "C:5::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "F:203::ASN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.079004406632661,
+          "dna_atom": "C7",
+          "dna_residue": "A:13::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "F:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.94292818304921,
+          "dna_atom": "C7",
+          "dna_residue": "C:5::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CZ",
+          "protein_residue": "F:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.971530046526294,
+          "dna_atom": "O6",
+          "dna_residue": "C:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "F:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1625103034471587,
+          "dna_atom": "N4",
+          "dna_residue": "C:7::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "F:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.028719121417084,
+          "dna_atom": "N7",
+          "dna_residue": "C:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "F:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.9396982769496813,
+          "dna_atom": "C7",
+          "dna_residue": "C:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG1",
+          "protein_residue": "F:207::VAL",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.5102558827753025,
+          "dna_atom": "C7",
+          "dna_residue": "C:5::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG2",
+          "protein_residue": "F:207::VAL",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.0326839495760605,
+          "dna_atom": "OP2",
+          "dna_residue": "C:3::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "F:208::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.356417539313059,
+          "dna_atom": "N4",
+          "dna_residue": "A:15::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "F:210::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.236190958950745,
+          "dna_atom": "O4",
+          "dna_residue": "C:5::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "F:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.159759348366517,
+          "dna_atom": "O6",
+          "dna_residue": "C:4::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "F:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.8661150660238746,
+          "dna_atom": "O4",
+          "dna_residue": "C:5::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "F:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.93243985720841,
+          "dna_atom": "C7",
+          "dna_residue": "C:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "F:211::GLU",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.104060706872383,
+          "dna_atom": "C7",
+          "dna_residue": "C:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "F:211::GLU",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.6339847960059357,
+          "dna_atom": "OP2",
+          "dna_residue": "A:13::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "F:221::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1969430733689577,
+          "dna_atom": "OP1",
+          "dna_residue": "D:108::DA",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "F:7::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.161877772760184,
+          "dna_atom": "C7",
+          "dna_residue": "B:105::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "G:203::ASN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.070115884899115,
+          "dna_atom": "C7",
+          "dna_residue": "D:113::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "G:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.9819533782809136,
+          "dna_atom": "C7",
+          "dna_residue": "B:105::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CZ",
+          "protein_residue": "G:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.8969671168956315,
+          "dna_atom": "O6",
+          "dna_residue": "B:106::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "G:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.0412202398401122,
+          "dna_atom": "N4",
+          "dna_residue": "B:107::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "G:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.273318917717112,
+          "dna_atom": "O6",
+          "dna_residue": "D:114::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "G:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9248797771174906,
+          "dna_atom": "N7",
+          "dna_residue": "B:106::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "G:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.6853295952756273,
+          "dna_atom": "C7",
+          "dna_residue": "B:105::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG2",
+          "protein_residue": "G:207::VAL",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.152309090410767,
+          "dna_atom": "O4",
+          "dna_residue": "B:105::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "G:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3515192226606487,
+          "dna_atom": "N4",
+          "dna_residue": "D:115::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "G:210::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.9580199970447083,
+          "dna_atom": "O4",
+          "dna_residue": "B:105::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "G:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.4483427280584826,
+          "dna_atom": "OP2",
+          "dna_residue": "D:113::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "G:221::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.9374379278980496,
+          "dna_atom": "C7",
+          "dna_residue": "C:13::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "H:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.9415487938617884,
+          "dna_atom": "C7",
+          "dna_residue": "A:5::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CZ",
+          "protein_residue": "H:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.84589624454662,
+          "dna_atom": "O6",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "H:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.0113658334550117,
+          "dna_atom": "N4",
+          "dna_residue": "A:7::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "H:206::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.4228848364632856,
+          "dna_atom": "O6",
+          "dna_residue": "C:14::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "H:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.044874925608494,
+          "dna_atom": "N7",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "H:206::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.611634600536079,
+          "dna_atom": "C7",
+          "dna_residue": "A:5::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG2",
+          "protein_residue": "H:207::VAL",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.147536596833792,
+          "dna_atom": "O4",
+          "dna_residue": "A:5::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "H:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3906945974364033,
+          "dna_atom": "N4",
+          "dna_residue": "C:15::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "H:210::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.839185257451757,
+          "dna_atom": "O4",
+          "dna_residue": "A:5::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "H:210::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.7067793204405595,
+          "dna_atom": "OP1",
+          "dna_residue": "C:14::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "H:219::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.4371474293264086,
+          "dna_atom": "OP2",
+          "dna_residue": "C:13::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "H:221::LYS",
+          "role_compatible": true
+        }
+      ],
+      "pdb_id": "s0b1cf6050110",
+      "source_sha256": "aa4666a3964f90b5e8873a21517988dbb413da04157bb1aedb1097aa8918c7b6"
+    },
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 2.764918658221555,
+          "dna_atom": "OP1",
+          "dna_residue": "A:8::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:103::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.2844576430221117,
+          "dna_atom": "OP2",
+          "dna_residue": "A:8::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:103::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.72890582969177,
+          "dna_atom": "OP1",
+          "dna_residue": "A:8::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:103::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9192769599013344,
+          "dna_atom": "OP1",
+          "dna_residue": "A:7::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:114::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.919743914447842,
+          "dna_atom": "N7",
+          "dna_residue": "A:10::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:118::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1414180884972467,
+          "dna_atom": "O4",
+          "dna_residue": "A:11::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:118::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.809831644194054,
+          "dna_atom": "O6",
+          "dna_residue": "A:10::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:118::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.576071497278448,
+          "dna_atom": "C7",
+          "dna_residue": "B:51::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:120::ASP",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.9050636917767556,
+          "dna_atom": "C7",
+          "dna_residue": "B:51::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:120::ASP",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.864083631547453,
+          "dna_atom": "O6",
+          "dna_residue": "A:8::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:124::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.4736979519111317,
+          "dna_atom": "N4",
+          "dna_residue": "A:9::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:124::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.4981900259394543,
+          "dna_atom": "N7",
+          "dna_residue": "A:7::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:124::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.6764433486376977,
+          "dna_atom": "N7",
+          "dna_residue": "A:8::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:124::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.347111532981988,
+          "dna_atom": "N7",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:146::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.7983045210466324,
+          "dna_atom": "N7",
+          "dna_residue": "A:7::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:146::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.7781338835691036,
+          "dna_atom": "O6",
+          "dna_residue": "A:7::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:146::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3943983367805157,
+          "dna_atom": "N4",
+          "dna_residue": "B:55::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:146::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.9852421010628203,
+          "dna_atom": "N4",
+          "dna_residue": "B:55::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OD2",
+          "protein_residue": "C:148::ASP",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.087710536335667,
+          "dna_atom": "C7",
+          "dna_residue": "A:5::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:149::HIS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.8618409281336348,
+          "dna_atom": "C7",
+          "dna_residue": "A:5::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CE1",
+          "protein_residue": "C:149::HIS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.7076176346664687,
+          "dna_atom": "C7",
+          "dna_residue": "A:5::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:149::HIS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.7009170757801915,
+          "dna_atom": "N7",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:149::HIS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.417594832485348,
+          "dna_atom": "O6",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:149::HIS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.5475627604521893,
+          "dna_atom": "OP2",
+          "dna_residue": "A:2::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:170::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.8998118351232622,
+          "dna_atom": "N7",
+          "dna_residue": "A:4::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:174::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.4415775658544674,
+          "dna_atom": "O4",
+          "dna_residue": "A:5::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:174::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.8803623293442544,
+          "dna_atom": "O6",
+          "dna_residue": "A:4::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:174::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.4627622261553537,
+          "dna_atom": "O4",
+          "dna_residue": "A:5::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:174::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.4748153545152967,
+          "dna_atom": "N6",
+          "dna_residue": "B:58::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:174::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.9139576195710304,
+          "dna_atom": "O6",
+          "dna_residue": "A:2::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:180::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.7134728500134404,
+          "dna_atom": "N7",
+          "dna_residue": "A:2::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:180::ARG",
+          "role_compatible": true
+        }
+      ],
+      "pdb_id": "s1cdd994ea567",
+      "source_sha256": "e9ca11ae09d5d013b8b5be92ab45f5bd5f59e88b94dc179eaa665b4dd6a8f67c"
+    },
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 4.106349751302692,
+          "dna_atom": "C7",
+          "dna_residue": "A:16::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:27::THR",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.070930221721361,
+          "dna_atom": "C7",
+          "dna_residue": "A:16::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG2",
+          "protein_residue": "C:27::THR",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.7211954746890767,
+          "dna_atom": "C7",
+          "dna_residue": "B:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "C:28::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.116241638292991,
+          "dna_atom": "C7",
+          "dna_residue": "B:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:28::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.243451410136528,
+          "dna_atom": "N7",
+          "dna_residue": "B:4::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:28::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.018006292128055,
+          "dna_atom": "C7",
+          "dna_residue": "A:16::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:29::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.9127206275042075,
+          "dna_atom": "C7",
+          "dna_residue": "A:16::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "C:29::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.2280012378660228,
+          "dna_atom": "N7",
+          "dna_residue": "A:17::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:29::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.3699743573114973,
+          "dna_atom": "O6",
+          "dna_residue": "A:17::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:29::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3119155572697916,
+          "dna_atom": "O4",
+          "dna_residue": "A:18::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:29::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.729729328616673,
+          "dna_atom": "C7",
+          "dna_residue": "A:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "C:33::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.8214922910037448,
+          "dna_atom": "O4",
+          "dna_residue": "A:15::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:33::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.364561621599024,
+          "dna_atom": "OP1",
+          "dna_residue": "A:12::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:40::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.4650490614407765,
+          "dna_atom": "OP1",
+          "dna_residue": "A:4::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "D:10::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.13007401006841,
+          "dna_atom": "OP1",
+          "dna_residue": "A:4::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "D:10::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.130824604269246,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "D:27::THR",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.6056979841824255,
+          "dna_atom": "C7",
+          "dna_residue": "A:4::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "D:28::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.141196691064493,
+          "dna_atom": "C7",
+          "dna_residue": "A:4::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "D:28::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.695802554109908,
+          "dna_atom": "N6",
+          "dna_residue": "A:5::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OE1",
+          "protein_residue": "D:28::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1531083061549303,
+          "dna_atom": "N7",
+          "dna_residue": "A:5::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OE1",
+          "protein_residue": "D:28::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.9784418165509785,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "D:29::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.5529678774922675,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "D:29::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.094897712582161,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "D:29::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.3276557118531955,
+          "dna_atom": "N7",
+          "dna_residue": "B:16::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "D:29::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.515677713418972,
+          "dna_atom": "O6",
+          "dna_residue": "B:16::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "D:29::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.7548519983440647,
+          "dna_atom": "OP1",
+          "dna_residue": "A:13::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "D:43::ARG",
+          "role_compatible": true
+        }
+      ],
+      "pdb_id": "s2cefbbfd8b32",
+      "source_sha256": "08a056271d4055613d16cf052e381195b6bfd69e9eeb2ef0160850d431eb242e"
+    },
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 3.229715968667735,
+          "dna_atom": "OP1",
+          "dna_residue": "A:2::DC",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:400::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.877351975400264,
+          "dna_atom": "C7",
+          "dna_residue": "B:6::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "C:402::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.131406165104779,
+          "dna_atom": "C7",
+          "dna_residue": "B:6::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:402::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.011416999276745,
+          "dna_atom": "N7",
+          "dna_residue": "B:7::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:402::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9648987942570453,
+          "dna_atom": "N6",
+          "dna_residue": "B:7::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OE1",
+          "protein_residue": "C:402::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.106251874082257,
+          "dna_atom": "C7",
+          "dna_residue": "B:8::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CA",
+          "protein_residue": "C:403::GLY",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.15712037479632,
+          "dna_atom": "C7",
+          "dna_residue": "A:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CA",
+          "protein_residue": "C:404::LEU",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.958032290802478,
+          "dna_atom": "C7",
+          "dna_residue": "A:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:404::LEU",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.8735514820550834,
+          "dna_atom": "C7",
+          "dna_residue": "B:8::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:406::SER",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.6226259740519042,
+          "dna_atom": "C7",
+          "dna_residue": "B:9::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "C:407::GLU",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.074657853923333,
+          "dna_atom": "C7",
+          "dna_residue": "B:8::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:407::GLU",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.758452685912576,
+          "dna_atom": "C7",
+          "dna_residue": "B:9::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:407::GLU",
+          "role_compatible": false
+        }
+      ],
+      "pdb_id": "s558bd221471c",
+      "source_sha256": "0b914272f80dbcb0b61520f299e08034afa29b2a1b46ff3061b6c43702774272"
+    },
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 2.72540157092229,
+          "dna_atom": "OP1",
+          "dna_residue": "B:14::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:49::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.194512974404349,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "C",
+          "protein_residue": "C:58::LYS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.7426535429428425,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CA",
+          "protein_residue": "C:58::LYS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.6321278796328365,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:58::LYS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.7500091126821276,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:58::LYS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.951508034894947,
+          "dna_atom": "OP2",
+          "dna_residue": "B:15::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:58::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.6184633732475975,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:61::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.8372222768089697,
+          "dna_atom": "C7",
+          "dna_residue": "B:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:61::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.1877162398259435,
+          "dna_atom": "N7",
+          "dna_residue": "A:5::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:61::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.871198214506479,
+          "dna_atom": "O6",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:61::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9909494053430543,
+          "dna_atom": "N7",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:61::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.093464445490926,
+          "dna_atom": "C7",
+          "dna_residue": "B:14::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CA",
+          "protein_residue": "C:62::ALA",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.8716954496185685,
+          "dna_atom": "N7",
+          "dna_residue": "A:5::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:64::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.976869861493422,
+          "dna_atom": "O6",
+          "dna_residue": "A:5::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:64::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.7261961078060115,
+          "dna_atom": "C7",
+          "dna_residue": "B:14::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD2",
+          "protein_residue": "C:65::TYR",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.7379458695111807,
+          "dna_atom": "C7",
+          "dna_residue": "B:14::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CE2",
+          "protein_residue": "C:65::TYR",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.027955572344608,
+          "dna_atom": "N6",
+          "dna_residue": "A:7::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OH",
+          "protein_residue": "C:65::TYR",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.4891903593521056,
+          "dna_atom": "N6",
+          "dna_residue": "A:8::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OH",
+          "protein_residue": "C:65::TYR",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3941685870318925,
+          "dna_atom": "OP2",
+          "dna_residue": "B:12::DA",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:69::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3226644977024797,
+          "dna_atom": "OP1",
+          "dna_residue": "A:3::DC",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:74::LYS",
+          "role_compatible": true
+        }
+      ],
+      "pdb_id": "s682f79911404",
+      "source_sha256": "0db4cb5f2cc8263bedc154a459331cb2c5324a67278faa6f5e5b588dee56b810"
+    },
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 2.944830432316106,
+          "dna_atom": "OP1",
+          "dna_residue": "A:4::DA",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:19::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.8956340266074787,
+          "dna_atom": "C7",
+          "dna_residue": "A:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "C:44::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.031632940373709,
+          "dna_atom": "C7",
+          "dna_residue": "A:3::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:44::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.319661045848522,
+          "dna_atom": "N7",
+          "dna_residue": "A:4::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "C:44::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1240419832957005,
+          "dna_atom": "N6",
+          "dna_residue": "A:4::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OE1",
+          "protein_residue": "C:44::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.6626361963653586,
+          "dna_atom": "C7",
+          "dna_residue": "B:35::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "C",
+          "protein_residue": "C:45::SER",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.5194396377818964,
+          "dna_atom": "C7",
+          "dna_residue": "B:35::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:45::SER",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.0408449425771695,
+          "dna_atom": "N4",
+          "dna_residue": "A:5::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "C:45::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.5959001268842936,
+          "dna_atom": "O6",
+          "dna_residue": "B:36::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "C:45::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9886236730901485,
+          "dna_atom": "O6",
+          "dna_residue": "B:37::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "C:45::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.539164909975578,
+          "dna_atom": "C7",
+          "dna_residue": "B:35::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CA",
+          "protein_residue": "C:46::GLY",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.0583055993778374,
+          "dna_atom": "N7",
+          "dna_residue": "B:34::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "ND2",
+          "protein_residue": "C:55::ASN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.6399976633791606,
+          "dna_atom": "OP1",
+          "dna_residue": "B:24::DA",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:19::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3038457347538674,
+          "dna_atom": "OP1",
+          "dna_residue": "B:23::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:26::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.739354970639106,
+          "dna_atom": "C7",
+          "dna_residue": "B:23::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "D:34::GLU",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.5741062323440804,
+          "dna_atom": "O6",
+          "dna_residue": "A:11::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:3::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9889411287563417,
+          "dna_atom": "O6",
+          "dna_residue": "B:30::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:3::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.145583819142652,
+          "dna_atom": "N4",
+          "dna_residue": "A:12::DC",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "O",
+          "protein_residue": "D:3::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.72698349492864,
+          "dna_atom": "C7",
+          "dna_residue": "B:23::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "D:44::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.0807835750270804,
+          "dna_atom": "C7",
+          "dna_residue": "B:23::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "D:44::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.9052851122671153,
+          "dna_atom": "N7",
+          "dna_residue": "B:24::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE2",
+          "protein_residue": "D:44::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.941431932856883,
+          "dna_atom": "N6",
+          "dna_residue": "B:24::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OE1",
+          "protein_residue": "D:44::GLN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.038710735934959,
+          "dna_atom": "C7",
+          "dna_residue": "A:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "C",
+          "protein_residue": "D:45::SER",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.1775593140009946,
+          "dna_atom": "N7",
+          "dna_residue": "A:16::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "D:45::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.88272819573243,
+          "dna_atom": "O6",
+          "dna_residue": "A:16::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "D:45::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.7333344541227698,
+          "dna_atom": "C7",
+          "dna_residue": "A:15::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CA",
+          "protein_residue": "D:46::GLY",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 4.148894865833645,
+          "dna_atom": "C7",
+          "dna_residue": "B:25::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "C",
+          "protein_residue": "D:48::GLY",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.333475279697446,
+          "dna_atom": "N7",
+          "dna_residue": "A:13::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:4::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.798711638383845,
+          "dna_atom": "O6",
+          "dna_residue": "A:13::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:4::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.418905997218163,
+          "dna_atom": "N7",
+          "dna_residue": "A:14::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:4::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9005224578119577,
+          "dna_atom": "O6",
+          "dna_residue": "A:14::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:4::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9075524526922987,
+          "dna_atom": "N7",
+          "dna_residue": "A:14::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "ND2",
+          "protein_residue": "D:55::ASN",
+          "role_compatible": true
+        }
+      ],
+      "pdb_id": "s98f99925baa3",
+      "source_sha256": "5a2ca344efe6c175ae166bd6cfcaa7bb7c5a04df9c00ed6cd7bf8969a6973f6e"
+    },
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 2.776339769772632,
+          "dna_atom": "OP1",
+          "dna_residue": "B:5::DA",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:295::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.9693717229525234,
+          "dna_atom": "C7",
+          "dna_residue": "B:6::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CA",
+          "protein_residue": "C:304::LYS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.8456204862801835,
+          "dna_atom": "C7",
+          "dna_residue": "B:6::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:304::LYS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.905585602629579,
+          "dna_atom": "C7",
+          "dna_residue": "B:6::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:304::LYS",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.7669982151609522,
+          "dna_atom": "OP2",
+          "dna_residue": "B:6::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:304::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.8359083664755262,
+          "dna_atom": "C7",
+          "dna_residue": "B:6::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:307::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.8030390900416,
+          "dna_atom": "C7",
+          "dna_residue": "B:6::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:307::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.2844855840437686,
+          "dna_atom": "N7",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:307::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.7226984611376803,
+          "dna_atom": "O6",
+          "dna_residue": "A:7::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:307::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9382832593792463,
+          "dna_atom": "N7",
+          "dna_residue": "A:7::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:307::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1888849463090443,
+          "dna_atom": "N7",
+          "dna_residue": "A:5::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:310::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.027344439341398,
+          "dna_atom": "N7",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "C:310::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3920997289124086,
+          "dna_atom": "N7",
+          "dna_residue": "A:5::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:310::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.0927417568506606,
+          "dna_atom": "O6",
+          "dna_residue": "A:6::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:310::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.893638065091094,
+          "dna_atom": "OP1",
+          "dna_residue": "A:4::DC",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "C:320::LYS",
+          "role_compatible": true
+        }
+      ],
+      "pdb_id": "sae8160c58025",
+      "source_sha256": "96559aed793ccb4a36663700f94b9c1aa321e440b4d39b0afe14684d75e8a8f6"
+    },
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 3.0610758712522257,
+          "dna_atom": "OP1",
+          "dna_residue": "C:74::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "B:20::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.4828271643721678,
+          "dna_atom": "OP2",
+          "dna_residue": "C:74::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "B:20::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3593919912941415,
+          "dna_atom": "OP1",
+          "dna_residue": "C:74::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "B:20::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.3327468634401667,
+          "dna_atom": "C7",
+          "dna_residue": "C:74::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "B:38::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.065294973231521,
+          "dna_atom": "N7",
+          "dna_residue": "C:75::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "B:38::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.301421675543546,
+          "dna_atom": "O6",
+          "dna_residue": "C:75::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "B:38::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.904969574403837,
+          "dna_atom": "N6",
+          "dna_residue": "C:76::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "B:38::ARG",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 2.9297320214007976,
+          "dna_atom": "N6",
+          "dna_residue": "C:76::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "B:39::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.242533817098836,
+          "dna_atom": "N7",
+          "dna_residue": "D:83::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "B:39::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1626857713955494,
+          "dna_atom": "O6",
+          "dna_residue": "D:83::DG",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "B:39::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.448999974822164,
+          "dna_atom": "O4",
+          "dna_residue": "D:84::DT",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OG",
+          "protein_residue": "B:39::SER",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1335431565576783,
+          "dna_atom": "OP2",
+          "dna_residue": "D:81::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NE",
+          "protein_residue": "B:49::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.4682120598353072,
+          "dna_atom": "OP2",
+          "dna_residue": "D:81::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "B:49::ARG",
+          "role_compatible": true
+        }
+      ],
+      "pdb_id": "scfaec7096bc8",
+      "source_sha256": "afd8f8c9a64eb3214110491faea7c37ed01c61e420b7f64128a3e566e03b28be"
+    },
+    {
+      "contacts": [
+        {
+          "distance_angstrom": 2.9571805027720215,
+          "dna_atom": "OP1",
+          "dna_residue": "B:26::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "C:31::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.2027498102327594,
+          "dna_atom": "OP2",
+          "dna_residue": "B:26::DG",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:31::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.133747843849036,
+          "dna_atom": "C7",
+          "dna_residue": "A:14::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CB",
+          "protein_residue": "C:47::ILE",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 4.083672138595396,
+          "dna_atom": "C7",
+          "dna_residue": "A:14::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG1",
+          "protein_residue": "C:47::ILE",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9374534926445706,
+          "dna_atom": "C7",
+          "dna_residue": "A:14::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG2",
+          "protein_residue": "C:47::ILE",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.7366935815281077,
+          "dna_atom": "C7",
+          "dna_residue": "B:28::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "C:50::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.585720002226044,
+          "dna_atom": "C7",
+          "dna_residue": "B:28::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "C:50::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.434942522323402,
+          "dna_atom": "N7",
+          "dna_residue": "A:13::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "ND2",
+          "protein_residue": "C:51::ASN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.1395085967489957,
+          "dna_atom": "N6",
+          "dna_residue": "A:13::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OD1",
+          "protein_residue": "C:51::ASN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.6616434389855184,
+          "dna_atom": "OP2",
+          "dna_residue": "B:28::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "C:53::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.4457855279801133,
+          "dna_atom": "OP1",
+          "dna_residue": "A:17::DC",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH1",
+          "protein_residue": "D:31::ARG",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.177448943858049,
+          "dna_atom": "OP2",
+          "dna_residue": "A:18::DC",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NZ",
+          "protein_residue": "D:46::LYS",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.980590907485366,
+          "dna_atom": "C7",
+          "dna_residue": "B:23::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD1",
+          "protein_residue": "D:47::ILE",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.5413363911826905,
+          "dna_atom": "C7",
+          "dna_residue": "B:23::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG2",
+          "protein_residue": "D:47::ILE",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.525762031895784,
+          "dna_atom": "C7",
+          "dna_residue": "A:19::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CD",
+          "protein_residue": "D:50::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.9321777478007927,
+          "dna_atom": "C7",
+          "dna_residue": "A:19::DT",
+          "kind": "thymine_methyl_carbon_contact",
+          "protein_atom": "CG",
+          "protein_residue": "D:50::GLN",
+          "role_compatible": false
+        },
+        {
+          "distance_angstrom": 3.0065403105544166,
+          "dna_atom": "N7",
+          "dna_residue": "B:22::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "ND2",
+          "protein_residue": "D:51::ASN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 3.124483500906912,
+          "dna_atom": "N6",
+          "dna_residue": "B:22::DA",
+          "kind": "major_groove_polar_distance_candidate",
+          "protein_atom": "OD1",
+          "protein_residue": "D:51::ASN",
+          "role_compatible": true
+        },
+        {
+          "distance_angstrom": 2.9409302518977367,
+          "dna_atom": "OP2",
+          "dna_residue": "A:19::DT",
+          "kind": "cation_phosphate_distance_candidate",
+          "protein_atom": "NH2",
+          "protein_residue": "D:53::ARG",
+          "role_compatible": true
+        }
+      ],
+      "pdb_id": "sfb6b2cc19252",
+      "source_sha256": "6acb5cdcd766eb6f93ba727605bd02dd5619be09941b66439811f273e9df4c38"
+    }
+  ],
+  "independent_method": "CPU cKDTree, float64 direct norm; no solution imports"
+}

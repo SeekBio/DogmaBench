@@ -1,0 +1,7 @@
+{
+  "assay.json": "b59eb11daaa2de6a40827137e170efccb910a26fe83db664721503ced82e7e11",
+  "calibration.tsv": "e00672e491828db0f4de1123a061ddbbea454e3fd98d52018e3e871d323aa6b9",
+  "candidates.tsv": "5d5f93d3e18385328a077030411965f9eaed1f657806d690ef3dc4fa31ce08e9",
+  "queries.tsv": "f92e3657c0ca926dee35f92f6f7884a04abc8e02a1a9a34c21878b15ff310631",
+  "output_schema.json": "b1ed00d9a42e6824a82f0532cbc98844bdb5433f9e184c823fa154ba39c11612"
+}

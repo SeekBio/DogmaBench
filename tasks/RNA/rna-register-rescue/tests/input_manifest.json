@@ -1,0 +1,14 @@
+{
+  "calibration_panel.json": {
+    "bytes": 1051311,
+    "sha256": "5dd992e5065a84bc4c96aaf1a8d48a9955520bc557321d1102d870cb3edee17b"
+  },
+  "evaluation_panel.json": {
+    "bytes": 15457324,
+    "sha256": "5c4a717f3012c5a9e6bd2368d4ef870d8bf24d201c20451c87fb2a4a7857d25b"
+  },
+  "output_schema.json": {
+    "bytes": 8615,
+    "sha256": "f944a9d76874b344f752b8b5da8b340a60c0e4f661e0c8e830d55593ca38f998"
+  }
+}

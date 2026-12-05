@@ -1,0 +1,6 @@
+{
+  "status": "OOF_calibrated",
+  "joint_rank": 0.28,
+  "continuous_null": 0.0,
+  "calibration_partition": "training nested group OOF; no held-out labels"
+}

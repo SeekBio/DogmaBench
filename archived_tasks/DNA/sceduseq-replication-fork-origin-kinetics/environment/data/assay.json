@@ -1,0 +1,24 @@
+{
+  "schema": "dna04.assay.v1",
+  "distance_bin_kb": 5,
+  "distance_bins": 80,
+  "pulse_minutes": 15,
+  "center_gap_minutes": 75,
+  "window_kb": 1000,
+  "s_phase_minutes": 480,
+  "coordinate_system": "GRCh38, zero-based half-open",
+  "conditions": [
+    "WT",
+    "DRB",
+    "CAF_control",
+    "CAF_depleted"
+  ],
+  "nascent_rna_cells": 180,
+  "kinetic_model": {
+    "late_time_min": 420,
+    "origin_boost_per_kb_min": 1e-06,
+    "pause_relief_fraction": 0.3,
+    "initiation_zone_kb": 30
+  },
+  "estimand": "uncorrected apparent domain-average interpulse velocity; effective initiation hazard is model-based"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "dna02.assay.v1",
+  "helical_repeat_bp": 10.4,
+  "tethers": [
+    26,
+    29,
+    31
+  ],
+  "amplitude_factors": [
+    1,
+    1.2195121951219512,
+    1.4285714285714286
+  ],
+  "window_bp": 50,
+  "design_window_step": 7,
+  "units": "natural-log relative enrichment; barrier proxies in relative kBT",
+  "seed": 110216
+}

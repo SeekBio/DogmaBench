@@ -1,0 +1,96 @@
+ATOM      1  N   HIS A   2       8.010  -0.193  -0.257  1.00  0.00           N  
+ATOM      2  C   HIS A   2       8.284   0.484   0.996  1.00  0.00           C  
+ATOM      3  C   HIS A   2       9.619   1.217   0.941  1.00  0.00           C  
+ATOM      4  O   HIS A   2       9.889   2.143   1.676  1.00  0.00           O  
+ATOM      5  CB  HIS A   2       8.266  -0.524   2.154  1.00  0.00           C  
+ATOM      6  CG  HIS A   2       6.912  -1.144   2.274  1.00  0.00           C  
+ATOM      7  CD2 HIS A   2       5.732  -0.858   1.629  1.00  0.00           C  
+ATOM      8  ND1 HIS A   2       6.609  -2.185   3.133  1.00  0.00           N  
+ATOM      9  CE1 HIS A   2       5.294  -2.491   3.003  1.00  0.00           C  
+ATOM     10  NE2 HIS A   2       4.754  -1.707   2.087  1.00  0.00           N  
+ATOM     11  CB  TRP A   3      -4.948   2.512   0.548  1.00  0.00           C  
+ATOM     12  CG  TRP A   3      -3.653   2.965   1.121  1.00  0.00           C  
+ATOM     13  CD1 TRP A   3      -2.731   3.788   0.524  1.00  0.00           C  
+ATOM     14  CD2 TRP A   3      -3.112   2.626   2.398  1.00  0.00           C  
+ATOM     15  CE2 TRP A   3      -1.864   3.291   2.507  1.00  0.00           C  
+ATOM     16  CE3 TRP A   3      -3.551   1.822   3.452  1.00  0.00           C  
+ATOM     17  NE1 TRP A   3      -1.661   3.983   1.346  1.00  0.00           N  
+ATOM     18  CZ2 TRP A   3      -1.072   3.175   3.639  1.00  0.00           C  
+ATOM     19  CZ3 TRP A   3      -2.759   1.710   4.572  1.00  0.00           C  
+ATOM     20  CH2 TRP A   3      -1.535   2.376   4.666  1.00  0.00           C  
+ATOM     21  C   ARG A   4      -5.841  -2.233   4.529  1.00  0.00           C  
+ATOM     22  C   ARG A   4      -4.838  -3.355   4.267  1.00  0.00           C  
+ATOM     23  C   ARG A   4      -4.142  -3.777   5.564  1.00  0.00           C  
+ATOM     24  NE  ARG A   4      -3.114  -4.801   5.366  1.00  0.00           N  
+ATOM     25  CZ  ARG A   4      -1.917  -4.568   4.824  1.00  0.00           C  
+ATOM     26  NH1 ARG A   4      -1.099  -5.572   4.502  1.00  0.00           N1+
+ATOM     27  NH2 ARG A   4      -1.513  -3.312   4.570  1.00  0.00           N  
+ATOM     28  CG  GLU A   6       8.520  -5.127   6.812  1.00  0.00           C  
+ATOM     29  CD  GLU A   6       7.797  -4.440   5.685  1.00  0.00           C  
+ATOM     30  OE1 GLU A   6       8.439  -3.634   5.020  1.00  0.00           O  
+ATOM     31  OE2 GLU A   6       6.614  -4.723   5.525  1.00  0.00           O1-
+TER   
+HETATM   32  C1  CHO Z   1       1.584  -3.435   2.736  1.00  0.00           C  
+HETATM   33  O1  CHO Z   1       1.108  -4.102   3.711  1.00  0.00           O  
+HETATM   34  C2  CHO Z   1       1.444  -3.976   1.329  1.00  0.00           C  
+HETATM   35  C3  CHO Z   1       1.346  -2.846   0.300  1.00  0.00           C  
+HETATM   36  C4  CHO Z   1       2.524  -1.871   0.426  1.00  0.00           C  
+HETATM   37  C5  CHO Z   1       2.780  -1.469   1.868  1.00  0.00           C  
+HETATM   38  C6  CHO Z   1       2.207  -2.194   2.922  1.00  0.00           C  
+HETATM   39  H1  CHO Z   1       2.328  -1.838   3.938  1.00  0.00           H  
+HETATM   40  H2  CHO Z   1       2.321  -4.606   1.123  1.00  0.00           H  
+HETATM   41  H3  CHO Z   1       0.568  -4.628   1.287  1.00  0.00           H  
+HETATM   42  H4  CHO Z   1       0.404  -2.306   0.453  1.00  0.00           H  
+HETATM   43  H5  CHO Z   1       1.317  -3.254  -0.714  1.00  0.00           H  
+HETATM   44  H6  CHO Z   1       3.428  -2.332   0.019  1.00  0.00           H  
+HETATM   45  H7  CHO Z   1       2.338  -0.971  -0.167  1.00  0.00           H  
+HETATM   46  H8  CHO Z   1       2.958  -0.413   2.039  1.00  0.00           H  
+HETATM   47  C1  NBA Z   2       0.409  -0.030   3.867  1.00  0.00           C  
+HETATM   48  N1  NBA Z   2      -2.198   1.230  -1.033  1.00  0.00           N  
+HETATM   49  O1  NBA Z   2      -0.110  -0.701   4.742  1.00  0.00           O  
+HETATM   50  C2  NBA Z   2      -0.227   0.240   2.562  1.00  0.00           C  
+HETATM   51  O2  NBA Z   2      -3.375   0.866  -1.170  1.00  0.00           O  
+HETATM   52  C3  NBA Z   2      -1.474  -0.330   2.271  1.00  0.00           C  
+HETATM   53  O3  NBA Z   2      -1.606   1.908  -1.867  1.00  0.00           O  
+HETATM   54  C4  NBA Z   2      -2.117  -0.022   1.084  1.00  0.00           C  
+HETATM   55  C5  NBA Z   2      -1.489   0.850   0.191  1.00  0.00           C  
+HETATM   56  C6  NBA Z   2      -0.231   1.407   0.431  1.00  0.00           C  
+HETATM   57  C7  NBA Z   2       0.395   1.094   1.638  1.00  0.00           C  
+HETATM   58  H1  NBA Z   2       1.387   0.450   4.031  1.00  0.00           H  
+HETATM   59  H2  NBA Z   2      -1.934  -1.005   2.983  1.00  0.00           H  
+HETATM   60  H3  NBA Z   2       0.223   2.091  -0.278  1.00  0.00           H  
+HETATM   61  H4  NBA Z   2       1.359   1.535   1.868  1.00  0.00           H  
+HETATM   62  H5  NBA Z   2      -3.077  -0.458   0.859  1.00  0.00           H  
+CONECT   10   37
+CONECT   32   33   34   38
+CONECT   33   32
+CONECT   34   32   35   40   41
+CONECT   35   34   36   42   43
+CONECT   36   35   37   44   45
+CONECT   37   10   36   38   46
+CONECT   38   32   37   39
+CONECT   39   38
+CONECT   40   34
+CONECT   41   34
+CONECT   42   35
+CONECT   43   35
+CONECT   44   36
+CONECT   45   36
+CONECT   46   37
+CONECT   47   49   50   58
+CONECT   48   51   53   55
+CONECT   49   47
+CONECT   50   47   52   57
+CONECT   51   48
+CONECT   52   50   54   59
+CONECT   53   48
+CONECT   54   52   55   62
+CONECT   55   48   54   56
+CONECT   56   55   57   60
+CONECT   57   50   56   61
+CONECT   58   47
+CONECT   59   52
+CONECT   60   56
+CONECT   61   57
+CONECT   62   54
+END

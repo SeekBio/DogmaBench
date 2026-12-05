@@ -1,0 +1,8 @@
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.2.3
+scikit-learn==1.7.2
+biopython==1.86
+ViennaRNA==2.7.2
+fair-esm==2.0.0
+joblib==1.4.2

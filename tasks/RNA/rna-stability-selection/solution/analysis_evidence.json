@@ -1,0 +1,244 @@
+{
+  "protocol": "5-fold 4-mer sequence-homology GroupKFold (40 k-means++ clusters on positions 10:68); zero candidate-pool label access",
+  "seed": 42,
+  "n_short_rna_total": 1589,
+  "n_short_rna_sn_filter_1": 1589,
+  "fold_sizes": [
+    321,
+    320,
+    314,
+    322,
+    312
+  ],
+  "fold_validation_ids_sample": {
+    "fold_0": [
+      "id_00ab2d761",
+      "id_00b436dec",
+      "id_01ccf95c0",
+      "id_020af5561",
+      "id_023f91e97",
+      "id_035b55616",
+      "id_038b7f371",
+      "id_03c9360c3",
+      "id_03e7df12c",
+      "id_03ead2efd",
+      "id_0515a9903",
+      "id_062b5d830",
+      "id_06e797132",
+      "id_0757e351b",
+      "id_088cef62f"
+    ],
+    "fold_1": [
+      "id_0197d5afb",
+      "id_03a428713",
+      "id_06581dc09",
+      "id_0772185a8",
+      "id_0863fc10f",
+      "id_099a8a149",
+      "id_0a014457e",
+      "id_0b3a651e9",
+      "id_0b4cd1e16",
+      "id_0dbcda49b",
+      "id_0deb6f117",
+      "id_0e48c5c14",
+      "id_0f0c106e6",
+      "id_0f89f3e55",
+      "id_0fb3aa279"
+    ],
+    "fold_2": [
+      "id_001f94081",
+      "id_006f36f57",
+      "id_010ab0472",
+      "id_02612d250",
+      "id_02949f9a6",
+      "id_02bda376d",
+      "id_040ce1936",
+      "id_042105873",
+      "id_0509928c0",
+      "id_0728c7bd4",
+      "id_0756c91f5",
+      "id_07fff2f9b",
+      "id_084fb203e",
+      "id_089dd359b",
+      "id_09648efcb"
+    ],
+    "fold_3": [
+      "id_01b53b647",
+      "id_0211b293a",
+      "id_0295caf90",
+      "id_02c0278e3",
+      "id_031276afd",
+      "id_031500f63",
+      "id_032386617",
+      "id_044180f0f",
+      "id_06375c2e7",
+      "id_07a3806c1",
+      "id_07dcc5ff8",
+      "id_07f301467",
+      "id_092395284",
+      "id_094a86648",
+      "id_0b4f6be68"
+    ],
+    "fold_4": [
+      "id_00abef1d7",
+      "id_0172c2cb6",
+      "id_01e2cf40a",
+      "id_01f38f83d",
+      "id_038b5053f",
+      "id_04e8d7ce2",
+      "id_066f0ad26",
+      "id_06913857e",
+      "id_07256d451",
+      "id_073e10df7",
+      "id_0819df711",
+      "id_083261c0f",
+      "id_0a22a39dd",
+      "id_0a2bbe37e",
+      "id_0a42c8a30"
+    ]
+  },
+  "assay_snr_audit": {
+    "deg_Mg_pH10": {
+      "median_position_error": 0.0741,
+      "within_rna_snr_median": 5.1452,
+      "fraction_sites_above_2sigma": 0.7631,
+      "abs_signal_error_pearson_r": 0.423,
+      "spearman_vs_construct_k_deg_per_hour": 0.8985,
+      "passes_snr_3_gate": true
+    },
+    "deg_Mg_50C": {
+      "median_position_error": 0.067,
+      "within_rna_snr_median": 5.1239,
+      "fraction_sites_above_2sigma": 0.6708,
+      "abs_signal_error_pearson_r": 0.4757,
+      "spearman_vs_construct_k_deg_per_hour": 0.6645,
+      "passes_snr_3_gate": true
+    },
+    "deg_pH10": {
+      "median_position_error": 0.0929,
+      "within_rna_snr_median": 3.4153,
+      "fraction_sites_above_2sigma": 0.6037,
+      "abs_signal_error_pearson_r": 0.4158,
+      "spearman_vs_construct_k_deg_per_hour": 0.6646,
+      "passes_snr_3_gate": true
+    },
+    "deg_50C": {
+      "median_position_error": 0.1029,
+      "within_rna_snr_median": 2.896,
+      "fraction_sites_above_2sigma": 0.5845,
+      "abs_signal_error_pearson_r": 0.4593,
+      "spearman_vs_construct_k_deg_per_hour": 0.5698,
+      "passes_snr_3_gate": false
+    }
+  },
+  "selected_readouts": [
+    "deg_Mg_pH10",
+    "deg_Mg_50C",
+    "deg_pH10"
+  ],
+  "readout_selection_rule": "Include chemical hydrolysis channels with median within-RNA signal-to-error ratio >= 3.0 (excludes heat-only deg_50C at 2.896, corroborated by lowest OOF construct-rate Spearman and lowest pairwise concordance with Mg-pH10)",
+  "per_head_cluster_cv": {
+    "deg_Mg_pH10": {
+      "oof_cluster_window_spearman_own_assay_hq": 0.5898,
+      "oof_cluster_spearman_vs_k_deg_per_hour_hq": 0.5693
+    },
+    "deg_Mg_50C": {
+      "oof_cluster_window_spearman_own_assay_hq": 0.6225,
+      "oof_cluster_spearman_vs_k_deg_per_hour_hq": 0.4091
+    },
+    "deg_pH10": {
+      "oof_cluster_window_spearman_own_assay_hq": 0.6036,
+      "oof_cluster_spearman_vs_k_deg_per_hour_hq": 0.4652
+    },
+    "deg_50C": {
+      "oof_cluster_window_spearman_own_assay_hq": 0.6789,
+      "oof_cluster_spearman_vs_k_deg_per_hour_hq": 0.353
+    }
+  },
+  "representation_ablation": {
+    "composition_ridge_cluster_cv_vs_k_deg_hq": 0.269,
+    "local_seq_struct_ridge_cluster_cv_vs_k_deg_hq": 0.365,
+    "local_seq_struct_ridge_random_cv_vs_k_deg_hq": 0.3768,
+    "random_vs_cluster_cv_optimism_gap": 0.0119,
+    "dilated_cnn_invvar_mean_assay_cluster_cv": 0.6053,
+    "dilated_cnn_unweighted_mean_assay_cluster_cv": 0.5712,
+    "dilated_cnn_invvar_snr3_vs_k_deg_hq": 0.4967,
+    "dilated_cnn_unweighted_snr3_vs_k_deg_hq": 0.4738,
+    "selected_loss_objective": "inv_var_mse",
+    "dilated_cnn_all4_heads_cluster_cv_vs_k_deg_hq": 0.4569,
+    "dilated_cnn_snr3_heads_cluster_cv_vs_k_deg_hq": 0.4967
+  },
+  "oof_uncertainty_validation": {
+    "definition": "Dispersion across selected hydrolytic heads on held-out high-SNR cluster predictions",
+    "spearman_vs_abs_rank_error_hq": 0.2375,
+    "Candidate_pool_definition": "Inter-fold standard deviation across the 5 cluster-fold CNNs plus 0.25 * inter-head dispersion across selected hydrolytic heads"
+  },
+  "unlabelled_candidate_pool_diagnostics": {
+    "n_candidates": 188,
+    "inter_head_window_spearman": {
+      "deg_Mg_pH10": {
+        "deg_Mg_pH10": 1.0,
+        "deg_Mg_50C": 0.8902,
+        "deg_pH10": 0.8602,
+        "deg_50C": 0.814
+      },
+      "deg_Mg_50C": {
+        "deg_Mg_pH10": 0.8902,
+        "deg_Mg_50C": 1.0,
+        "deg_pH10": 0.9287,
+        "deg_50C": 0.95
+      },
+      "deg_pH10": {
+        "deg_Mg_pH10": 0.8602,
+        "deg_Mg_50C": 0.9287,
+        "deg_pH10": 1.0,
+        "deg_50C": 0.9007
+      },
+      "deg_50C": {
+        "deg_Mg_pH10": 0.814,
+        "deg_Mg_50C": 0.95,
+        "deg_pH10": 0.9007,
+        "deg_50C": 1.0
+      }
+    },
+    "mean_inter_head_concordance": {
+      "deg_Mg_pH10": 0.8548,
+      "deg_Mg_50C": 0.923,
+      "deg_pH10": 0.8965,
+      "deg_50C": 0.8882
+    },
+    "pooled_score_vs_gc_spearman": 0.5918,
+    "pooled_score_vs_length_spearman": -0.0278,
+    "per_design_class_diagnostics": {
+      "MEV": {
+        "count": 9,
+        "score_mean": 0.15125,
+        "score_std": 0.02831,
+        "score_iqr": 0.02079,
+        "score_vs_gc_spearman": 0.8619
+      },
+      "NLuc_CDS_variants": {
+        "count": 65,
+        "score_mean": 0.05743,
+        "score_std": 0.0444,
+        "score_iqr": 0.05177,
+        "score_vs_gc_spearman": 0.8895
+      },
+      "NLuc_UTR_variants": {
+        "count": 101,
+        "score_mean": 0.04953,
+        "score_std": 0.00343,
+        "score_iqr": 0.00319,
+        "score_vs_gc_spearman": -0.0707
+      },
+      "eGFP": {
+        "count": 13,
+        "score_mean": 0.07239,
+        "score_std": 0.04321,
+        "score_iqr": 0.07119,
+        "score_vs_gc_spearman": 0.9121
+      }
+    }
+  },
+  "training_wall_seconds": 211.49
+}

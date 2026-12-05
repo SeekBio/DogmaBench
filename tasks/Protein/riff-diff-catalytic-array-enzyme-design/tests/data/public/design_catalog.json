@@ -1,0 +1,4963 @@
+{
+  "designs": {
+    "SYNTH_01": {
+      "design_id": "SYNTH_01",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-1",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 182,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 128,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 80,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 19,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GEAARRAGETFGEVLNAGDEANPALAPLAEANRRFRREHADLVERIYALGAEAIERLGTADPAAARAVVAVMLGLLNVARLAAELRDEGKDEEADRLLDLAEEILRAALAGTPEEVITVANAVGQAAWLAYIAGKRADLALENLEKVRNANLEEQKAFAEAGAAASVAWLAATYGPEAAAAHLAAVARAVDAAVDVLRAA",
+      "construct_sequence": "GEAARRAGETFGEVLNAGDEANPALAPLAEANRRFRREHADLVERIYALGAEAIERLGTADPAAARAVVAVMLGLLNVARLAAELRDEGKDEEADRLLDLAEEILRAALAGTPEEVITVANAVGQAAWLAYIAGKRADLALENLEKVRNANLEEQKAFAEAGAAASVAWLAATYGPEAAAAHLAAVARAVDAAVDVLRAA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_02": {
+      "design_id": "SYNTH_02",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-1",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 182,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 128,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 80,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 19,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GEAARRAGEAFGEVLDAGDRANPALQPIADENRRFVRDHADLVERIYALAAEAIARLGTADPAAAAAVVAVMLGLLNVARLAAHLRDQGRDAEAEELLALAEEILRAALAGTPEEVTTTARAVGQAAWLAFVAGRSVELALENLRKVKEANLEERRAFAEEGEAASVRWLADTYGAEAAAAHLAAYAAGVAAAVAILQAS",
+      "construct_sequence": "GEAARRAGEAFGEVLDAGDRANPALQPIADENRRFVRDHADLVERIYALAAEAIARLGTADPAAAAAVVAVMLGLLNVARLAAHLRDQGRDAEAEELLALAEEILRAALAGTPEEVTTTARAVGQAAWLAFVAGRSVELALENLRKVKEANLEERRAFAEEGEAASVRWLADTYGAEAAAAHLAAYAAGVAAAVAILQAS",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_03": {
+      "design_id": "SYNTH_03",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-2",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 182,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 63,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 122,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 19,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GQEFADAVAEAGRIIIRHDRASPHPALQAHAVFSAAFGERNGDTIAAEIVAGKTDFRAGFAAWNATLERVAALHPEYAPLLEKVIALNEEMTAHLDAAPVTSEEEAAMRAFNAAIGVGNRLRAADPALDTYISTEEGAEAALIGGVAMLLFRGKFAGPEYQAKAEEILAQLPPELQAAVHNHLAGLEEAFAHFKKVYLSL",
+      "construct_sequence": "GQEFADAVAEAGRIIIRHDRASPHPALQAHAVFSAAFGERNGDTIAAEIVAGKTDFRAGFAAWNATLERVAALHPEYAPLLEKVIALNEEMTAHLDAAPVTSEEEAAMRAFNAAIGVGNRLRAADPALDTYISTEEGAEAALIGGVAMLLFRGKFAGPEYQAKAEEILAQLPPELQAAVHNHLAGLEEAFAHFKKVYLSL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_04": {
+      "design_id": "SYNTH_04",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-2",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 182,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 63,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 122,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 19,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GQARADAVARAGEIIIRHDRASPHPALQVHAEYARAVADEHGDEIAARIVAGENDFVAGQQAWVDTLAQVAALHPELAPLLDQVAALKREMTAHLAAAPITSDDEAAARVFVADIGVANRIRAADPRLAAYIATREGAEAALIGGVAMLLFLARFAGPEFAARAEAILAQLPPELQAAVHQHLAGLEEAFAYFKEVYLSL",
+      "construct_sequence": "GQARADAVARAGEIIIRHDRASPHPALQVHAEYARAVADEHGDEIAARIVAGENDFVAGQQAWVDTLAQVAALHPELAPLLDQVAALKREMTAHLAAAPITSDDEAAARVFVADIGVANRIRAADPRLAAYIATREGAEAALIGGVAMLLFLARFAGPEFAARAEAILAQLPPELQAAVHQHLAGLEEAFAYFKEVYLSL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_05": {
+      "design_id": "SYNTH_05",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-3",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 19,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 182,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 64,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 126,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GPPPPGPVSPEGQAARDGHLAGLEAGREVVREAVRAFLPEDPEAADLIADLAWALFQEYLARLRAQAETAEEALATIPLAFELAARGAVEIYNAVTGRLTPEEAAALVEVLREALRRGYAVLLAFDLSFSDEAYAEGMEAMRNDFAANYDAIMAALRAELEAETDPIRRATIQAEIDGREAWNANLDHITKLTIEGRKIL",
+      "construct_sequence": "GPPPPGPVSPEGQAARDGHLAGLEAGREVVREAVRAFLPEDPEAADLIADLAWALFQEYLARLRAQAETAEEALATIPLAFELAARGAVEIYNAVTGRLTPEEAAALVEVLREALRRGYAVLLAFDLSFSDEAYAEGMEAMRNDFAANYDAIMAALRAELEAETDPIRRATIQAEIDGREAWNANLDHITKLTIEGRKIL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_06": {
+      "design_id": "SYNTH_06",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-3",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 19,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 182,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 64,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 126,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GPPPPGPVSPEGQAAADGHREGLEAGREVVREKVAAFLPEDPEAAEKIADLAWAKYLMYLAKLRAQAKTAEEALATIPLAFELAAKEAVDIYNAVTKRLTPEEAEELKKVLYEALKEGYAVLLAYDLSFSDEAYAEGMELLRRTFAANYDAIMAALKAELEAETDPIRKATIQAIIDGKAAWAANLDHITELTIEGRRIL",
+      "construct_sequence": "GPPPPGPVSPEGQAAADGHREGLEAGREVVREKVAAFLPEDPEAAEKIADLAWAKYLMYLAKLRAQAKTAEEALATIPLAFELAAKEAVDIYNAVTKRLTPEEAEELKKVLYEALKEGYAVLLAYDLSFSDEAYAEGMELLRRTFAANYDAIMAALKAELEAETDPIRKATIQAIIDGKAAWAANLDHITELTIEGRRIL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_07": {
+      "design_id": "SYNTH_07",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-4",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 17,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 82,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 141,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 181,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GRLRRIVALSRKILEIHGAGLKQMPDSEFAALLADLALAYADYVQALVDGDDAAAAAAKARVDALTARINADPVGRAALETWAATLRKEVPAYAAALEEARAAEAAGDRAALAEALARALAYEAIAIVRNIENKDEVLAARRAAYEELVPKAVGRPELEVLAEMYRWLAEIAAHPKHRAIDDKYAEELKKLAEELERLLA",
+      "construct_sequence": "GRLRRIVALSRKILEIHGAGLKQMPDSEFAALLADLALAYADYVQALVDGDDAAAAAAKARVDALTARINADPVGRAALETWAATLRKEVPAYAAALEEARAAEAAGDRAALAEALARALAYEAIAIVRNIENKDEVLAARRAAYEELVPKAVGRPELEVLAEMYRWLAEIAAHPKHRAIDDKYAEELKKLAEELERLLA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_08": {
+      "design_id": "SYNTH_08",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-5",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 182,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 127,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 69,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 19,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        }
+      ],
+      "sequence": "GAAAAGYYVREGIAVVRGELEAELTPEELAAFDALFARIEARVEPLITAGDPPLALVRAAFYAANNTLRGLDPAILRLFGATDEEIAAAQAVARKLLVEFERALAERDRLTDEELTARLEAIAVEAWNAIAPSALRSPYPVLRAAALAGARTTPALSAEDAALRAAALAAATPEELAAADAHDAAFAAVDARAQELYDAA",
+      "construct_sequence": "GAAAAGYYVREGIAVVRGELEAELTPEELAAFDALFARIEARVEPLITAGDPPLALVRAAFYAANNTLRGLDPAILRLFGATDEEIAAAQAVARKLLVEFERALAERDRLTDEELTARLEAIAVEAWNAIAPSALRSPYPVLRAAALAGARTTPALSAEDAALRAAALAAATPEELAAADAHDAAFAAVDARAQELYDAA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_09": {
+      "design_id": "SYNTH_09",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-5",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 182,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 127,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 69,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 19,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        }
+      ],
+      "sequence": "GAAAAGYYVREGIAVNRGELERELTPEQLAHWEALFEKIVAEVEPLITAGDPPLALVDAAFYAANNTLRGLDPGILRLFGATDAEIAAAQAVAERLLVEFREALARRDELTDEELTARLRAIAVEGWNAIAPAALRSPYPVLRAAALAGARRTPALSAEDAALRAAALAAATPEELAAADAHAAAHDAVDARARELYEAA",
+      "construct_sequence": "GAAAAGYYVREGIAVNRGELERELTPEQLAHWEALFEKIVAEVEPLITAGDPPLALVDAAFYAANNTLRGLDPGILRLFGATDAEIAAAQAVAERLLVEFREALARRDELTDEELTARLRAIAVEGWNAIAPAALRSPYPVLRAAALAGARRTPALSAEDAALRAAALAAATPEELAAADAHAAAHDAVDARARELYEAA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_10": {
+      "design_id": "SYNTH_10",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-6",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 182,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 120,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 78,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 17,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GLRELLGRHLAGAALLDGAIVDPALVPQAVAFLQQPNPALSPVQRQAVIDALRALETGLTPEQRAGIRAYLEANVKERAADPARLEAAEALAIVLGQKSLGVTDIPADLVAKAEVARTAWDEETASYADVTDAIADKVVEIGTTRLGIDADLARSTGRYGGLFVALGILKDPELAVHIAIVHAASLILIGYAALIEQQLA",
+      "construct_sequence": "GLRELLGRHLAGAALLDGAIVDPALVPQAVAFLQQPNPALSPVQRQAVIDALRALETGLTPEQRAGIRAYLEANVKERAADPARLEAAEALAIVLGQKSLGVTDIPADLVAKAEVARTAWDEETASYADVTDAIADKVVEIGTTRLGIDADLARSTGRYGGLFVALGILKDPELAVHIAIVHAASLILIGYAALIEQQLA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_11": {
+      "design_id": "SYNTH_11",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-7",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 184,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 18,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 124,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 77,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "SALLERAKAKAKELGEIWKSMLGPVFKKVFDADPERFFKANLGGLLYYVMVAERGAEAADAELRKISPEVAAGIEADRDILEGNPELRKEIIERGQEYIDRLKVEDPERLKKIEDLFEKILEIRREFLLIGGMSEEETDAFLEASRGFELLYVFFLLYIDRLLQEDPEKGLALVKKFAPYFVAHFNRFIILAEKYEAEAK",
+      "construct_sequence": "SALLERAKAKAKELGEIWKSMLGPVFKKVFDADPERFFKANLGGLLYYVMVAERGAEAADAELRKISPEVAAGIEADRDILEGNPELRKEIIERGQEYIDRLKVEDPERLKKIEDLFEKILEIRREFLLIGGMSEEETDAFLEASRGFELLYVFFLLYIDRLLQEDPEKGLALVKKFAPYFVAHFNRFIILAEKYEAEAK",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_12": {
+      "design_id": "SYNTH_12",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-8",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 118,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 181,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 68,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 21,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        }
+      ],
+      "sequence": "GGKIWGIAHAGIISLDIGRAETTDPRLLEFIDLARELLRAVARAALAMPEEEVEKMWEFFKQVVPEERLTAAPPVPDVPLTEEEFEEYLNRAIELAEELARRFEGELLELLAEHGRRHASSLTPEELARVEKANKLILEELEKIRTEISKVGTPEQIATANRIIDFIRKLIETAPYSAIVWGTILGLLMLLWVLLWKAKQ",
+      "construct_sequence": "GGKIWGIAHAGIISLDIGRAETTDPRLLEFIDLARELLRAVARAALAMPEEEVEKMWEFFKQVVPEERLTAAPPVPDVPLTEEEFEEYLNRAIELAEELARRFEGELLELLAEHGRRHASSLTPEELARVEKANKLILEELEKIRTEISKVGTPEQIATANRIIDFIRKLIETAPYSAIVWGTILGLLMLLWVLLWKAKQ",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_13": {
+      "design_id": "SYNTH_13",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-9",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 180,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 121,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 79,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 17,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GDAAVAGELREGAEKADGAIIGDYDIKEVAQELLDLAKRYGNPTLVKIAEIGLNNIDTEITPKGRENYRKIIETAKVERAANPELKEKVEKFQYLFGRAVLAPVEEIPALMAEAVKHSQWWLDDPFGRAYLALMINVVIKANPEKGRAIADAFGFDDADLAAGVAAMGALGITEAIAAIHLTGNVLAALAEDFAARAAAA",
+      "construct_sequence": "GDAAVAGELREGAEKADGAIIGDYDIKEVAQELLDLAKRYGNPTLVKIAEIGLNNIDTEITPKGRENYRKIIETAKVERAANPELKEKVEKFQYLFGRAVLAPVEEIPALMAEAVKHSQWWLDDPFGRAYLALMINVVIKANPEKGRAIADAFGFDDADLAAGVAAMGALGITEAIAAIHLTGNVLAALAEDFAARAAAA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_14": {
+      "design_id": "SYNTH_14",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-10",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 124,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 181,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 18,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 63,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        }
+      ],
+      "sequence": "GAALAGAEAAAGAVLAARHAARPEAVAAEKEIEAAPDMAAAVEAAARYFRAGLDDYAAEIRAEADSPAASPRASAFMRALADAMREGAALMAEDPIAGLYALILRVEAIIKADPEAAFEASDFHFSLPEYAAFRPVSERKAKEIAARVPEIVAEAGLPADVQAAMVYVAEVAAEAGGGPLWPFLEIIEALERAVAAVKAK",
+      "construct_sequence": "GAALAGAEAAAGAVLAARHAARPEAVAAEKEIEAAPDMAAAVEAAARYFRAGLDDYAAEIRAEADSPAASPRASAFMRALADAMREGAALMAEDPIAGLYALILRVEAIIKADPEAAFEASDFHFSLPEYAAFRPVSERKAKEIAARVPEIVAEAGLPADVQAAMVYVAEVAAEAGGGPLWPFLEIIEALERAVAAVKAK",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_15": {
+      "design_id": "SYNTH_15",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-11",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 69,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 130,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 20,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 180,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GGAEFGAMIAGTGAAVDGLRALPGGEAAAFAVDVLGQNEILAYMVELAAGDPDIAAEFGILVVAREVAHIYGVLRDDPEAAERLGNAFLDVALGAKTVEELRAGVLAVYRALMEHLAKRDPSWLDRLALWEEVVDKVEPESYWTNFLALVNGALARYSREEIRARALELAREAVATGDADAAMDARLVAAVERAEARKAA",
+      "construct_sequence": "GGAEFGAMIAGTGAAVDGLRALPGGEAAAFAVDVLGQNEILAYMVELAAGDPDIAAEFGILVVAREVAHIYGVLRDDPEAAERLGNAFLDVALGAKTVEELRAGVLAVYRALMEHLAKRDPSWLDRLALWEEVVDKVEPESYWTNFLALVNGALARYSREEIRARALELAREAVATGDADAAMDARLVAAVERAEARKAA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_16": {
+      "design_id": "SYNTH_16",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-12",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 79,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 182,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 131,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 20,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        }
+      ],
+      "sequence": "GGLELLGAYARYGLEIAGKEVAADKERYEELSQLLVEVGAALDEALAALRAGDYERAVEIILDTLEKHREKLTYLGRRHEKYLLENKDDPKLAKDVASYENLKKSLQAIVDGDLDTAADYYRKSLEAVRDRYVALHPDGETVYQEFVDRITNTIRNANPETYAILKRVSEFLLEAGISGLLWALLEVLLYALSGVQEAAQ",
+      "construct_sequence": "GGLELLGAYARYGLEIAGKEVAADKERYEELSQLLVEVGAALDEALAALRAGDYERAVEIILDTLEKHREKLTYLGRRHEKYLLENKDDPKLAKDVASYENLKKSLQAIVDGDLDTAADYYRKSLEAVRDRYVALHPDGETVYQEFVDRITNTIRNANPETYAILKRVSEFLLEAGISGLLWALLEVLLYALSGVQEAAQ",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_17": {
+      "design_id": "SYNTH_17",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-13",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 86,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 21,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 130,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 182,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GGLYEFAGRFAAGAVERGKLWKTVTKATYHYGVDYVVGKALQLGREEPELAASYRALARGLIRERLYLDLYHAGRRDEAIEIIQGHYGVSREAAERILDRRVAEEKEYLASPPPTDEEVTAALRGLAGYRKRLTQAVLDRFGREDDVILVQLYLDLSSDPELLADFLSHSDAEIVASSRGIDDRLQPVYDARLAEIEAKL",
+      "construct_sequence": "GGLYEFAGRFAAGAVERGKLWKTVTKATYHYGVDYVVGKALQLGREEPELAASYRALARGLIRERLYLDLYHAGRRDEAIEIIQGHYGVSREAAERILDRRVAEEKEYLASPPPTDEEVTAALRGLAGYRKRLTQAVLDRFGREDDVILVQLYLDLSSDPELLADFLSHSDAEIVASSRGIDDRLQPVYDARLAEIEAKL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_18": {
+      "design_id": "SYNTH_18",
+      "reaction": "SYNTH_",
+      "parent_array": "BH32.14",
+      "backbone_group": "SYNTH_-source-14",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 2,
+          "position": 17,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 3,
+          "position": 182,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 4,
+          "position": 83,
+          "resname": "ARG",
+          "functional_atoms": [
+            "NE",
+            "NH1",
+            "NH2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 6,
+          "position": 141,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        }
+      ],
+      "sequence": "GVAEAAAGTRAYYGARHGVGLLEGILAAFPDLPAEDRAYLEDALAYYRGLAEKYQPVVDANPEVSAAILDFIAEQLLASLRARIESGENPVLELAAGVVRTLEDYARAVGKPEAIEVGKRVALLVAKTGAPTIWLSLGRADAELLPKYREEIIAGYQRLAELAVKYAREVTMEEIEAAIAKWEAAQPAIDAAFQAVVDSL",
+      "construct_sequence": "GVAEAAAGTRAYYGARHGVGLLEGILAAFPDLPAEDRAYLEDALAYYRGLAEKYQPVVDANPEVSAAILDFIAEQLLASLRARIESGENPVLELAAGVVRTLEDYARAVGKPEAIEVGKRVALLVAKTGAPTIWLSLGRADAELLPKYREEIIAGYQRLAELAVKYAREVTMEEIEAAIAKWEAAQPAIDAAFQAVVDSL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_B.pdb"
+    },
+    "SYNTH_19": {
+      "design_id": "SYNTH_19",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-15",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 128,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 83,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GDGLARVEAAFGALADALAALAGEDPLAGVLAEWVRLIPPVLYRDDPALALALADLLAAAVADDPVAAARAFLDANRYIDAVDDEVAAKDPAARKAILDAGWAYLRGGGDRQPLLDAARAHPEAFRRHCLASVEASRRSVRRARADPARARAYTAVAVLMGVFGVVDAEALLEAGVGNQELVDEARGALDEARALLEELL",
+      "construct_sequence": "GDGLARVEAAFGALADALAALAGEDPLAGVLAEWVRLIPPVLYRDDPALALALADLLAAAVADDPVAAARAFLDANRYIDAVDDEVAAKDPAARKAILDAGWAYLRGGGDRQPLLDAARAHPEAFRRHCLASVEASRRSVRRARADPARARAYTAVAVLMGVFGVVDAEALLEAGVGNQELVDEARGALDEARALLEELL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_20": {
+      "design_id": "SYNTH_20",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-16",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 108,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 34,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 78,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GLRELLEELGAIERAGLANLVAHPERAAVIRGTDAANLARFRATGNEAFVELRKRFYLSIANAIKRAFGWSEEEMRTWLATAGADPALADRLPDDISDEQLAYFLSAELVVGCTYALGGDPADVRALGRRLFSDWLDFASDAPIVQELLSTFSPEEIELFIDGLVDHAVAGSVRFADEEAVRRALEVGERGVAWAKSLKA",
+      "construct_sequence": "GLRELLEELGAIERAGLANLVAHPERAAVIRGTDAANLARFRATGNEAFVELRKRFYLSIANAIKRAFGWSEEEMRTWLATAGADPALADRLPDDISDEQLAYFLSAELVVGCTYALGGDPADVRALGRRLFSDWLDFASDAPIVQELLSTFSPEEIELFIDGLVDHAVAGSVRFADEEAVRRALEVGERGVAWAKSLKA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_21": {
+      "design_id": "SYNTH_21",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-17",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 34,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 79,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 125,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GMEKVEELSAESVRVTATELVRLAREDPAAARAHAEAGKVVGKKVYEACQELAARSTSERVRTLLRFIGENELIGAEMDEMALAGASVEELVAFAEERSAEIAAPLEGWPEGFLLTFNIAFNTGWLAGVTGDEELYNKALEYFEKVGIPREDAEKILDIRLEMAKADAADGSPVLAAAIARITEVTLKLIKAEEEALNSL",
+      "construct_sequence": "GMEKVEELSAESVRVTATELVRLAREDPAAARAHAEAGKVVGKKVYEACQELAARSTSERVRTLLRFIGENELIGAEMDEMALAGASVEELVAFAEERSAEIAAPLEGWPEGFLLTFNIAFNTGWLAGVTGDEELYNKALEYFEKVGIPREDAEKILDIRLEMAKADAADGSPVLAAAIARITEVTLKLIKAEEEALNSL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_22": {
+      "design_id": "SYNTH_22",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-18",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 124,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 78,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SPLAALLREVAAAILGGDPERGLQLAKKLWEGLWWLGVDPARGEEILAEVKAATGLTAEIDTLAAGVRELTRTVIEADERLRAEDPAAYAAIMAFAKLITTLKLYPEEVSPEEAKAAELFLKGEELIEVYLKGGPESYLTQGKKYVGEAAKILGLDPEVAWRGAVIHAEGVVKMTPEEAAALAAMDATLEEAIAAAEARL",
+      "construct_sequence": "SPLAALLREVAAAILGGDPERGLQLAKKLWEGLWWLGVDPARGEEILAEVKAATGLTAEIDTLAAGVRELTRTVIEADERLRAEDPAAYAAIMAFAKLITTLKLYPEEVSPEEAKAAELFLKGEELIEVYLKGGPESYLTQGKKYVGEAAKILGLDPEVAWRGAVIHAEGVVKMTPEEAAALAAMDATLEEAIAAAEARL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_23": {
+      "design_id": "SYNTH_23",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-17",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 34,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 79,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 125,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GMEEVERLSEELVRVTATELVRLAREDPAAARAHAEAGEVIGKAVHDACKELAAQSDSERVKTLLNFIGENELIGARMDRMALAGASVEELVDFAKKNNAKIAKPLEGWPKGFLLTFLIAFYSGWLAGVTGDEKLYNLALEYFEKVGIPREWAETILDIRLGMAKADAADGSPVLAAAIARITAVTLELIKACEKALNSL",
+      "construct_sequence": "GMEEVERLSEELVRVTATELVRLAREDPAAARAHAEAGEVIGKAVHDACKELAAQSDSERVKTLLNFIGENELIGARMDRMALAGASVEELVDFAKKNNAKIAKPLEGWPKGFLLTFLIAFYSGWLAGVTGDEKLYNLALEYFEKVGIPREWAETILDIRLGMAKADAADGSPVLAAAIARITAVTLELIKACEKALNS",
+      "sequence_status": "source_missing_terminal_residue",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_24": {
+      "design_id": "SYNTH_24",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-18",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 124,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 78,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SPAAALARELLDAILGGDPERGLALAKKLWEGLWWLGFDPARGDAILAEVKAATGRTAEIDTLAAVVRELNRTQVAADEELKKADPKAYAAIKAFADLVTTARLYPEKVTPEEREAAELFLRGERKIREYLRGGPEELLEQGRVDVARAAEILGLDPDVAWRGAVVHAQGSVAQTPEEAAALAELDATMAAAIAAAEARL",
+      "construct_sequence": "SPAAALARELLDAILGGDPERGLALAKKLWEGLWWLGFDPARGDAILAEVKAATGRTAEIDTLAAVVRELNRTQVAADEELKKADPKAYAAIKAFADLVTTARLYPEKVTPEEREAAELFLRGERKIREYLRGGPEELLEQGRVDVARAAEILGLDPDVAWRGAVVHAQGSVAQTPEEAAALAELDATMAAAIAAAEAR",
+      "sequence_status": "source_missing_terminal_residue",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_25": {
+      "design_id": "SYNTH_25",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-15",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 128,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 83,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GEGLARVEAAYGALADALAALASRDPRAGVLAEWIRLQPPVLYKMDPALALKLAELTARAVARDPEAAARAFLDANRKIDAVDAEEAAKDPAATADILAAGWAYLRGGGDMQPLLEAARAHPEAFRRHCLASVEASRESVRRARADPERALAYTSVAVLMGVNGVVDALALLLAGVGDQGLVDLARGALDEAEALLDELL",
+      "construct_sequence": "GEGLARVEAAYGALADALAALASRDPRAGVLAEWIRLQPPVLYKMDPALALKLAELTARAVARDPEAAARAFLDANRKIDAVDAEEAAKDPAATADILAAGWAYLRGGGDMQPLLEAARAHPEAFRRHCLASVEASRESVRRARADPERALAYTSVAVLMGVNGVVDALALLLAGVGDQGLVDLARGALDEAEALLDELL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_26": {
+      "design_id": "SYNTH_26",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-18",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 124,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 78,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SAAAALLQRLLDKILGGDPVEGLKLAKKLYEGLWWIGFDPARGNKILDEVRKATGLDAEINALAAVRRKLNATVIAADEALRAADPAAYAAIRAFADLVTTLKLYPEKVTPEQAEAANLFLAGEDLIAQYLRGGPESLKTKGVEYVARAAKILGLDPAHAIRGAFVHVQGLVDRTPEDRAALAAMDATASAAIAAAEARL",
+      "construct_sequence": "SAAAALLQRLLDKILGGDPVEGLKLAKKLYEGLWWIGFDPARGNKILDEVRKATGLDAEINALAAVRRKLNATVIAADEALRAADPAAYAAIRAFADLVTTLKLYPEKVTPEQAEAANLFLAGEDLIAQYLRGGPESLKTKGVEYVARAAKILGLDPAHAIRGAFVHVQGLVDRTPEDRAALAAMDATASAAIAAAEARL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_27": {
+      "design_id": "SYNTH_27",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-19",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 85,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 139,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "DPAHTALEAAYRAVVGVLGEAVVDAFLKATALAEIAGFRLLLEGADLETALAAAREAVRAYLPTLVEATGNRAVAEAIAEAAFAHAELGLRVAEVLRADPALFRAYLEDALKVNEAMVEDPRKGLRLFVDFSKKYGKLWLIAVGKLHGAKTDEEALKLGKKYSPLVDLRGALRIFEAYAAATGRGAELAAATRAEIERLE",
+      "construct_sequence": "DPAHTALEAAYRAVVGVLGEAVVDAFLKATALAEIAGFRLLLEGADLETALAAAREAVRAYLPTLVEATGNRAVAEAIAEAAFAHAELGLRVAEVLRADPALFRAYLEDALKVNEAMVEDPRKGLRLFVDFSKKYGKLWLIAVGKLHGAKTDEEALKLGKKYSPLVDLRGALRIFEAYAAATGRGAELAAATRAEIERLE",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_28": {
+      "design_id": "SYNTH_28",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-19",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 85,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 139,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "MKAVEEAEKRYEEIVSVLGEAVVDALWKATALAEIAGYEALLAGADLAEALALARQAVEDYLPTLVEATGDRAVAEAIAEAAFAHAELGLRVAEVLRADPALFRAYLEDALKVNRAMVADPREGLRLFVEFSKKYGKEWLIAVGKLHGAKTDEEALKLGKIYSPLVDLVALYKVFEAYAKATGKGKELAEETKKKIEETL",
+      "construct_sequence": "MKAVEEAEKRYEEIVSVLGEAVVDALWKATALAEIAGYEALLAGADLAEALALARQAVEDYLPTLVEATGDRAVAEAIAEAAFAHAELGLRVAEVLRADPALFRAYLEDALKVNRAMVADPREGLRLFVEFSKKYGKEWLIAVGKLHGAKTDEEALKLGKIYSPLVDLVALYKVFEAYAKATGKGKELAEETKKKIEETL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_29": {
+      "design_id": "SYNTH_29",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-20",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 121,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 71,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "MEELEKYLAALAERKKAVDARVAERLAKIDPAEWARAAAPIGLRLADLVEELGFPQEVVDAMRADPAVAGDVLSRAVVEALAERVRQELAAQGLAELGEIVANLLITEADVLRQELALEFEDMYHAGATLDDLAARADELAAALRAAAPSELVGLILEAAVLGGLLHALMGIDIELGGKAWPYIERTVRRLYELYQVATA",
+      "construct_sequence": "MEELEKYLAALAERKKAVDARVAERLAKIDPAEWARAAAPIGLRLADLVEELGFPQEVVDAMRADPAVAGDVLSRAVVEALAERVRQELAAQGLAELGEIVANLLITEADVLRQELALEFEDMYHAGATLDDLAARADELAAALRAAAPSELVGLILEAAVLGGLLHALMGIDIELGGKAWPYIERTVRRLYELYQVATA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_30": {
+      "design_id": "SYNTH_30",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-21",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 34,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 120,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 62,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GEALRARALELGRELGEAFRRSISKLTPAEIQAHADAGAALAAVPVDPEAFLAAARAYMRVDAEVGERAGLCDSADELFARGLENVELALGGVKELGLESRLPELVAELVALTKAGAAKDKELADDTAAYADYVRDLVVGLVQAVVDASRTLPAEEAVFLAALVALWIAIAATLSDEVVEAGRRVIEALLDLARYLKAAS",
+      "construct_sequence": "GEALRARALELGRELGEAFRRSISKLTPAEIQAHADAGAALAAVPVDPEAFLAAARAYMRVDAEVGERAGLCDSADELFARGLENVELALGGVKELGLESRLPELVAELVALTKAGAAKDKELADDTAAYADYVRDLVVGLVQAVVDASRTLPAEEAVFLAALVALWIAIAATLSDEVVEAGRRVIEALLDLARYLKAAS",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_31": {
+      "design_id": "SYNTH_31",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-22",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 89,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 167,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 120,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "DLRELARAVIRALDAVHQALIATSDEGAQYVRDWYATLLAALDRLGLGDVRDEVLAAIERHGLAAILDVVLGTLTPEQIDKAVELGPVHAETGLALQEAVFGGASPEEVAAAKEKVAAADAEVMAQLRPLITEEQVEAVAEALGVSRRAALALILLTLVIYGGTVAEVALLVEGTPEQKARVAGLLAQLAAEYAALLARL",
+      "construct_sequence": "DLRELARAVIRALDAVHQALIATSDEGAQYVRDWYATLLAALDRLGLGDVRDEVLAAIERHGLAAILDVVLGTLTPEQIDKAVELGPVHAETGLALQEAVFGGASPEEVAAAKEKVAAADAEVMAQLRPLITEEQVEAVAEALGVSRRAALALILLTLVIYGGTVAEVALLVEGTPEQKARVAGLLAQLAAEYAALLARL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_32": {
+      "design_id": "SYNTH_32",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-23",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 68,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 122,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GDGPAGLLAALAEMRAAGASPEELFFFACSVILEALQTDPVLGQAMLDALATLPEEVQEIALEVSRLHLEGTLVHQDELDAARAAVAAATAALLAALAAAGADAAQLAAARERLAQAVTGAWFRGAGYPHVAARYQPYLDWARAADPALAAALDALVAVGEKIAEFDVEAMKLVRKITDEELLRRATETLVAALRRVAAQ",
+      "construct_sequence": "GDGPAGLLAALAEMRAAGASPEELFFFACSVILEALQTDPVLGQAMLDALATLPEEVQEIALEVSRLHLEGTLVHQDELDAARAAVAAATAALLAALAAAGADAAQLAAARERLAQAVTGAWFRGAGYPHVAARYQPYLDWARAADPALAAALDALVAVGEKIAEFDVEAMKLVRKITDEELLRRATETLVAALRRVAAQ",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_33": {
+      "design_id": "SYNTH_33",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-21",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 34,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 120,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 62,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GEELRERALVLGRELGQAWRDSVLQLTPEEIRAHAEAGAALAAVPVDPAAFRAAARAFMRVDAEVGERAGLCDSAEELFARGLENVDLALAGVDELGLAARLPELVAELQRLTRAGAATDFELADDTAAYAETVERSVVSLVQSVVDASRELPAEEAVFLAALVALWIAYAATISDAVVEAGRRTIEALLELARYLKAAS",
+      "construct_sequence": "GEELRERALVLGRELGQAWRDSVLQLTPEEIRAHAEAGAALAAVPVDPAAFRAAARAFMRVDAEVGERAGLCDSAEELFARGLENVDLALAGVDELGLAARLPELVAELQRLTRAGAATDFELADDTAAYAETVERSVVSLVQSVVDASRELPAEEAVFLAALVALWIAYAATISDAVVEAGRRTIEALLELARYLKAAS",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_34": {
+      "design_id": "SYNTH_34",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-23",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 68,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 122,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "PVDAAGVLAALDEMRAAGASPRDLFLFAAGVVLEFLLYDPAAGRAMLEALAGQPAEIQKLALQVSEMHLAGSLKYKEELAAALARVEAAAAALLARMRAEGASDAELAAARRLLADARRAAWYRGAGYDFVAERYQPALDWARAADPALGAALDEYEAVGKKIAKYDVEAQKLVDAITDEAALTAATEALRAALRRVAAA",
+      "construct_sequence": "PVDAAGVLAALDEMRAAGASPRDLFLFAAGVVLEFLLYDPAAGRAMLEALAGQPAEIQKLALQVSEMHLAGSLKYKEELAAALARVEAAAAALLARMRAEGASDAELAAARRLLADARRAAWYRGAGYDFVAERYQPALDWARAADPALGAALDEYEAVGKKIAKYDVEAQKLVDAITDEAALTAATEALRAALRRVAAA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_35": {
+      "design_id": "SYNTH_35",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-16",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 108,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 34,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 78,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GADELAQRLGELIRGGLANLKAHPERAAVIRDTDAQNAARFRATGDQRFADLVDRFYLAIANAIIRTFGMTDEEAETWFRLGGGDPADLSKFEDTISRDHLLYFLSIELVVGCTHALGGDPKDVRALGRKLFKDFLRYASDAPIVQELLEGFTPEQMELFLDALVDHAVAGSVRFADEAQVREALEVGREGVAWAKRRAA",
+      "construct_sequence": "GADELAQRLGELIRGGLANLKAHPERAAVIRDTDAQNAARFRATGDQRFADLVDRFYLAIANAIIRTFGMTDEEAETWFRLGGGDPADLSKFEDTISRDHLLYFLSIELVVGCTHALGGDPKDVRALGRKLFKDFLRYASDAPIVQELLEGFTPEQMELFLDALVDHAVAGSVRFADEAQVREALEVGREGVAWAKRRAA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_36": {
+      "design_id": "SYNTH_36",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-24",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 127,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 93,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SPELAEKLKKKAEEMRAWLEEHAAEVRRTTLAVERALARELLAEARAAGDARAAAVWEAYQAVLAWLSDPANYALWLRVAAANPRLVVSRAVDDLAVGVLAVICLDMTREEIEENKEELIAIYAVLHATQSIAVLETVIATPELADRWVGMLDLSPEERARALVDIWAEASNSEEGKKRITEAINKVLKEIAKELEAKKK",
+      "construct_sequence": "SPELAEKLKKKAEEMRAWLEEHAAEVRRTTLAVERALARELLAEARAAGDARAAAVWEAYQAVLAWLSDPANYALWLRVAAANPRLVVSRAVDDLAVGVLAVICLDMTREEIEENKEELIAIYAVLHATQSIAVLETVIATPELADRWVGMLDLSPEERARALVDIWAEASNSEEGKKRITEAINKVLKEIAKELEAKKK",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_37": {
+      "design_id": "SYNTH_37",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-25",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 139,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 92,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GPGFTPEEQALVEELAKKGEELTKAIFEAASKHERAYYEAQGKPELYELILAHGERALKDGAARVAGLGDRLLTAEGQIELGRAYVKAAPMDFLHFKDAIETLGLEDKIFNGNLHEFLTALLKAVDYMLKNADVYGKRHAEQGVAATERMIEEGVDLTDYDAFRAAWERLNKEVFPEEYEEALTYFKKLEEVIRRLHAEL",
+      "construct_sequence": "GPGFTPEEQALVEELAKKGEELTKAIFEAASKHERAYYEAQGKPELYELILAHGERALKDGAARVAGLGDRLLTAEGQIELGRAYVKAAPMDFLHFKDAIETLGLEDKIFNGNLHEFLTALLKAVDYMLKNADVYGKRHAEQGVAATERMIEEGVDLTDYDAFRAAWERLNKEVFPEEYEEALTYFKKLEEVIRRLHAEL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_38": {
+      "design_id": "SYNTH_38",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-26",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 86,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 90,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GQESVDFGRRGLELLAEKKLYKSLAAYYAALHIELLLLPLALSVLPIPQEAVEAFLGIYRAAQEILAKNPEAAKLVPDMIPYGLAHVAGWAGTTAINVQIAQEAQLTSPEKRIKYLKAWLNGFIAGFVSPEEAEKLIKEGAELLSEIVPKELAERYYEASLVGAAADQQATDGILTPEERKATAECFEKAVEEVIAKIKA",
+      "construct_sequence": "GQESVDFGRRGLELLAEKKLYKSLAAYYAALHIELLLLPLALSVLPIPQEAVEAFLGIYRAAQEILAKNPEAAKLVPDMIPYGLAHVAGWAGTTAINVQIAQEAQLTSPEKRIKYLKAWLNGFIAGFVSPEEAEKLIKEGAELLSEIVPKELAERYYEASLVGAAADQQATDGILTPEERKATAECFEKAVEEVIAKIKA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_39": {
+      "design_id": "SYNTH_39",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-27",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 34,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 116,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 61,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GVEEAARRLLDIYLEALQVTVEHADEFIKYLPIHVKGSEEGTKLYAAGDYVGATRTIISADREIAEIIGNEEAVKLFDELLAEAERRAALRRELYAEAGLTDADVVAILQAGVDYDRSLLTYSPEEAAALLRKETQAEIDALRARLYGDRPLTPEELRQRAAFVAAWLLGGGTAAAIFDPKLYRRMLDAALAFHAALKAS",
+      "construct_sequence": "GVEEAARRLLDIYLEALQVTVEHADEFIKYLPIHVKGSEEGTKLYAAGDYVGATRTIISADREIAEIIGNEEAVKLFDELLAEAERRAALRRELYAEAGLTDADVVAILQAGVDYDRSLLTYSPEEAAALLRKETQAEIDALRARLYGDRPLTPEELRQRAAFVAAWLLGGGTAAAIFDPKLYRRMLDAALAFHAALKAS",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_40": {
+      "design_id": "SYNTH_40",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-25",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 139,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 92,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "CPGDTPEEAALRRELAARGAELTRAVNDAAFKYERAYYEEKGEPERYERLKRFGERALAQGAARVAALAPELCTAEGRVAFGKDYVVASPVDVLNLKDAIETLGLEEEIENGSKEQFLRALLRAVDYMLEHADEYGKKHAEAGVAATEEAVRRGVDLDDFDAFSAAWKELNKEVFPEEYKEALEFWAKIDEVIRRLAAER",
+      "construct_sequence": "CPGDTPEEAALRRELAARGAELTRAVNDAAFKYERAYYEEKGEPERYERLKRFGERALAQGAARVAALAPELCTAEGRVAFGKDYVVASPVDVLNLKDAIETLGLEEEIENGSKEQFLRALLRAVDYMLEHADEYGKKHAEAGVAATEEAVRRGVDLDDFDAFSAAWKELNKEVFPEEYKEALEFWAKIDEVIRRLAAER",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_41": {
+      "design_id": "SYNTH_41",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-24",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 127,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 93,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "MKELLEKLKKRTEEMKEFLKKHEEEVRKKTFEVERKLAKELLAVAKAAGDARAAAVWEAYIKRLDWLADPENLALFERVAAAEPRLVVSRAVDDLAVGVLAVITLDMTKEEIEENKDEIIEIYAKIHAAKSVAVLDTVVATPELAERWVGNLDLTPEERAREYVAIWAEASNSPEGRRRIAERIGALLVEIAKKLAAKLL",
+      "construct_sequence": "MKELLEKLKKRTEEMKEFLKKHEEEVRKKTFEVERKLAKELLAVAKAAGDARAAAVWEAYIKRLDWLADPENLALFERVAAAEPRLVVSRAVDDLAVGVLAVITLDMTKEEIEENKDEIIEIYAKIHAAKSVAVLDTVVATPELAERWVGNLDLTPEERAREYVAIWAEASNSPEGRRRIAERIGALLVEIAKKLAAKLL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_42": {
+      "design_id": "SYNTH_42",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-26",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 86,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 90,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GEASVRFGRLALQNLGKAKLYKAMAATYAALLVERALLPFALRVLPIPEEAVAAYRGIYDAAEEILAKYPEAAKLVPDMIPYGLAHVAGWAETSVLNVRIAREAKLTTVEKRIAYLRAWWNGYGAGFVDPETAAKMIREGAKLLSKIVPKELADEYEKAAIKGAGADQEAGAKILTPEERAATHACFAAAVDEVIAELKK",
+      "construct_sequence": "GEASVRFGRLALQNLGKAKLYKAMAATYAALLVERALLPFALRVLPIPEEAVAAYRGIYDAAEEILAKYPEAAKLVPDMIPYGLAHVAGWAETSVLNVRIAREAKLTTVEKRIAYLRAWWNGYGAGFVDPETAAKMIREGAKLLSKIVPKELADEYEKAAIKGAGADQEAGAKILTPEERAATHACFAAAVDEVIAELKK",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_43": {
+      "design_id": "SYNTH_43",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-28",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 61,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 108,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SREEVARLAGRALELDVRLVEDLRAADPEKAEAWLEGARVPGPPVSNVTRLANAALGMLFEAAYVKLKVGGISMEEALDRLYRLQLDWALAASVEELIALGREAGKADLAACYRADQILAADPSIIPDPARAEAIAARALKGEGIDEGVALLATLPADVLIELGFTHARVGLERNYGANEEELEKARELGTAMIRELTAP",
+      "construct_sequence": "SREEVARLAGRALELDVRLVEDLRAADPEKAEAWLEGARVPGPPVSNVTRLANAALGMLFEAAYVKLKVGGISMEEALDRLYRLQLDWALAASVEELIALGREAGKADLAACYRADQILAADPSIIPDPARAEAIAARALKGEGIDEGVALLATLPADVLIELGFTHARVGLERNYGANEEELEKARELGTAMIRELTAP",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_44": {
+      "design_id": "SYNTH_44",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-20",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 121,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 71,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SPALAAALAALAALKKRVDARVAERLAKIDPAEWARAAAPIGRRLARLVAELGFPQEVVDAMLADPARAADVLGEAVIRALAEAVRRRLAALGLAELGEVVAAFLVEEARVLAQELALLFEDAYHAGASLDDLYARAEELAAALRAAAPDELTGLIRRAAVLSGLLHALVGIDVEEGGKAWPYIERTVRELYRLYQIATA",
+      "construct_sequence": "SPALAAALAALAALKKRVDARVAERLAKIDPAEWARAAAPIGRRLARLVAELGFPQEVVDAMLADPARAADVLGEAVIRALAEAVRRRLAALGLAELGEVVAAFLVEEARVLAQELALLFEDAYHAGASLDDLYARAEELAAALRAAAPDELTGLIRRAAVLSGLLHALVGIDVEEGGKAWPYIERTVRELYRLYQIATA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_45": {
+      "design_id": "SYNTH_45",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-29",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 34,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 167,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 75,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 114,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "DDAAAQAVIDAILTEGGALWAKYPELWEAVLDAHALAGALLDRAAAKTGKPLLDITPEEETPELREAKAILSGTDIRVDRLIEKYLPGKAFLFRGPLYLAGSVKAIELGKLREWLGNILDAYVPELRALGLDDADLEALTAELVRLFTLAAQDPRVLALSKEILEKEEAIQAEAAGLTDEEIRARLEEALARVEEILSKI",
+      "construct_sequence": "DDAAAQAVIDAILTEGGALWAKYPELWEAVLDAHALAGALLDRAAAKTGKPLLDITPEEETPELREAKAILSGTDIRVDRLIEKYLPGKAFLFRGPLYLAGSVKAIELGKLREWLGNILDAYVPELRALGLDDADLEALTAELVRLFTLAAQDPRVLALSKEILEKEEAIQAEAAGLTDEEIRARLEEALARVEEILSKI",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_46": {
+      "design_id": "SYNTH_46",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-30",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 76,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 129,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "PPLPPFGPPELEERVREELERAREVGIKVGNAVEGEMVARGGYTEEEVDKLVKEGADLIRNATSVEEIGIGMGMIHAGATGYAYLLLPEEKRPGLLALTAFGIAATAAVGPEAAAALMRAAFPETVAAWEEVAPAVLDKVLETIGVDADTAAVLREIDAATRGRGVDVLIEALARQALLRLHGVEVSLKEVVEALKRELL",
+      "construct_sequence": "PPLPPFGPPELEERVREELERAREVGIKVGNAVEGEMVARGGYTEEEVDKLVKEGADLIRNATSVEEIGIGMGMIHAGATGYAYLLLPEEKRPGLLALTAFGIAATAAVGPEAAAALMRAAFPETVAAWEEVAPAVLDKVLETIGVDADTAAVLREIDAATRGRGVDVLIEALARQALLRLHGVEVSLKEVVEALKRELL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_47": {
+      "design_id": "SYNTH_47",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-28",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 61,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 108,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "MKERVARLAALALERRHAMVARLAAADPAKAAAWAAGAAVPGPAVSATTRLANAALGNLFEAAYIKLKVGGITMEEALDIHFDELLKWALAASLEELIAIGREAGRADREACARADRILAADPSIIPDPARAEAIAARALRGEGIAEGVALLSTLPAEVLIELAFTHAKVGLERIYGANEEELKKARELGTEMIKTLTAP",
+      "construct_sequence": "MKERVARLAALALERRHAMVARLAAADPAKAAAWAAGAAVPGPAVSATTRLANAALGNLFEAAYIKLKVGGITMEEALDIHFDELLKWALAASLEELIAIGREAGRADREACARADRILAADPSIIPDPARAEAIAARALRGEGIAEGVALLSTLPAEVLIELAFTHAKVGLERIYGANEEELKKARELGTEMIKTLTAP",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_48": {
+      "design_id": "SYNTH_48",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-18",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 124,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 78,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GAGAALGRRLLGAILGGDPREGLALAKRLYEGLWMLGVDPERGEAILAEVRAATGLDAEIDALAAVMRALNATIIAADEELRAADPAAYAAVLTFADLVLTSKLYPEKVSPEEKKAAELFLKGEELIAEYLRGGPESYLTKGKEYVAEAAKILGLDPAQAWRGAVVHVAGSVARTPEQAAALAALDRTFEEALAAAEARL",
+      "construct_sequence": "GAGAALGRRLLGAILGGDPREGLALAKRLYEGLWMLGVDPERGEAILAEVRAATGLDAEIDALAAVMRALNATIIAADEELRAADPAAYAAVLTFADLVLTSKLYPEKVSPEEKKAAELFLKGEELIAEYLRGGPESYLTKGKEYVAEAAKILGLDPAQAWRGAVVHVAGSVARTPEQAAALAALDRTFEEALAAAEARL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_49": {
+      "design_id": "SYNTH_49",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-16",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 167,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 108,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 34,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 78,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GLGELLGQLGAILRAGLANLVAHPERAAVIRDTDAANLARLRATGNQRFVDLVQRFYLSVFNAMLRAFGWTREEGEVWLAVAGLDPALLDRLPDTISDENLAYFLSVELVVGCTHALGGDPEEVRALGRRLFRDWLEFASDAPIVQELLATFTPEELELFLDGQVDHAVAGSVAFPDRAAVEAALRVGEAGVAYARSLAA",
+      "construct_sequence": "GLGELLGQLGAILRAGLANLVAHPERAAVIRDTDAANLARLRATGNQRFVDLVQRFYLSVFNAMLRAFGWTREEGEVWLAVAGLDPALLDRLPDTISDENLAYFLSVELVVGCTHALGGDPEEVRALGRRLFRDWLEFASDAPIVQELLATFTPEELELFLDGQVDHAVAGSVAFPDRAAVEAALRVGEAGVAYARSLAA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_50": {
+      "design_id": "SYNTH_50",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-27",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 34,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 116,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 61,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GVGEAGRRLLGLYLKGLEVTIEHADEYIKYLPIHVEGAEKGTALYEAGDYVGATRTIIEADRKIAELIGNEEAVALFDELLAAAAERAELRRALYAEAGLDDADVVAILRAGVAYDRGLLTLSPEEAAAALRADTQAEIDTLRARLEGERPLSPEELRRLAAFVAAWILGGGAATAIFDPELYREMLAAARAFYEALQRA",
+      "construct_sequence": "GVGEAGRRLLGLYLKGLEVTIEHADEYIKYLPIHVEGAEKGTALYEAGDYVGATRTIIEADRKIAELIGNEEAVALFDELLAAAAERAELRRALYAEAGLDDADVVAILRAGVAYDRGLLTLSPEEAAAALRADTQAEIDTLRARLEGERPLSPEELRRLAAFVAAWILGGGAATAIFDPELYREMLAAARAFYEALQRA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_51": {
+      "design_id": "SYNTH_51",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-24",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 127,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 34,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 93,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 167,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GAGLAARLGARGARMGAWLEEHRDEVLAKTFEVERKLARELLAEAEAAGDARAAAVWRAYLEVLDWLADPENLALWERVAAATPDLVVSRAVDALAVGVLAVICLDMSDEEIEERKDELIRIYAIIHAAQAVAVLETVVATPELADRWVGMLSLSPEERAREIVRIWAEASNSPEGRRRIGERILAILKEIAEKLEAEKK",
+      "construct_sequence": "GAGLAARLGARGARMGAWLEEHRDEVLAKTFEVERKLARELLAEAEAAGDARAAAVWRAYLEVLDWLADPENLALWERVAAATPDLVVSRAVDALAVGVLAVICLDMSDEEIEERKDELIRIYAIIHAAQAVAVLETVVATPELADRWVGMLSLSPEERAREIVRIWAEASNSPEGRRRIGERILAILKEIAEKLEAEKK",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_52": {
+      "design_id": "SYNTH_52",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-22",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 89,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 167,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 120,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GLGEAALGVIRGLDAGHRTLIETSEEGAQYVDDWYAVLLRALDRLGLGAVNDEVLAAIKRHGLYAITEVVLGTLSPEQIQKAVDLGPLHAEAGLKLLEAVHGGASPEEVAAAQDAVADVDAEVMAQLRPLISEAQVEAVAEALGVSREAALALILLTLAIYGGTVAEVRLLVEGTPEQRARVAGLLAQSAAALAALLARL",
+      "construct_sequence": "GLGEAALGVIRGLDAGHRTLIETSEEGAQYVDDWYAVLLRALDRLGLGAVNDEVLAAIKRHGLYAITEVVLGTLSPEQIQKAVDLGPLHAEAGLKLLEAVHGGASPEEVAAAQDAVADVDAEVMAQLRPLISEAQVEAVAEALGVSREAALALILLTLAIYGGTVAEVRLLVEGTPEQRARVAGLLAQSAAALAALLAR",
+      "sequence_status": "source_missing_terminal_residue",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_53": {
+      "design_id": "SYNTH_53",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-31",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 77,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 135,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GAGLAGGAAAAAGLAGALAAIYSTPEGKLVHRLWLTGAVLARDEVLAVADEAAAFARRAVDEKLDDETIAREAGELHARAAVVILRAVGLDAARLAAYRRVQAAMIAALLAAADAYAAAGLDFRALYLRAVVEAELAREPELDRIPVGDAPLLPITPEAEAIAFAADRYIDALIDYRVAARVDPALGEAARAALLALVDA",
+      "construct_sequence": "GAGLAGGAAAAAGLAGALAAIYSTPEGKLVHRLWLTGAVLARDEVLAVADEAAAFARRAVDEKLDDETIAREAGELHARAAVVILRAVGLDAARLAAYRRVQAAMIAALLAAADAYAAAGLDFRALYLRAVVEAELAREPELDRIPVGDAPLLPITPEAEAIAFAADRYIDALIDYRVAARVDPALGEAARAALLALVDA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_54": {
+      "design_id": "SYNTH_54",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-32",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 34,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 167,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 111,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 54,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GAGEGVRRRLGLLVVGARGYARLTPEEQRLIGVHGIAGMKIIEEKGLPDTEEEWIETGGTRELYEAWKATLARLLAALPPPDELDEAAVERYLAILSEFLREQAPLIVGGDEKAGYPHAELEAELAADPAAWRARVERLFARADEEFRLGTPEAFERAIKYFLTGLEAGLGVAGLAGPEAVAALCARAAERAQAWLDSLR",
+      "construct_sequence": "GAGEGVRRRLGLLVVGARGYARLTPEEQRLIGVHGIAGMKIIEEKGLPDTEEEWIETGGTRELYEAWKATLARLLAALPPPDELDEAAVERYLAILSEFLREQAPLIVGGDEKAGYPHAELEAELAADPAAWRARVERLFARADEEFRLGTPEAFERAIKYFLTGLEAGLGVAGLAGPEAVAALCARAAERAQAWLDSLR",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_55": {
+      "design_id": "SYNTH_55",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-33",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 64,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 32,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 117,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 165,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "AARAAGFDAIAATPEGRRRFFELLLRLPLVYDLLMAELLLARTEGASPEEQAELRAAADNLRAHFARSTSDPAAAEAAVLPLVDLLLEILAPYRDTPEFDEAVEAALTIARTAPAFDAATPAAVRALRVAAGDAFTAAARALNAGDLDTARVHVDAGLALAAQSWAANRAAGLGPQVDTLLAASKVISAFVRKAVEEYLA",
+      "construct_sequence": "AARAAGFDAIAATPEGRRRFFELLLRLPLVYDLLMAELLLARTEGASPEEQAELRAAADNLRAHFARSTSDPAAAEAAVLPLVDLLLEILAPYRDTPEFDEAVEAALTIARTAPAFDAATPAAVRALRVAAGDAFTAAARALNAGDLDTARVHVDAGLALAAQSWAANRAAGLGPQVDTLLAASKVISAFVRKAVEEYLA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_56": {
+      "design_id": "SYNTH_56",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-34",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 117,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 33,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 166,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 78,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SAAALAAAAAGVAALGERRAAIVAAYRGGYAADMKIFGFTEAEVRELAERIRRPPFTGFTPEQLGQILLGTAAAQDAWDKVVEAAGSYEAVARAYWARRVEEVGADEEEARQAGLIHAALSLVAAELYATLSPEEAVLTLLSTRYYACLDALKEYGKKVFLLLSGDFLTAGAARLLVEDPSLNLDEATARTREIIESIRK",
+      "construct_sequence": "SAAALAAAAAGVAALGERRAAIVAAYRGGYAADMKIFGFTEAEVRELAERIRRPPFTGFTPEQLGQILLGTAAAQDAWDKVVEAAGSYEAVARAYWARRVEEVGADEEEARQAGLIHAALSLVAAELYATLSPEEAVLTLLSTRYYACLDALKEYGKKVFLLLSGDFLTAGAARLLVEDPSLNLDEATARTREIIESIRK",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_57": {
+      "design_id": "SYNTH_57",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-33",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 64,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 32,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 117,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 165,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "ADLATGLERINATPEGRRRFFELLLRLPLVYDLLMAALLLRRTEGASPEERARLTAAADNLLAHFARSTSDPERARAAVQPLVDVLLAILKPYEDTPEMDKAIEAALTIADTAPAFDAATPASVRALRVAAGDAFTAAAEALNAGDLDTAEVHVRAGLALAAQSWAANRAAGLQPQVDTLLAAVEVITAFVRKAVEDYLA",
+      "construct_sequence": "ADLATGLERINATPEGRRRFFELLLRLPLVYDLLMAALLLRRTEGASPEERARLTAAADNLLAHFARSTSDPERARAAVQPLVDVLLAILKPYEDTPEMDKAIEAALTIADTAPAFDAATPASVRALRVAAGDAFTAAAEALNAGDLDTAEVHVRAGLALAAQSWAANRAAGLQPQVDTLLAAVEVITAFVRKAVEDYLA",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_58": {
+      "design_id": "SYNTH_58",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-35",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 76,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 35,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 111,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GPGKEIGEKLLELYEETVRLMRAEPGDPRSICLYDIVFHSLLIVLDPRLAPITEPLIALNQAALDAGTAEAAAAAHIETSKRLPEIYRAAVDDPATSEDALRFLIEFTYYWAKVGSSLPSARALVEALAPVIKKIDAGTATREELRAALGAALPLIEARIAEGVAADEAATPEEVCLGFDKVFLAVLELRDVLREYIENL",
+      "construct_sequence": "GPGKEIGEKLLELYEETVRLMRAEPGDPRSICLYDIVFHSLLIVLDPRLAPITEPLIALNQAALDAGTAEAAAAAHIETSKRLPEIYRAAVDDPATSEDALRFLIEFTYYWAKVGSSLPSARALVEALAPVIKKIDAGTATREELRAALGAALPLIEARIAEGVAADEAATPEEVCLGFDKVFLAVLELRDVLREYIENL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_59": {
+      "design_id": "SYNTH_59",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-34",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 117,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 33,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 166,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 78,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SEEARRRREEGIRRLEERREEIVASYLGGLKADMAIFGFTDEEVRALAEKIRRPPFTGFTPEQLGQILLSEADAFEEWKKVVEKYGSYEAVARAYWAKKVKEVGANEEELRQAGLVHAALSLVAAELFATLSPEEAVLTLLSTRYYACLDALRKYGKKVFLLLSDDFLRAGAARLLVEDPSLNLEEARARTQEIIDAIRK",
+      "construct_sequence": "SEEARRRREEGIRRLEERREEIVASYLGGLKADMAIFGFTDEEVRALAEKIRRPPFTGFTPEQLGQILLSEADAFEEWKKVVEKYGSYEAVARAYWAKKVKEVGANEEELRQAGLVHAALSLVAAELFATLSPEEAVLTLLSTRYYACLDALRKYGKKVFLLLSDDFLRAGAARLLVEDPSLNLEEARARTQEIIDAIRK",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_60": {
+      "design_id": "SYNTH_60",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-35",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 76,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 167,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 35,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 111,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "GEGKKIGEELLERYEEMVRLMREQPGHPASITMYDIVFNRLLTVLDPRLAPITEPLIAENEAALEAGTAEAAAAAHIANSRRLPDIYRAAVDDPATSERALEFLIRFTYYWAKVASALPAARALVEALAPVIAKIDAGTATREELRAALAAALPLIEAVIAEGVAADEAATPAEVCAGFDRTFLAVLEERDVLREFIENL",
+      "construct_sequence": "GEGKKIGEELLERYEEMVRLMREQPGHPASITMYDIVFNRLLTVLDPRLAPITEPLIAENEAALEAGTAEAAAAAHIANSRRLPDIYRAAVDDPATSERALEFLIRFTYYWAKVASALPAARALVEALAPVIAKIDAGTATREELRAALAAALPLIEAVIAEGVAADEAATPAEVCAGFDRTFLAVLEERDVLREFIENL",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_61": {
+      "design_id": "SYNTH_61",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-36",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 165,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 116,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 64,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 34,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "AAALAAEIGAAAAEFAQLSLDEQIAAAIAKQQAWLDFVNSHTYEEIKALAAELAKDPRAAALVDLLRLAEVLARAVAARVRDGEAGRERLRKVLETATQYVIENSKPIHDKLVAEESIFPNYADFQRYRLEKELAILDAPTAEAAVDAVLDAIRDSLKVYKGPFHRTGLEYLVAHEAEVRAFLRAVADAAAAATRARLPR",
+      "construct_sequence": "AAALAAEIGAAAAEFAQLSLDEQIAAAIAKQQAWLDFVNSHTYEEIKALAAELAKDPRAAALVDLLRLAEVLARAVAARVRDGEAGRERLRKVLETATQYVIENSKPIHDKLVAEESIFPNYADFQRYRLEKELAILDAPTAEAAVDAVLDAIRDSLKVYKGPFHRTGLEYLVAHEAEVRAFLRAVADAAAAATRARLPR",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_62": {
+      "design_id": "SYNTH_62",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-34",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 117,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 33,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 166,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 78,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "ALAALLARAAGIAALGAARAAIVAAYRGGLAADMAIFGFTEAEVEALARRIRRPPFTGFTPEQLGQILLGTAAFQAAWQALVDAAGSYEAVARAYWERKVAEVGANEEELRQAALIHAALSLVAAELFATLTPEEAVLTLLSTRYYACLDALKEYGPKVFLLLSDDFLRAGAARLLVEDPSLNLEEATARTREIIEAIRK",
+      "construct_sequence": "ALAALLARAAGIAALGAARAAIVAAYRGGLAADMAIFGFTEAEVEALARRIRRPPFTGFTPEQLGQILLGTAAFQAAWQALVDAAGSYEAVARAYWERKVAEVGANEEELRQAALIHAALSLVAAELFATLTPEEAVLTLLSTRYYACLDALKEYGPKVFLLLSDDFLRAGAARLLVEDPSLNLEEATARTREIIEAIRK",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "SYNTH_63": {
+      "design_id": "SYNTH_63",
+      "reaction": "SYNTH_",
+      "parent_array": "BH1.8",
+      "backbone_group": "SYNTH_-source-37",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 23,
+          "position": 165,
+          "resname": "HIS",
+          "functional_atoms": [
+            "ND1",
+            "NE2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 26,
+          "position": 125,
+          "resname": "GLU",
+          "functional_atoms": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "parent_chain": "B",
+          "parent_pos": 6,
+          "position": 36,
+          "resname": "ASP",
+          "functional_atoms": [
+            "OD1",
+            "OD2"
+          ]
+        },
+        {
+          "parent_chain": "E",
+          "parent_pos": 3,
+          "position": 71,
+          "resname": "TRP",
+          "functional_atoms": [
+            "NE1"
+          ]
+        }
+      ],
+      "sequence": "SPALEAALEAAGPRAAAAIERLRPLFDYLVTISKADIDPNLPAEERERIAKAIDDFFYGRPGFALAAQGVWFRHMAEITPEGPTREAYRAGAEGVLRILRGEDLEAGLEGLRRGLEEVVRVNAKEEALEPELRKELETVTGEEVVARAERLFAEGRIVEAGATLHTGAQHPKTAPVASKWLRDRNAALLERGFAELAGVF",
+      "construct_sequence": "SPALEAALEAAGPRAAAAIERLRPLFDYLVTISKADIDPNLPAEERERIAKAIDDFFYGRPGFALAAQGVWFRHMAEITPEGPTREAYRAGAEGVLRILRGEDLEAGLEGLRRGLEEVVRVNAKEEALEPELRKELETVTGEEVVARAERLFAEGRIVEAGATLHTGAQHPKTAPVASKWLRDRNAALLERGFAELAGVF",
+      "sequence_status": "exact",
+      "array_file": "SYNTH__array_A.pdb"
+    },
+    "LYASE_01": {
+      "design_id": "LYASE_01",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_01",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 25,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 123,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 73,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 177,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MSEEEKRKKEEEEEYKKKLEEAREYLEKTMGKFTSLLLKAAGREDLIPTYAPLSSEYVKNVPDEKLLEIKEKNEKLGEKAKEKEEEFEEYKKLLLELASKDLSPEEAKLVGLGSLAFFLGVGKYEGMEKFYELWEEFKKVASPSVLDALREFFAGLYEKIAKSKTLEEFLEGVFEGYVEFMEFIFENYDELLEKVKELAK",
+      "construct_sequence": "MSEEEKRKKEEEEEYKKKLEEAREYLEKTMGKFTSLLLKAAGREDLIPTYAPLSSEYVKNVPDEKLLEIKEKNEKLGEKAKEKEEEFEEYKKLLLELASKDLSPEEAKLVGLGSLAFFLGVGKYEGMEKFYELWEEFKKVASPSVLDALREFFAGLYEKIAKSKTLEEFLEGVFEGYVEFMEFIFENYDELLEKVKELAK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_02": {
+      "design_id": "LYASE_02",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_01",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 25,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 123,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 73,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 177,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MSKEELEKLKKEEERKKEIEEARRYLERTMKRFTTLLLKAAGREDLIPELAPAASEYVKNIPDEELLEILKKNKELGEKAKKLEEEFEKLKETFLTLAGKDLSPEEARLVGLGSLAFFLGIGKAKGEEYFYELWEEFVKVASPAVLEALREFFRGLFEKINKAKTKEEFLKGVYDGYKEFMDFIFNNFEELVEKVLELSK",
+      "construct_sequence": "MSKEELEKLKKEEERKKEIEEARRYLERTMKRFTTLLLKAAGREDLIPELAPAASEYVKNIPDEELLEILKKNKELGEKAKKLEEEFEKLKETFLTLAGKDLSPEEARLVGLGSLAFFLGIGKAKGEEYFYELWEEFVKVASPAVLEALREFFRGLFEKINKAKTKEEFLKGVYDGYKEFMDFIFNNFEELVEKVLELSK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_03": {
+      "design_id": "LYASE_03",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_03",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 177,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 119,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 82,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 26,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEKLKEILIELAKLAGDPSEESQKEYLGKAIAFMGALALAALDPSLQSPEALAELTEELLPLGEEGAKTLSEEEIKEITDFNLSMASYFGDMTPEELVAAVAAAPSALLALTIAVGGIKGVAVKDPSKVPEYVEAFLEGLGTWAAKHPEEWHAFFAAMGEEILADPSKLAENMAKVYKDLVDELKKLLPEAVKLYHEVKA",
+      "construct_sequence": "MEKLKEILIELAKLAGDPSEESQKEYLGKAIAFMGALALAALDPSLQSPEALAELTEELLPLGEEGAKTLSEEEIKEITDFNLSMASYFGDMTPEELVAAVAAAPSALLALTIAVGGIKGVAVKDPSKVPEYVEAFLEGLGTWAAKHPEEWHAFFAAMGEEILADPSKLAENMAKVYKDLVDELKKLLPEAVKLYHEVKA",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_04": {
+      "design_id": "LYASE_04",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_03",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 177,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 119,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 82,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 26,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MERLKELLIELAKLAGDPSEEKQREYLGKAIAFLGALALAALRPELQSPEALAELTEELLPLGEKGAETLSEEEFQFISDFNLSAADDFADATPEELVEAIVAAPSIELALAIAVLGIKGVAVKDASKVPEYVEAFLRGLGEWAKRHPEEVRAFFEGAGRRLVEDPSTLAQRMADLYKELVKRLKELRPQAKALLEEVKK",
+      "construct_sequence": "MERLKELLIELAKLAGDPSEEKQREYLGKAIAFLGALALAALRPELQSPEALAELTEELLPLGEKGAETLSEEEFQFISDFNLSAADDFADATPEELVEAIVAAPSIELALAIAVLGIKGVAVKDASKVPEYVEAFLRGLGEWAKRHPEEVRAFFEGAGRRLVEDPSTLAQRMADLYKELVKRLKELRPQAKALLEEVKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_05": {
+      "design_id": "LYASE_05",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_03",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 177,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 119,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 82,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 26,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEKLKEILIELAKLAGDPSEESQREYLGKAIAFLGALALAALDPSRRSPEAIAQLTEELLPLGREGAKTLSEEEFKYITEFNLKAGEYFKDVTPEELVKAVVAAPSPELALTIAVSGIKGVAVEDKSKVPEYVDAFIEGLGEWAKKHPEEVAAFFEAMGRELLADPSTLAERMARVYRDLVKELEKLLPEAVALVEEVKK",
+      "construct_sequence": "MEKLKEILIELAKLAGDPSEESQREYLGKAIAFLGALALAALDPSRRSPEAIAQLTEELLPLGREGAKTLSEEEFKYITEFNLKAGEYFKDVTPEELVKAVVAAPSPELALTIAVSGIKGVAVEDKSKVPEYVDAFIEGLGEWAKKHPEEVAAFFEAMGRELLADPSTLAERMARVYRDLVKELEKLLPEAVALVEEVKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_06": {
+      "design_id": "LYASE_06",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_03",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 177,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 119,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 82,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 26,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEKVREILIELAKLAGDPSEEAQRKYLGKAIAFFAALALSALDPALRSPEALAALFEELLPVGEEGAEGLSEEEKEKIFRFNREVGLKFKDVTPEELVAAIVAADSPELALTIGLGAVKGHAVLDPSKVREYVEAFLRGLGEARARHPEAWDAFFRAAGRRLLADPSRLAERAAGLYADLVSRLESLLPEALALVEEVKK",
+      "construct_sequence": "MEKVREILIELAKLAGDPSEEAQRKYLGKAIAFFAALALSALDPALRSPEALAALFEELLPVGEEGAEGLSEEEKEKIFRFNREVGLKFKDVTPEELVAAIVAADSPELALTIGLGAVKGHAVLDPSKVREYVEAFLRGLGEARARHPEAWDAFFRAAGRRLLADPSRLAERAAGLYADLVSRLESLLPEALALVEEVKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_07": {
+      "design_id": "LYASE_07",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_07",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 177,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 126,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 69,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "AEEEAKKIIEKGRKFMEEHGREYVEKVLEEVGKFLAKVAKDPVLLAGLTKLDPRFANLNLSREERLELYIWIAGFGNKVAAEALREEGLEKAAEIFEKASKKALKGVELAKEKGVEEAIKYALEANAENGGAALLALKESGKGVPLVERLLRKAKEEPEKAGEYFLGALVLGFSIIKGLAFDPDNEVLREAAERVRELLG",
+      "construct_sequence": "AEEEAKKIIEKGRKFMEEHGREYVEKVLEEVGKFLAKVAKDPVLLAGLTKLDPRFANLNLSREERLELYIWIAGFGNKVAAEALREEGLEKAAEIFEKASKKALKGVELAKEKGVEEAIKYALEANAENGGAALLALKESGKGVPLVERLLRKAKEEPEKAGEYFLGALVLGFSIIKGLAFDPDNEVLREAAERVRELLG",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_08": {
+      "design_id": "LYASE_08",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_08",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 178,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 22,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 76,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 128,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "LSPAEREELRRRLRLLAIFGAKGLLNRGEELEVTPEDEPYLERGRELAEKGIELYEEYPEVIDYLKPHLEELKRINEEESLEFLEVIEEAPEELQPLLRREMAFAYAALSTLREKAKELGEDEDLNYYGLAAVHQALMRVLEEVRREDPSLSEEEALEKAIERTRELLKNPKEIADYYVEATYRMLEEARALGEEIRGLH",
+      "construct_sequence": "LSPAEREELRRRLRLLAIFGAKGLLNRGEELEVTPEDEPYLERGRELAEKGIELYEEYPEVIDYLKPHLEELKRINEEESLEFLEVIEEAPEELQPLLRREMAFAYAALSTLREKAKELGEDEDLNYYGLAAVHQALMRVLEEVRREDPSLSEEEALEKAIERTRELLKNPKEIADYYVEATYRMLEEARALGEEIRGLH",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_09": {
+      "design_id": "LYASE_09",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_09",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 122,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 65,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEEALEASREAIELDPEGAKEVAELNREAGRIVEEAGSYEEVAKKVLEAAKEGKLSDETIIAAAKGLVYTPEGREVARKTAEEAEKLAKESEGEERKRLALLSFLLRLLVEIYEKSKDDEGYLVLAGVHWLAAKIAKKELEKNPEWYYDVEGIEEAFKKGLEEAAKAPREEIIKAGLDYFKEAKKIMEKGNKELKELLFK",
+      "construct_sequence": "MEEALEASREAIELDPEGAKEVAELNREAGRIVEEAGSYEEVAKKVLEAAKEGKLSDETIIAAAKGLVYTPEGREVARKTAEEAEKLAKESEGEERKRLALLSFLLRLLVEIYEKSKDDEGYLVLAGVHWLAAKIAKKELEKNPEWYYDVEGIEEAFKKGLEEAAKAPREEIIKAGLDYFKEAKKIMEKGNKELKELLFK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_10": {
+      "design_id": "LYASE_10",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_09",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 122,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 65,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEKALEAAREAIKENPEEAKEVAELNREAGKVVEEAGSYEEVAKKVLELAEKGKLSDDAIIAAAKGLTYTPEGVEVALKTAEEAKEKAKKSEGEGKERLTLLSFLLELQAELTLQSKDDEGYLTLVTVYWLAAKIAKEYLEKNPEASTDYEGIKEAFEKGLEEALKAPAEEIKKAGFDYFKNAKKILKKGNKELRELLFE",
+      "construct_sequence": "MEKALEAAREAIKENPEEAKEVAELNREAGKVVEEAGSYEEVAKKVLELAEKGKLSDDAIIAAAKGLTYTPEGVEVALKTAEEAKEKAKKSEGEGKERLTLLSFLLELQAELTLQSKDDEGYLTLVTVYWLAAKIAKEYLEKNPEASTDYEGIKEAFEKGLEEALKAPAEEIKKAGFDYFKNAKKILKKGNKELRELLFE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_11": {
+      "design_id": "LYASE_11",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_09",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 122,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 65,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEKALEAARKAIEANPELAAKAAELNKKAGEIVEEAGSYEEVAKKILEAAKEGKLSYNAIIAAAKGLAYTPEGQKVALETAEKAEEEAKKSSGESKEKLILLSFLLRLQVKLKEESEDDEGYLTLATVYWLAAKIAKKKLEEDPSLAESLEGIEKAFKEGLEEAEKAPEEEIIKAGKDYFENAIGIMTKGNEELKKLLFS",
+      "construct_sequence": "MEKALEAARKAIEANPELAAKAAELNKKAGEIVEEAGSYEEVAKKILEAAKEGKLSYNAIIAAAKGLAYTPEGQKVALETAEKAEEEAKKSSGESKEKLILLSFLLRLQVKLKEESEDDEGYLTLATVYWLAAKIAKKKLEEDPSLAESLEGIEKAFKEGLEEAEKAPEEEIIKAGKDYFENAIGIMTKGNEELKKLLFS",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_12": {
+      "design_id": "LYASE_12",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_09",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 122,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 65,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEKALEASREAIKLNPELAKKVAELNEEAGRIVKEAGSYEEVAEKILEAAREGKLSRETIIAAAKGLVYTPEGQEVARATAERAEEAARESEGEGRERLTLLAFLLRLLVELYEASEDDEGYLVLAGVHWLAAQIAKKKLEENPEAALDIEAIEKAFEEGLEEAAKAPEEEIIKAGLDYFEEAQKIMEKGNKELKELLFS",
+      "construct_sequence": "MEKALEASREAIKLNPELAKKVAELNEEAGRIVKEAGSYEEVAEKILEAAREGKLSRETIIAAAKGLVYTPEGQEVARATAERAEEAARESEGEGRERLTLLAFLLRLLVELYEASEDDEGYLVLAGVHWLAAQIAKKKLEENPEAALDIEAIEKAFEEGLEEAAKAPEEEIIKAGLDYFEEAQKIMEKGNKELKELLFS",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_13": {
+      "design_id": "LYASE_13",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_09",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 122,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 65,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEKALEAARKAIEEHPEEAKEVAELNKKAGEIVKEAGSYEEVAKKVLELAREGKLSDDAIIAAAKGLAYDEEGQEVALKTAEEARKAAEESSGKGKERLTLLSFLLRLQVRLTRESEDDEGYLTLATVYWLAAKIAKKKLEEDPSASTDLEGIEKAFEEGLEEAKKAPEEEILKAGFDYFEKAKEIMEKGNKELRELLFK",
+      "construct_sequence": "MEKALEAARKAIEEHPEEAKEVAELNKKAGEIVKEAGSYEEVAKKVLELAREGKLSDDAIIAAAKGLAYDEEGQEVALKTAEEARKAAEESSGKGKERLTLLSFLLRLQVRLTRESEDDEGYLTLATVYWLAAKIAKKKLEEDPSASTDLEGIEKAFEEGLEEAKKAPEEEILKAGFDYFEKAKEIMEKGNKELRELLFK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_14": {
+      "design_id": "LYASE_14",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_14",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 125,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 70,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "FEKALKRGREFYEKDPEGFKKMMELNEELADLAYKLIEEGKIEKIVELAAEYYKKGDELTAALVLAALVKGIALHDLPEEYVEKAAEYAKKLIGEEWGEFIRGLVAFLRKLKEAFPDPEELHLAYFGYVTALFLAIERLKENPELYKDKPYFDRILLTAEEILNDESTLPELEKYAEFYLTEVMEKLEKIKKELEKILKE",
+      "construct_sequence": "FEKALKRGREFYEKDPEGFKKMMELNEELADLAYKLIEEGKIEKIVELAAEYYKKGDELTAALVLAALVKGIALHDLPEEYVEKAAEYAKKLIGEEWGEFIRGLVAFLRKLKEAFPDPEELHLAYFGYVTALFLAIERLKENPELYKDKPYFDRILLTAEEILNDESTLPELEKYAEFYLTEVMEKLEKIKKELEKILKE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_15": {
+      "design_id": "LYASE_15",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_14",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 125,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 70,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "FEKALEYGRRFYEEDPEGFERMMKLNFELAKLAKELVEKGKIREVIELAAEYYKKGDELTAALVLAALVKGMALYDLPEEYVEEAAAYAEELIGPEWGEFIRGLVAFLRELKKAFPDPEELALAYFGFVTFLFLAIDELKKDPSLYADEPFFDRILKKAEELLNDESTLPKAREYARFYLTEVMEKLEEIRKKLEEILEK",
+      "construct_sequence": "FEKALEYGRRFYEEDPEGFERMMKLNFELAKLAKELVEKGKIREVIELAAEYYKKGDELTAALVLAALVKGMALYDLPEEYVEEAAAYAEELIGPEWGEFIRGLVAFLRELKKAFPDPEELALAYFGFVTFLFLAIDELKKDPSLYADEPFFDRILKKAEELLNDESTLPKAREYARFYLTEVMEKLEEIRKKLEEILEK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_16": {
+      "design_id": "LYASE_16",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_14",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 125,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 70,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "FEKALEWGRYFYAKDPEGFKKMMDLNEEMAKLGAELVKQGKIEEVVELAAEYYKKGDELTAALVLAVLVKAMALYDLPEEYVEKAAKLAEEKIGPEWGEFIRGLVAFLRELKAAFPDPEELALAYFGFVTALLLAIEELKKNPELYKDKPFFERILLTAEEILNDPSKLPELEKYAEFYLTEVMKKLEEIRKKMEEILKK",
+      "construct_sequence": "FEKALEWGRYFYAKDPEGFKKMMDLNEEMAKLGAELVKQGKIEEVVELAAEYYKKGDELTAALVLAVLVKAMALYDLPEEYVEKAAKLAEEKIGPEWGEFIRGLVAFLRELKAAFPDPEELALAYFGFVTALLLAIEELKKNPELYKDKPFFERILLTAEEILNDPSKLPELEKYAEFYLTEVMKKLEEIRKKMEEILKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_17": {
+      "design_id": "LYASE_17",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_17",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 135,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 81,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MTPEEEARAAVDSFPEALRQRAWDLNVKSAEKLAKYGIEKVTELALKLLKEIFEKYVEGKITREDLPEVVKKILVLLSLVKATAIYSKEGLEKILELLKEIAKELRERGETLLAEAIDYLIEALEKLHKGDADGYLTLLTIALYLYFKHIVENGARDPELAAAVRPLVEGGYEAVARYYFEVFAPKLEEGTEEAVKLFEE",
+      "construct_sequence": "MTPEEEARAAVDSFPEALRQRAWDLNVKSAEKLAKYGIEKVTELALKLLKEIFEKYVEGKITREDLPEVVKKILVLLSLVKATAIYSKEGLEKILELLKEIAKELRERGETLLAEAIDYLIEALEKLHKGDADGYLTLLTIALYLYFKHIVENGARDPELAAAVRPLVEGGYEAVARYYFEVFAPKLEEGTEEAVKLFEE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_18": {
+      "design_id": "LYASE_18",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_17",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 135,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 81,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MSDEELARAAVDSFPEAERQRAWDLNVKSAEKLAKFGIEKVTELALEKLKEIYKKFIEGKITKEDLPKLIEEILILLALIKATAIYSEEGLEKILEEYKKIAEELRKKGYTLLAEAIDYLIKALKALHAGDADGYLTLLTIALYLYFKHIVDNGKFDPELAEKVRPLVEGGYEAVARYYFEVFAPKLEEGTEKAVKLFEE",
+      "construct_sequence": "MSDEELARAAVDSFPEAERQRAWDLNVKSAEKLAKFGIEKVTELALEKLKEIYKKFIEGKITKEDLPKLIEEILILLALIKATAIYSEEGLEKILEEYKKIAEELRKKGYTLLAEAIDYLIKALKALHAGDADGYLTLLTIALYLYFKHIVDNGKFDPELAEKVRPLVEGGYEAVARYYFEVFAPKLEEGTEKAVKLFEE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_19": {
+      "design_id": "LYASE_19",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_17",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 135,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 81,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MSDEEEAAAAVHSFPQELRDRAWNLNVESAEKLAKYGIEKVTERAVELLKELYENFVEGKITREDLPKVLEDLLVLLALVKATTIYSEEGLEKIIALLKEIAEKLRELGYTLLAEAIDYLIEALKKLHEGDADGYLTLLTIALYLYFKYIVENGHLDPELAALVKPLVEGGYEAVARYYFEVFAPKLEEGAEKAVKLFEE",
+      "construct_sequence": "MSDEEEAAAAVHSFPQELRDRAWNLNVESAEKLAKYGIEKVTERAVELLKELYENFVEGKITREDLPKVLEDLLVLLALVKATTIYSEEGLEKIIALLKEIAEKLRELGYTLLAEAIDYLIEALKKLHEGDADGYLTLLTIALYLYFKYIVENGHLDPELAALVKPLVEGGYEAVARYYFEVFAPKLEEGAEKAVKLFEE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_20": {
+      "design_id": "LYASE_20",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_17",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 135,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 81,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MTDLEKAREAVLSLPKELRERAWKLNVESAEELAKFGIEKVLEKALELTKELAELYFEGKITPEDLPEVAKKMLILLAYIKAATIKSKEGLEKIIKLYEEIAEELRKRGETLLAEAIEYLIKALEALHKGDAEGYLSLLTVALYKYYKWLVEKGDKFPELAALHKPLVEGGYEAVARYYFEVFAPAFEKGAKEAVESFKK",
+      "construct_sequence": "MTDLEKAREAVLSLPKELRERAWKLNVESAEELAKFGIEKVLEKALELTKELAELYFEGKITPEDLPEVAKKMLILLAYIKAATIKSKEGLEKIIKLYEEIAEELRKRGETLLAEAIEYLIKALEALHKGDAEGYLSLLTVALYKYYKWLVEKGDKFPELAALHKPLVEGGYEAVARYYFEVFAPAFEKGAKEAVESFKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_21": {
+      "design_id": "LYASE_21",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_17",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 135,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 81,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 26,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 179,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MTDEERALAAVRSLPEELREYAWKLNVESAEKLEKFGIEKVTEIALKKLEELSELYFEGKITPEDLPEVFRKMLILLAYIKATAIKDEKGLEKILEKLREIAEELRKKGETLLAEALEILIEALKALHKGDADGYLSLLTIALHKYFQWVVSQGDKFPELAAAVQPLVDGGYEAVARYYFEVFAPKFEEGAKEAVEEFKK",
+      "construct_sequence": "MTDEERALAAVRSLPEELREYAWKLNVESAEKLEKFGIEKVTEIALKKLEELSELYFEGKITPEDLPEVFRKMLILLAYIKATAIKDEKGLEKILEKLREIAEELRKKGETLLAEALEILIEALKALHKGDADGYLSLLTIALHKYFQWVVSQGDKFPELAAAVQPLVDGGYEAVARYYFEVFAPKFEEGAKEAVEEFKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_22": {
+      "design_id": "LYASE_22",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_22",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 176,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 122,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 74,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 25,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "NLLEFWIKFLEGLVKSLSEEGREDYREGLGGLLRRAARGLEKLDPSLKEAIELVRRAAEKAGPNLTDEEILEINLEAGRAGKIVVEKGVEKVIDNGIKLIKENPLDLELLLEVTAALTVIAKGAYFDPSVVELLKKKAEELKKEGDDFTAFILELLAETGEKFAELAKEENGGEKYLEWLFTVVREEIEKKIEELKKKLE",
+      "construct_sequence": "NLLEFWIKFLEGLVKSLSEEGREDYREGLGGLLRRAARGLEKLDPSLKEAIELVRRAAEKAGPNLTDEEILEINLEAGRAGKIVVEKGVEKVIDNGIKLIKENPLDLELLLEVTAALTVIAKGAYFDPSVVELLKKKAEELKKEGDDFTAFILELLAETGEKFAELAKEENGGEKYLEWLFTVVREEIEKKIEELKKKLE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_23": {
+      "design_id": "LYASE_23",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_22",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 176,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 122,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 74,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 25,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "NLLEFWIEYLRELVDSLSEEGREVYKNSLGETLKLAAEGLKLADPSMKEAIELVEKAAEKAGPNLTDEEIGEINLKAGEAGEIVMKKGYKPVVDKAIELWKKNPLDKEILLKVTNAITVIAKGSYKYPEVVDYLREKAKELRKEGDDFLALILELLAETGEKWAELAKEKEGTKKYLEWLFSKVKGRIEEKIKELEKELK",
+      "construct_sequence": "NLLEFWIEYLRELVDSLSEEGREVYKNSLGETLKLAAEGLKLADPSMKEAIELVEKAAEKAGPNLTDEEIGEINLKAGEAGEIVMKKGYKPVVDKAIELWKKNPLDKEILLKVTNAITVIAKGSYKYPEVVDYLREKAKELRKEGDDFLALILELLAETGEKWAELAKEKEGTKKYLEWLFSKVKGRIEEKIKELEKELK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_24": {
+      "design_id": "LYASE_24",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_22",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 176,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 122,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 74,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 25,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "DLKKFYIEYLEGLVESLSEEGLKVYKEGLGELLTRAAEGLELLDPSLKEAIEKVREAAKKAGPNLTDEQIKEINLEAGEAGKIVIEKGYKPVVENGIKLIKENPLDLELLLKVTNALTVIAKGAVYNPEVVEYLKKKAEELEKEGDTFTAFILRLLAETGEKWAELAKEENGGKKYLEWLFTEVRKEIEERIEELKKELE",
+      "construct_sequence": "DLKKFYIEYLEGLVESLSEEGLKVYKEGLGELLTRAAEGLELLDPSLKEAIEKVREAAKKAGPNLTDEQIKEINLEAGEAGKIVIEKGYKPVVENGIKLIKENPLDLELLLKVTNALTVIAKGAVYNPEVVEYLKKKAEELEKEGDTFTAFILRLLAETGEKWAELAKEENGGKKYLEWLFTEVRKEIEERIEELKKELE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_25": {
+      "design_id": "LYASE_25",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_25",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 123,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 62,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "NKELQEIADKIYNGLKSLSGKEYYEWVKNAPEKFEKNKKIFLEDPSKLDFDGFFTVITATLKGVLGKSKLEEELKKLAEIIEKTVSLLSKVNPFWLKLAEAGLLFEEIAKKLYKENPEIVEEYFESLGNTFEEALEVVEKLNTIPRGVLFILLAGMAIHASKFKELSKEEIEEVFEFNKKMAEIGLPFIEEALEALKKKE",
+      "construct_sequence": "NKELQEIADKIYNGLKSLSGKEYYEWVKNAPEKFEKNKKIFLEDPSKLDFDGFFTVITATLKGVLGKSKLEEELKKLAEIIEKTVSLLSKVNPFWLKLAEAGLLFEEIAKKLYKENPEIVEEYFESLGNTFEEALEVVEKLNTIPRGVLFILLAGMAIHASKFKELSKEEIEEVFEFNKKMAEIGLPFIEEALEALKKKE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_26": {
+      "design_id": "LYASE_26",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_26",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 124,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 76,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEELVEKALELAPKKAKENRKPYFDFVMKYVEDPELLRRTLAEGARKFAEAVALRRGEEAERLLAEAAFAVIVGAKGYVVAGDKERLDELKAMLEEMAESVRTAQLLVAAFGIIEKLIDDPKKYIGAITAFLGTVEELEKEGPLSLEELKAIAEAIIENADKLVDVSDEEVAKMDAFNKRMGEIAIPLLEAALEALRASL",
+      "construct_sequence": "MEELVEKALELAPKKAKENRKPYFDFVMKYVEDPELLRRTLAEGARKFAEAVALRRGEEAERLLAEAAFAVIVGAKGYVVAGDKERLDELKAMLEEMAESVRTAQLLVAAFGIIEKLIDDPKKYIGAITAFLGTVEELEKEGPLSLEELKAIAEAIIENADKLVDVSDEEVAKMDAFNKRMGEIAIPLLEAALEALRASL",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_27": {
+      "design_id": "LYASE_27",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_25",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 123,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 62,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEEYEKILDEIVNGLRNMSGEEYYEMVLNAEKYYYPAVEKFLEDPSSLNGDEFFTVFTLSLKGVLAAGDLDTLLPKYAKIIEETIKEMSKKDPFWLDFAKAALKFEKVFQEEYEKNPEVVDEYFRANGVSPQEALDYALKFDDISRGVLLILLAGMAIQGLKLLSLSEEQREKVFAFNRSMKDIGLEFVDKALEALEKKK",
+      "construct_sequence": "MEEYEKILDEIVNGLRNMSGEEYYEMVLNAEKYYYPAVEKFLEDPSSLNGDEFFTVFTLSLKGVLAAGDLDTLLPKYAKIIEETIKEMSKKDPFWLDFAKAALKFEKVFQEEYEKNPEVVDEYFRANGVSPQEALDYALKFDDISRGVLLILLAGMAIQGLKLLSLSEEQREKVFAFNRSMKDIGLEFVDKALEALEKKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_28": {
+      "design_id": "LYASE_28",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_25",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 123,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 62,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEKLEELAKKILDFLESMSGQDYYEMVKNFEEYFEKAKKKFLEDPSKLNFGEFFTVITYTLKGVLGKADLEEEFPKLAEVIRETLEILSKKDPFWLDLAEAGLLFEEVAEKYYKEDPEIVEEYFSSLGVSFEEALEVALKFDKIPRGILLILLAGMAIHARKLKDLSEEERKEVFEFNKKMAEIGMKLVEEALKELEKKK",
+      "construct_sequence": "MEKLEELAKKILDFLESMSGQDYYEMVKNFEEYFEKAKKKFLEDPSKLNFGEFFTVITYTLKGVLGKADLEEEFPKLAEVIRETLEILSKKDPFWLDLAEAGLLFEEVAEKYYKEDPEIVEEYFSSLGVSFEEALEVALKFDKIPRGILLILLAGMAIHARKLKDLSEEERKEVFEFNKKMAEIGMKLVEEALKELEKKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_29": {
+      "design_id": "LYASE_29",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_26",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 124,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 76,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEELVEKALELAPEAAKENAQPYYDFVKKYIEDKELLKKEIEEGSKNFAKALELKEGEEAEELLKKSAFAVIVYAKGLALSGDEEKFEELLEKIKEMAESLETARLLYAALLIIKKLIKDPKKYFGAITAFLGVVERLEKERPLSLEELVAIAEAIIERAEELQAFTDEQVEEMRKFNEEAGKLAIEYFEKALEELKKKK",
+      "construct_sequence": "MEELVEKALELAPEAAKENAQPYYDFVKKYIEDKELLKKEIEEGSKNFAKALELKEGEEAEELLKKSAFAVIVYAKGLALSGDEEKFEELLEKIKEMAESLETARLLYAALLIIKKLIKDPKKYFGAITAFLGVVERLEKERPLSLEELVAIAEAIIERAEELQAFTDEQVEEMRKFNEEAGKLAIEYFEKALEELKKKK",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_30": {
+      "design_id": "LYASE_30",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_26",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 124,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 76,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEELVKRALELAPRTAKERREPYFEFVSRYIDDPELFRREMEEGARLFEEALRLRTGPEAERLLREAAFAVIVGAKGFAVAGDEERFNRLVEALREMAEDVPTARLLVAAFEIIKRLIDDPEKYIGAVTAFLGVVEELEKERPLSLEELVAIAEAIIERADELVDVSKEEVERADAFNRRAGEVAVPYLDRALDAVEAER",
+      "construct_sequence": "MEELVKRALELAPRTAKERREPYFEFVSRYIDDPELFRREMEEGARLFEEALRLRTGPEAERLLREAAFAVIVGAKGFAVAGDEERFNRLVEALREMAEDVPTARLLVAAFEIIKRLIDDPEKYIGAVTAFLGVVEELEKERPLSLEELVAIAEAIIERADELVDVSKEEVERADAFNRRAGEVAVPYLDRALDAVEAER",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_31": {
+      "design_id": "LYASE_31",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_31",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 120,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 62,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MMEKAEEAIKEAIENRDERVEPYVERAKKLEKEIKKYVEAGVEAIVQAIKDGDLLVLAMLLKGLFYHGFYGKEEEAIELLERLAEAVPTLEGRLMALLYAELLRYVKEKGISKEEFAPLYLTVILILLPTYKKLVEEGVLSEETSLEELREIIRLVIERTPEPSEKIKKATEEVEPINEKMGELLSFEEMKEVVEGVANS",
+      "construct_sequence": "MMEKAEEAIKEAIENRDERVEPYVERAKKLEKEIKKYVEAGVEAIVQAIKDGDLLVLAMLLKGLFYHGFYGKEEEAIELLERLAEAVPTLEGRLMALLYAELLRYVKEKGISKEEFAPLYLTVILILLPTYKKLVEEGVLSEETSLEELREIIRLVIERTPEPSEKIKKATEEVEPINEKMGELLSFEEMKEVVEGVANS",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_32": {
+      "design_id": "LYASE_32",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_31",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 120,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 62,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MLEKAKEAIKEAIENRDELVEPYVERAKKLAEEIKKYVEGGVEAIVEAIKNGDLEVLAMLLKGIFYHGFYGEREEAIELLEKLAKAVKNLEQRLMSLLYAELLRYMEEKGISWEEFAPQYLTLITILLPTYEKLKEAGVVTESTSLEELREIIKLVLENLPEPSELEKEATKEVEPINKKMGEYLSFEELKEVVEGVANG",
+      "construct_sequence": "MLEKAKEAIKEAIENRDELVEPYVERAKKLAEEIKKYVEGGVEAIVEAIKNGDLEVLAMLLKGIFYHGFYGEREEAIELLEKLAKAVKNLEQRLMSLLYAELLRYMEEKGISWEEFAPQYLTLITILLPTYEKLKEAGVVTESTSLEELREIIKLVLENLPEPSELEKEATKEVEPINKKMGEYLSFEELKEVVEGVANG",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_33": {
+      "design_id": "LYASE_33",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_31",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 120,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 62,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MMEEAERAIEEAIKEIDERAEKYVERAKWMIEEVEKYVEAGLQAVIDAILNGDMIVLAMFLKGIFFHGLKGKVEEAIELLRRLAEAVPYLEGRLIALMYALFLEYVTEKGLSLEESYPIYLSVILVLLPTFEKLVEKGVLSEETSLEELEELIRLVIEKTPEPSEKVKEYVKEVAPINEKMGELLSFEEGREVVEGVAAA",
+      "construct_sequence": "MMEEAERAIEEAIKEIDERAEKYVERAKWMIEEVEKYVEAGLQAVIDAILNGDMIVLAMFLKGIFFHGLKGKVEEAIELLRRLAEAVPYLEGRLIALMYALFLEYVTEKGLSLEESYPIYLSVILVLLPTFEKLVEKGVLSEETSLEELEELIRLVIEKTPEPSEKVKEYVKEVAPINEKMGELLSFEEGREVVEGVAAA",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_34": {
+      "design_id": "LYASE_34",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_34",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 126,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 69,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MREAVEEALARARERRDELVGRYMAWAREFYNNPELQEEILEGAKEAIRDPSDPEKMKALGIALAIAIKGAVFSSEEEIERARRLLERLGKLSPEHAKLAEFMLALLDAMVTLRETLSREDFALAYLGLLMVVLLALSEGDVETATAALRLVAEGEYEPFLELAAPYREEAEEALRINEGLVPLGLRFLEELERVVEEVE",
+      "construct_sequence": "MREAVEEALARARERRDELVGRYMAWAREFYNNPELQEEILEGAKEAIRDPSDPEKMKALGIALAIAIKGAVFSSEEEIERARRLLERLGKLSPEHAKLAEFMLALLDAMVTLRETLSREDFALAYLGLLMVVLLALSEGDVETATAALRLVAEGEYEPFLELAAPYREEAEEALRINEGLVPLGLRFLEELERVVEEVE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_35": {
+      "design_id": "LYASE_35",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_31",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 120,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 62,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MEEAALKAIEEAIKNREKIVKEYVERAKEMIEKLKEYVKKGKEAIVDAILNGDMDVLAMFVKGIFFHGLRGREDEAIELLERLAEAVKTLEGRLIFLTYAEMLRYIRERGISREEFWPLYLSLITVLLPTFERLVKEGVLSEETSLEELRDLIRLVWERTPEPSELERKATEEVAPINEEAAELISFEEGKEVVEGVASA",
+      "construct_sequence": "MEEAALKAIEEAIKNREKIVKEYVERAKEMIEKLKEYVKKGKEAIVDAILNGDMDVLAMFVKGIFFHGLRGREDEAIELLERLAEAVKTLEGRLIFLTYAEMLRYIRERGISREEFWPLYLSLITVLLPTFERLVKEGVLSEETSLEELRDLIRLVWERTPEPSELERKATEEVAPINEEAAELISFEEGKEVVEGVASA",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    },
+    "LYASE_36": {
+      "design_id": "LYASE_36",
+      "reaction": "LYASE_",
+      "parent_array": "RA95.5-8F",
+      "backbone_group": "LYASE_-fold-LYASE_34",
+      "motif": [
+        {
+          "parent_chain": "A",
+          "parent_pos": 1051,
+          "position": 126,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1083,
+          "position": 69,
+          "resname": "LYS",
+          "functional_atoms": [
+            "NZ"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1110,
+          "position": 178,
+          "resname": "ASN",
+          "functional_atoms": [
+            "ND2"
+          ]
+        },
+        {
+          "parent_chain": "A",
+          "parent_pos": 1180,
+          "position": 23,
+          "resname": "TYR",
+          "functional_atoms": [
+            "OH"
+          ]
+        }
+      ],
+      "sequence": "MRERVEEALRRAKERREEIIGKYLEWAKTFANNPELQKEINERALKAIKDPSDEKDLKALGIALAIGMKGPIELGEEAVEELLGLLERLGKLSEKHAELADFLKALVQAYMTLKKTLSEEEYRVTYLGMIAVVLLALSEGDYDTAKAALELVVEGDYEPFLELAEPYAEEAKEAWEINKKLVEYGLKVLEKMKEAIKEVE",
+      "construct_sequence": "MRERVEEALRRAKERREEIIGKYLEWAKTFANNPELQKEINERALKAIKDPSDEKDLKALGIALAIGMKGPIELGEEAVEELLGLLERLGKLSEKHAELADFLKALVQAYMTLKKTLSEEEYRVTYLGMIAVVLLALSEGDYDTAKAALELVVEGDYEPFLELAEPYAEEAKEAWEINKKLVEYGLKVLEKMKEAIKEVE",
+      "sequence_status": "exact",
+      "array_file": "LYASE__array.pdb"
+    }
+  }
+}

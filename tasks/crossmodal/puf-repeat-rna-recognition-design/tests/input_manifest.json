@@ -1,0 +1,9 @@
+[
+  {
+    "path": "environment/data/background_8mers.txt",
+    "bytes": 14976,
+    "sha256": "b56479e086cc218740ece447a754056616efddb5902eb4ce9866ccb29f48a07e",
+    "count": 1664,
+    "source": "Exact bg_rnas experimental union from design_oracle_params.npz: experimental reporter 8-mers, all exp3 assayed 8-mers, and design targets; no labels."
+  }
+]

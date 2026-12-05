@@ -1,0 +1,5 @@
+dataset_id	construct_id	native_label	ligand_present	condition	monomer_kda	ligand_kda	sites_per_monomer	design_stoichiometry	identity_caveat
+record_1	ring_03	ring_03	1	pep	47.157	3.237	1	2	none
+record_3	ring_06	ring_06	1	pep	54.354	3.16369	1	3	none
+record_7	ring_16	ring_16	1	pep	48.943	3.08362	1	4	none
+record_9	ring_25	ring_25	1	pep	40.839	3.16369	1	5	none

@@ -1,0 +1,45 @@
+{
+  "seed": 20261117,
+  "training_orders": [
+    0,
+    1,
+    2
+  ],
+  "evaluation_orders": [
+    3,
+    4
+  ],
+  "selection_k": 20,
+  "contact_threshold_angstrom": 8,
+  "distance": "minimum heavy base-atom distance, sequence separation > 3",
+  "canonical": "geometric WC candidate",
+  "wc_atom_pairs": {
+    "AU": [
+      [
+        "N6",
+        "O4"
+      ],
+      [
+        "N1",
+        "N3"
+      ]
+    ],
+    "GC": [
+      [
+        "O6",
+        "N4"
+      ],
+      [
+        "N1",
+        "N3"
+      ],
+      [
+        "N2",
+        "O2"
+      ]
+    ]
+  },
+  "wc_max_distance_angstrom": 3.8,
+  "shell_radius_angstrom": 10,
+  "pair_oof": "scaffold plus complete mutated-position signature"
+}

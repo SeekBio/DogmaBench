@@ -1,0 +1,26 @@
+{
+  "schema": "DNA10.data.v1",
+  "length_unit": "bp",
+  "sentinel_arms": [
+    "chr01p",
+    "chr04q",
+    "chr06p",
+    "chr07q",
+    "chr10q",
+    "chr12p",
+    "chr14q",
+    "chr16p",
+    "chr18q",
+    "chr20p"
+  ],
+  "short_threshold_bp": 2000,
+  "read_boundary": "Adapter-to-subtelomere projected boundary on the supplied reference.",
+  "canonical_boundary": "Distal canonical-repeat-compatible tract boundary separating proximal TVR-enriched sequence.",
+  "passage_holdout_chromosomes": [
+    4,
+    8,
+    12,
+    16
+  ],
+  "passage_reference_pd": 66.2
+}

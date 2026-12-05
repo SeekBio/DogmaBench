@@ -1,0 +1,15 @@
+{
+  "status": "empirically_calibrated",
+  "utility": 0.16,
+  "coverage_min": 0.5,
+  "coverage_max": 0.995,
+  "error_sigma_rank": 0.05,
+  "sigma_error_ratio": 2.5,
+  "continuous_null": {
+    "top1": 0.062499999999999986,
+    "hyperactive": 0.0,
+    "trajectory": 0.5875230493372,
+    "diversity": 0.017788691492376076
+  },
+  "calibration_origin": "public_nested_episodes_only"
+}

@@ -1,0 +1,287 @@
+curve_id	construct_id	assay	replicate	source_row	dilution_index	titrant_total_nm	capacity_nm	signal	signal_unit	parallel_au	perpendicular_au	parallel_repeat_au	perpendicular_repeat_au	concentration_scope
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E1	0	10000	1	248	mP	21109	12719	21109	12719	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E2	1	5000	1	250	mP	21457	12874	21457	12874	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E3	2	2500	1	250	mP	19850	11904	19850	11904	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E4	3	1250	1	254	mP	20672	12308	20672	12308	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E5	4	625	1	252	mP	20861	12456	20861	12456	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E6	5	312.5	1	251	mP	20815	12473	20815	12473	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E7	6	156.25	1	251	mP	19530	11703	19530	11703	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E8	7	78.125	1	250	mP	20438	12272	20438	12272	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E9	8	39.0625	1	250	mP	20001	12005	20001	12005	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E10	9	19.53125	1	250	mP	20237	12132	20237	12132	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E11	10	9.765625	1	248	mP	19768	11915	19768	11915	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:E12	11	4.8828125	1	245	mP	20010	12146	20010	12146	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F1	12	2.44140625	1	237	mP	20367	12560	20367	12560	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F2	13	1.220703125	1	217	mP	19629	12631	19629	12631	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F3	14	0.6103515625	1	179	mP	19100	13288	19100	13288	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F4	15	0.30517578125	1	151	mP	18267	13467	18267	13467	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F5	16	0.152587890625	1	138	mP	18753	14204	18753	14204	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F6	17	0.0762939453125	1	130	mP	17785	13684	17785	13684	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F7	18	0.0381469726562	1	124	mP	17671	13760	17671	13760	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F8	19	0.0190734863281	1	126	mP	17828	13844	17828	13844	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F9	20	0.00953674316406	1	123	mP	17661	13789	17661	13789	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F10	21	0.00476837158203	1	123	mP	17682	13805	17682	13805	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F11	22	0.00238418579102	1	121	mP	17565	13772	17565	13772	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep3	ring_03	FP	rep3	ring_03_FF74.csv:F12	23	0.00119209289551	1	120	mP	17633	13842	17633	13842	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E1	0	10000	1	225	mP	11191	7083	11191	7083	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E2	1	5000	1	216	mP	9876	6374	9876	6374	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E3	2	2500	1	196	mP	9100	6120	9100	6120	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E4	3	1250	1	180	mP	8720	6055	8720	6055	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E5	4	625	1	169	mP	8409	5983	8409	5983	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E6	5	312.5	1	148	mP	8139	6040	8139	6040	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E7	6	156.25	1	140	mP	7495	5656	7495	5656	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E8	7	78.125	1	128	mP	8311	6422	8311	6422	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E9	8	39.0625	1	117	mP	8064	6371	8064	6371	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E10	9	19.53125	1	107	mP	8153	6581	8153	6581	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E11	10	9.765625	1	111	mP	8078	6470	8078	6470	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:E12	11	4.8828125	1	101	mP	8031	6556	8031	6556	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F1	12	2.44140625	1	83	mP	23156	19592	23156	19592	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F2	13	1.220703125	1	93	mP	14352	11902	14352	11902	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F3	14	0.6103515625	1	101	mP	8560	6986	8560	6986	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F4	15	0.30517578125	1	100	mP	8573	7008	8573	7008	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F5	16	0.152587890625	1	99	mP	8833	7237	8833	7237	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F6	17	0.0762939453125	1	104	mP	8174	6638	8174	6638	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F7	18	0.0381469726562	1	99	mP	8232	6751	8232	6751	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F8	19	0.0190734863281	1	102	mP	8285	6754	8285	6754	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F9	20	0.00953674316406	1	96	mP	8959	7389	8959	7389	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F10	21	0.00476837158203	1	98	mP	8163	6701	8163	6701	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F11	22	0.00238418579102	1	100	mP	8278	6776	8278	6776	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep3	ring_12	FP	rep3	ring_12_221.csv:F12	23	0.00119209289551	1	100	mP	8064	6598	8064	6598	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E1	0	10000	1	231	mP	12459	7786	12459	7786	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E2	1	5000	1	220	mP	11710	7480	11710	7480	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E3	2	2500	1	221	mP	10537	6727	10537	6727	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E4	3	1250	1	212	mP	10358	6740	10358	6740	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E5	4	625	1	204	mP	10086	6667	10086	6667	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E6	5	312.5	1	194	mP	9635	6501	9635	6501	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E7	6	156.25	1	184	mP	9365	6449	9365	6449	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E8	7	78.125	1	168	mP	8950	6375	8950	6375	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E9	8	39.0625	1	149	mP	9024	6689	9024	6689	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E10	9	19.53125	1	146	mP	8777	6543	8777	6543	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E11	10	9.765625	1	136	mP	8770	6668	8770	6668	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:E12	11	4.8828125	1	124	mP	8576	6680	8576	6680	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F1	12	2.44140625	1	116	mP	8728	6907	8728	6907	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F2	13	1.220703125	1	109	mP	8481	6818	8481	6818	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F3	14	0.6103515625	1	109	mP	8530	6853	8530	6853	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F4	15	0.30517578125	1	110	mP	8552	6853	8552	6853	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F5	16	0.152587890625	1	103	mP	8655	7036	8655	7036	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F6	17	0.0762939453125	1	103	mP	8175	6652	8175	6652	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F7	18	0.0381469726562	1	96	mP	8417	6936	8417	6936	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F8	19	0.0190734863281	1	101	mP	8284	6759	8284	6759	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F9	20	0.00953674316406	1	97	mP	8193	6739	8193	6739	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F10	21	0.00476837158203	1	97	mP	8137	6699	8137	6699	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F11	22	0.00238418579102	1	97	mP	8163	6719	8163	6719	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep3	ring_16	FP	rep3	ring_16_221.csv:F12	23	0.00119209289551	1	97	mP	8123	6691	8123	6691	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E1	0	10000	1	248	mP	38592	23252	38592	23252	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E2	1	5000	1	248	mP	41923	25280	41923	25280	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E3	2	2500	1	249	mP	43192	25964	43192	25964	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E4	3	1250	1	246	mP	42726	25872	42726	25872	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E5	4	625	1	246	mP	43988	26609	43988	26609	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E6	5	312.5	1	247	mP	42760	25829	42760	25829	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E7	6	156.25	1	247	mP	40560	24486	40560	24486	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E8	7	78.125	1	243	mP	42870	26098	42870	26098	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E9	8	39.0625	1	237	mP	42419	26177	42419	26177	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E10	9	19.53125	1	232	mP	41048	25580	41048	25580	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E11	10	9.765625	1	222	mP	41316	26322	41316	26322	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:E12	11	4.8828125	1	214	mP	40884	26481	40884	26481	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F1	12	2.44140625	1	200	mP	40123	26738	40123	26738	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F2	13	1.220703125	1	190	mP	39873	27130	39873	27130	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F3	14	0.6103515625	1	172	mP	38981	27561	38981	27561	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F4	15	0.30517578125	1	147	mP	36666	27289	36666	27289	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F5	16	0.152587890625	1	137	mP	36645	27832	36645	27832	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F6	17	0.0762939453125	1	129	mP	35410	27328	35410	27328	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F7	18	0.0381469726562	1	124	mP	35172	27426	35172	27426	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F8	19	0.0190734863281	1	120	mP	34405	27015	34405	27015	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F9	20	0.00953674316406	1	117	mP	34507	27305	34507	27305	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F10	21	0.00476837158203	1	118	mP	34563	27285	34563	27285	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F11	22	0.00238418579102	1	116	mP	34703	27471	34703	27471	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep3	ring_25	FP	rep3	ring_25_JHB7.csv:F12	23	0.00119209289551	1	116	mP	34662	27481	34662	27481	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E1	0	10000	1	225	mP	30877	19553	30877	19553	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E2	1	5000	1	218	mP	32484	20861	32484	20861	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E3	2	2500	1	211	mP	31679	20626	31679	20626	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E4	3	1250	1	205	mP	32687	21543	32687	21543	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E5	4	625	1	198	mP	31631	21166	31631	21166	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E6	5	312.5	1	190	mP	30824	20985	30824	20985	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E7	6	156.25	1	183	mP	30572	21133	30572	21133	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E8	7	78.125	1	179	mP	30234	21048	30234	21048	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E9	8	39.0625	1	169	mP	29610	21068	29610	21068	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E10	9	19.53125	1	157	mP	28784	20957	28784	20957	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E11	10	9.765625	1	147	mP	28219	21004	28219	21004	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:E12	11	4.8828125	1	138	mP	27647	20935	27647	20935	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F1	12	2.44140625	1	139	mP	27320	20648	27320	20648	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F2	13	1.220703125	1	134	mP	28042	21430	28042	21430	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F3	14	0.6103515625	1	132	mP	27879	21387	27879	21387	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F4	15	0.30517578125	1	130	mP	28080	21624	28080	21624	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F5	16	0.152587890625	1	127	mP	27752	21505	27752	21505	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F6	17	0.0762939453125	1	127	mP	27803	21519	27803	21519	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F7	18	0.0381469726562	1	125	mP	27742	21565	27742	21565	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F8	19	0.0190734863281	1	126	mP	28068	21792	28068	21792	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F9	20	0.00953674316406	1	126	mP	25512	19819	25512	19819	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F10	21	0.00476837158203	1	124	mP	27744	21602	27744	21602	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F11	22	0.00238418579102	1	121	mP	27102	21237	27102	21237	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep3	ring_06	FP	rep3	ring_06_JHB7.csv:F12	23	0.00119209289551	1	119	mP	26701	21021	26701	21021	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][0]	0	100000	0	2693	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][1]	1	50000	0	2638	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][2]	2	25000	0	2492	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][3]	3	12500	0	2582	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][4]	4	6250	0	2454	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][5]	5	3125	0	2464	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][6]	6	1562.5	0	2447	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][7]	7	781.25	0	2425	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][8]	8	390.625	0	2264	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][9]	9	195.3125	0	2217	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][10]	10	97.65625	0	2024	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][11]	11	48.828125	0	1996	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][12]	12	24.4140625	0	1960	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][13]	13	12.20703125	0	1853	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][14]	14	6.103515625	0	1754	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][15]	15	3.0517578125	0	1876	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][16]	16	1.52587890625	0	1851	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][17]	17	0.762939453125	0	1802	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][18]	18	0.381469726562	0	1799	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][19]	19	0.190734863281	0	1772	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][20]	20	0.0953674316406	0	1682	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][21]	21	0.0476837158203	0	1780	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep3	A10	FRET	rep3	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[2][22]	22	0.0238418579102	0	1863	AU					source_script_100uM_titrant_no_active_capacity_identified
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G1	0	10000	1	253	mP	21842	13012	21842	13012	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G2	1	5000	1	251	mP	20722	12397	20722	12397	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G3	2	2500	1	253	mP	20724	12363	20724	12363	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G4	3	1250	1	253	mP	20665	12321	20665	12321	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G5	4	625	1	253	mP	20766	12374	20766	12374	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G6	5	312.5	1	255	mP	20408	12118	20408	12118	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G7	6	156.25	1	253	mP	20238	12058	20238	12058	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G8	7	78.125	1	252	mP	20321	12151	20321	12151	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G9	8	39.0625	1	251	mP	20129	12057	20129	12057	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G10	9	19.53125	1	249	mP	19808	11918	19808	11918	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G11	10	9.765625	1	247	mP	19899	12012	19899	12012	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:G12	11	4.8828125	1	243	mP	19865	12109	19865	12109	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H1	12	2.44140625	1	218	mP	20011	12849	20011	12849	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H2	13	1.220703125	1	181	mP	19171	13281	19171	13281	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H3	14	0.6103515625	1	158	mP	18847	13715	18847	13715	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H4	15	0.30517578125	1	141	mP	18437	13892	18437	13892	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H5	16	0.152587890625	1	131	mP	18416	14156	18416	14156	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H6	17	0.0762939453125	1	128	mP	17786	13757	17786	13757	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H7	18	0.0381469726562	1	124	mP	17819	13885	17819	13885	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H8	19	0.0190734863281	1	121	mP	17809	13953	17809	13953	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H9	20	0.00953674316406	1	120	mP	17587	13817	17587	13817	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H10	21	0.00476837158203	1	122	mP	17278	13518	17278	13518	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H11	22	0.00238418579102	1	121	mP	17615	13810	17615	13810	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_03_FF74_rep4	ring_03	FP	rep4	ring_03_FF74.csv:H12	23	0.00119209289551	1	121	mP	17786	13951	17786	13951	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G1	0	10000	1	226	mP	11101	7014	11101	7014	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G2	1	5000	1	209	mP	10388	6797	10388	6797	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G3	2	2500	1	197	mP	9412	6309	9412	6309	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G4	3	1250	1	180	mP	8763	6093	8763	6093	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G5	4	625	1	173	mP	8590	6052	8590	6052	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G6	5	312.5	1	153	mP	8291	6085	8291	6085	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G7	6	156.25	1	142	mP	8026	6024	8026	6024	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G8	7	78.125	1	126	mP	8332	6464	8332	6464	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G9	8	39.0625	1	113	mP	8105	6461	8105	6461	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G10	9	19.53125	1	109	mP	8069	6484	8069	6484	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G11	10	9.765625	1	104	mP	8132	6605	8132	6605	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:G12	11	4.8828125	1	104	mP	8166	6629	8166	6629	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H1	12	2.44140625	1	100	mP	8374	6846	8374	6846	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H2	13	1.220703125	1	122	mP	10810	8466	10810	8466	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H3	14	0.6103515625	1	100	mP	8393	6868	8393	6868	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H4	15	0.30517578125	1	102	mP	8332	6795	8332	6795	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H5	16	0.152587890625	1	103	mP	8535	6938	8535	6938	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H6	17	0.0762939453125	1	103	mP	8218	6688	8218	6688	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H7	18	0.0381469726562	1	100	mP	8291	6784	8291	6784	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H8	19	0.0190734863281	1	99	mP	8225	6743	8225	6743	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H9	20	0.00953674316406	1	98	mP	8154	6701	8154	6701	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H10	21	0.00476837158203	1	100	mP	8264	6760	8264	6760	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H11	22	0.00238418579102	1	105	mP	8301	6730	8301	6730	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_12_221_rep4	ring_12	FP	rep4	ring_12_221.csv:H12	23	0.00119209289551	1	99	mP	8097	6644	8097	6644	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G1	0	10000	1	226	mP	12098	7645	12098	7645	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G2	1	5000	1	234	mP	13421	8334	13421	8334	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G3	2	2500	1	215	mP	10463	6764	10463	6764	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G4	3	1250	1	209	mP	10137	6626	10137	6626	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G5	4	625	1	205	mP	9937	6552	9937	6552	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G6	5	312.5	1	196	mP	9675	6504	9675	6504	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G7	6	156.25	1	184	mP	9406	6486	9406	6486	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G8	7	78.125	1	171	mP	9151	6479	9151	6479	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G9	8	39.0625	1	151	mP	8819	6505	8819	6505	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G10	9	19.53125	1	137	mP	8672	6576	8672	6576	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G11	10	9.765625	1	123	mP	8415	6565	8415	6565	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:G12	11	4.8828125	1	115	mP	8318	6608	8318	6608	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H1	12	2.44140625	1	107	mP	8482	6837	8482	6837	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H2	13	1.220703125	1	103	mP	8472	6894	8472	6894	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H3	14	0.6103515625	1	105	mP	8482	6866	8482	6866	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H4	15	0.30517578125	1	98	mP	8297	6811	8297	6811	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H5	16	0.152587890625	1	99	mP	8488	6961	8488	6961	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H6	17	0.0762939453125	1	100	mP	8184	6700	8184	6700	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H7	18	0.0381469726562	1	102	mP	8283	6755	8283	6755	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H8	19	0.0190734863281	1	95	mP	8203	6779	8203	6779	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H9	20	0.00953674316406	1	94	mP	8070	6687	8070	6687	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H10	21	0.00476837158203	1	100	mP	8166	6685	8166	6685	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H11	22	0.00238418579102	1	101	mP	7758	6329	7758	6329	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_16_221_rep4	ring_16	FP	rep4	ring_16_221.csv:H12	23	0.00119209289551	1	96	mP	8151	6729	8151	6729	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G1	0	10000	1	255	mP	38135	22649	38135	22649	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G2	1	5000	1	251	mP	42209	25263	42209	25263	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G3	2	2500	1	252	mP	43542	26023	43542	26023	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G4	3	1250	1	248	mP	43254	26043	43254	26043	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G5	4	625	1	248	mP	43815	26374	43815	26374	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G6	5	312.5	1	249	mP	42708	25685	42708	25685	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G7	6	156.25	1	244	mP	43114	26175	43114	26175	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G8	7	78.125	1	242	mP	42304	25818	42304	25818	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G9	8	39.0625	1	236	mP	42270	26144	42270	26144	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G10	9	19.53125	1	230	mP	41010	25654	41010	25654	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G11	10	9.765625	1	224	mP	41091	26032	41091	26032	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:G12	11	4.8828125	1	211	mP	40567	26405	40567	26405	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H1	12	2.44140625	1	201	mP	40034	26630	40034	26630	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H2	13	1.220703125	1	182	mP	39313	27215	39313	27215	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H3	14	0.6103515625	1	163	mP	38824	27925	38824	27925	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H4	15	0.30517578125	1	144	mP	36612	27401	36612	27401	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H5	16	0.152587890625	1	133	mP	36587	28025	36587	28025	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H6	17	0.0762939453125	1	128	mP	34706	26845	34706	26845	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H7	18	0.0381469726562	1	122	mP	35347	27682	35347	27682	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H8	19	0.0190734863281	1	121	mP	34293	26864	34293	26864	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H9	20	0.00953674316406	1	119	mP	35013	27574	35013	27574	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H10	21	0.00476837158203	1	118	mP	34228	27020	34228	27020	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H11	22	0.00238418579102	1	118	mP	34577	27290	34577	27290	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_25_JHB7_rep4	ring_25	FP	rep4	ring_25_JHB7.csv:H12	23	0.00119209289551	1	115	mP	34453	27329	34453	27329	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G1	0	10000	1	225	mP	27800	17589	27800	17589	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G2	1	5000	1	216	mP	33293	21472	33293	21472	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G3	2	2500	1	206	mP	35375	23275	35375	23275	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G4	3	1250	1	204	mP	29427	19452	29427	19452	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G5	4	625	1	197	mP	32295	21678	32295	21678	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G6	5	312.5	1	189	mP	31219	21280	31219	21280	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G7	6	156.25	1	184	mP	30443	20986	30443	20986	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G8	7	78.125	1	174	mP	31488	22158	31488	22158	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G9	8	39.0625	1	165	mP	28540	20437	28540	20437	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G10	9	19.53125	1	153	mP	28060	20594	28060	20594	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G11	10	9.765625	1	145	mP	29182	21780	29182	21780	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:G12	11	4.8828125	1	139	mP	25591	19331	25591	19331	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H1	12	2.44140625	1	137	mP	26721	20273	26721	20273	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H2	13	1.220703125	1	133	mP	27570	21112	27570	21112	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H3	14	0.6103515625	1	130	mP	31114	23946	31114	23946	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H4	15	0.30517578125	1	130	mP	24109	18543	24109	18543	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H5	16	0.152587890625	1	129	mP	27845	21501	27845	21501	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H6	17	0.0762939453125	1	124	mP	31854	24815	31854	24815	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H7	18	0.0381469726562	1	123	mP	29344	22916	29344	22916	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H8	19	0.0190734863281	1	130	mP	17644	13580	17644	13580	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H9	20	0.00953674316406	1	122	mP	27487	21489	27487	21489	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H10	21	0.00476837158203	1	123	mP	26870	20996	26870	20996	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H11	22	0.00238418579102	1	120	mP	27414	21554	27414	21554	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+ring_06_JHB7_rep4	ring_06	FP	rep4	ring_06_JHB7.csv:H12	23	0.00119209289551	1	119	mP	26843	21140	26843	21140	source_script_10uM_protein_titrant_1nM_tracer_sensitivity
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][0]	0	100000	0	2652	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][1]	1	50000	0	2485	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][2]	2	25000	0	2583	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][3]	3	12500	0	2665	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][4]	4	6250	0	2613	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][5]	5	3125	0	2440	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][6]	6	1562.5	0	2357	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][7]	7	781.25	0	2149	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][8]	8	390.625	0	2286	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][9]	9	195.3125	0	2125	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][10]	10	97.65625	0	2125	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][11]	11	48.828125	0	1978	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][12]	12	24.4140625	0	2007	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][13]	13	12.20703125	0	1843	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][14]	14	6.103515625	0	1870	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][15]	15	3.0517578125	0	1862	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][16]	16	1.52587890625	0	1763	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][17]	17	0.762939453125	0	1821	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][18]	18	0.381469726562	0	1883	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][19]	19	0.190734863281	0	1818	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][20]	20	0.0953674316406	0	1925	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][21]	21	0.0476837158203	0	1863	AU					source_script_100uM_titrant_no_active_capacity_identified
+A10_rep4	A10	FRET	rep4	local_inputs/titration/fit_Kd_only_scatter3_FRET_plotting_Fig5.py:last_L[3][22]	22	0.0238418579102	0	1801	AU					source_script_100uM_titrant_no_active_capacity_identified

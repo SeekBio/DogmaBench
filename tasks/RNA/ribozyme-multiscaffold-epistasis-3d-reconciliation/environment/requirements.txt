@@ -1,0 +1,6 @@
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+biopython==1.85
+ViennaRNA==2.7.0

@@ -1,0 +1,11 @@
+variant_id	mutations	mutation_count	volume_delta	polar_delta	aromatic_delta	ddg_state_shift	ddg_active_reu	ddg_inactive_reu	ddg_se_reu	basal_activity_norm	induced_activity_norm	basal_sd_norm	basal_n	induced_sd_norm	induced_n	delta_tm	tm_na_c	tm_k_c	kd_orthosteric_agonist_nm	log_kd_agonist_shift	log_kd_antagonist_shift	active_half_life_min	active_half_life_sd_min	kd_orthosteric_agonist_sd_nm	tm_na_sd_c	tm_k_sd_c	functional_state_class
+Hyd_low1	D52N	1	3	0	0	3.274	4.17	0.89	0.3	0.01301923	0.2272089	0.02718252	3	0.01522693	2	NA	NA	NA	NA	NA	NA	27.2	2.2	NA	NA	NA	inactive_like
+Hyd_low3	L95E	1	-28.3	1	0	1.887	3.05	1.16	0.41	0.102738	0.1681083	0.077337	3	0.0020771	2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	intermediate
+GPCR_TARGET_A	WT	0	0	0	0	0	0	0	0	0.05627753	1	0.03865795	3	0.045	NA	0	27.6	29	62.6	0	NA	28.7	0.6	0.6	0.3	0.5	inactive_like
+Hyd_high4	L95M	1	-3.8	0	0	-1.995	0.73	2.73	0.31	0.1280604	0.952836	0.02513109	3	0.04345682	2	NA	NA	NA	55	-0.1294320929	NA	38.2	0.8	2	NA	NA	intermediate
+Hyd_high1	L48A	1	-78.1	0	0	2.331	4.34	2.01	0.43	0.07227771	1.018727	0.02341465	3	0.01954204	3	NA	NA	NA	53.1	-0.1645883499	NA	42.9	1.2	2.8	NA	NA	inactive_like
+Hyd_high8	L48A:L194M:I238Y:V239L:A243L	5	49.8	0	1	-9.6	4.49	14.09	0.43	0.3366682	1.006568	0.0262612	3	0.02925492	2	12.2	39.8	43.5	NA	NA	NA	41.3	0.7	NA	0.5	0.5	active_biased
+Hyd_high2	D52N:N284D	2	0	0	0	2.762	3.56	0.8	0.4	0.138983	1.16926	0.023809	3	0.0409632	2	NA	NA	NA	NA	NA	NA	30.8	0.7	NA	NA	NA	intermediate
+Hyd_high3	S91T	1	27.1	0	0	-0.762	-0.49	0.27	0.33	0.1705399	1.189239	0.0246075	3	0.02993068	3	NA	NA	NA	NA	NA	NA	34.6	0.6	NA	NA	NA	intermediate
+Hyd_high11	I16N:L48A:S91T:L95M:L194M:I238Y:V239L:A243L	8	20.5	1	1	-15.035	5.38	20.41	0.44	0.3810305	0.9418907	0.0656638	3	0.04091828	2	NA	NA	NA	30	-0.7355678964	NA	40.4	0.9	1.9	NA	NA	active_biased
+Hyd_high9	L48A:S91T:L95Q:L194M:I238Y:V239L:A243L	7	54	1	1	-10.076	7.22	17.3	0.51	0.3561219	0.9032493	0.0286285	3	0.01099687	2	14.1	41.7	41.6	32.5	-0.6555251888	NA	40.3	0.5	1.8	0.5	0.4	active_biased

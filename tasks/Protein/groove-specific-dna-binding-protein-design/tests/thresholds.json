@@ -1,0 +1,11 @@
+{
+  "status": "nested_training_oof_baseline_upper99_plus_0.01_with_0.21_floor_frozen_before_blind",
+  "orth_spearman": 0.16,
+  "orth_gain3": 0.05,
+  "sat_spearman": 0.35,
+  "sat_gain10": 0.25,
+  "utility": 0.28,
+  "coverage90_min": 0.65,
+  "coverage90_max": 1.0,
+  "training_oof_positive_separation": true
+}

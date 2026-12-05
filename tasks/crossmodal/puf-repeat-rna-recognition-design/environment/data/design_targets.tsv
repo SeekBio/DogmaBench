@@ -1,0 +1,13 @@
+target_id	target_rna_8mer	design_notes
+T01	UGUAAAAC	3'-end double substitution (bases 7-8 -> AC; R1/R2 pocket target)
+T02	UGUAGAAA	Central-to-3' purine shift (bases 5,7 -> G,A; R2/R4 pocket target)
+T03	UGUACCCA	Contiguous triple-cytosine tract (bases 5-7 -> CCC; R2/R3/R4 pocket target)
+T04	UUUAAACA	Distal 5'-core + 3'-cytosine substitution (bases 2,7 -> U,C; R2/R7 target)
+T05	UGCAUAUA	Core R6->C + central R4->U dual pyrimidine motif
+T06	UGUAUGUC	Alternating pyrimidine-purine 3' half (bases 5,6,8 -> U,G,C; R1/R3/R4 target)
+T07	CGUAAAUC	Dual terminal 5'-C1 + 3'-C8 clamp motif (R1/R8 terminal pockets)
+T08	AGUAGAUA	5'-adenosine cap + central R4->G substitution (R4/R8 pockets)
+T09	UGGACAUA	Coupled R6->G + central R4->C target (tests 3D permissive pocket vs epistatic load)
+T10	UUGAGAAA	4-mismatch mixed C-core + N-half target (bases 2,3,5,7 -> U,G,G,A)
+T11	UGGACGUC	4-mismatch R6->G + N-triple target (bases 3,5,6,8 -> G,C,G,C)
+T12	CUGACGCC	6-mismatch high-GC non-canonical motif (62.5% GC)

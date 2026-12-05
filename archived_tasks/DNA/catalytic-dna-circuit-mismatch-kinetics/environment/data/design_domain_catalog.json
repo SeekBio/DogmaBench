@@ -1,0 +1,18 @@
+{
+  "schema": "dna-circuit.domains.v1",
+  "domains": {
+    "addr_candidate_1": "CTTGAAGTACTGAATC",
+    "addr_candidate_2": "TGAACAGAGAACAAAG",
+    "addr_candidate_3": "GACAATCAGAAAGTAC",
+    "addr_candidate_4": "CGAAGATCTTAACACA",
+    "addr_candidate_5": "GTAAGTGTAGTTAGTG",
+    "addr_candidate_6": "ACAGTATGAAAAGAGC",
+    "addr_candidate_7": "TGCAATGTTACATGTG",
+    "addr_candidate_8": "GTGTAGAAGTTTGTAG",
+    "addr_candidate_9": "GAACGTTTGCTATATG",
+    "addr_candidate_10": "GAAGAATACAACGAAG",
+    "addr_candidate_11": "GGTAAGTAAAGTGATC",
+    "addr_candidate_12": "ACTGAGTATGTAGTTG"
+  },
+  "source": "D27 cis_sum input 5-prime 16nt; exact complementary active weight is independently certified in native catalog"
+}

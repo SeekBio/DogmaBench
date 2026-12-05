@@ -1,0 +1,7 @@
+assay_id	source	context	unit
+state_energy	energetic_panel_a	apo active-minus-inactive vs WT	REU
+basal	signaling_panel_b	percent maximal orthosteric_agonist-induced WT activity /100	fraction
+tm	thermostability_panel	orthosteric_agonist-bound 100mM NaCl; paired KCl contextual control	degC
+kd	radioligand_panel	[3H]-orthosteric_agonist purified-receptor binding	nM
+fluorescence	conformational_fluorescence_panel	fusion_background WT apo vs hydrated constructs selective_agonist; confounded backgrounds	arbitrary fluorescence
+af2	cofold_confidence_panel	hydration_construct_07 co-folding confidence	pLDDT / PAE Angstrom

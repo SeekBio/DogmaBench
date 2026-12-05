@@ -1,0 +1,14 @@
+{
+  "partner_surface_thresholds": {
+    "P05": 0.27965588084594656,
+    "P06": 0.32339797580046004,
+    "P01": 0.26492378216941975,
+    "P02": 0.16784050637078082,
+    "P03": 0.1952665173407867,
+    "P04": 0.4007249985481963
+  },
+  "weight_se_floor": 0.05,
+  "decay_min_distance": 5.0,
+  "decay_log_floor": 0.01,
+  "decay_definition": "OLS log(max(weighted_mean_abs_ddg_b,0.01))=intercept-k*d; unweighted sites, non-interface. Signed k, no positivity clipping. Separate partner and nucleotide distances."
+}

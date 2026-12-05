@@ -1,0 +1,11 @@
+{
+  "schema": "dna05.assay.v1",
+  "window_bp": 10000000,
+  "channel_convention": "W=reference C/T; C=reverse-complemented reference A/G",
+  "estimands": {
+    "asymmetry": "(N_refT - N_refA)/(N_refT + N_refA)",
+    "spectrum": "192-channel frequency among all retained SNPs"
+  },
+  "split": "two nonoverlapping SHA256 site partitions; calibration animals A01/A02; blind animal A03",
+  "minor_support": "Both source callers report >=2 reads for a third allele; evidence indicator, not a persistence probability"
+}

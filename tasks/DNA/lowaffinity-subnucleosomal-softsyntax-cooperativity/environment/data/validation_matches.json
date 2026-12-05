@@ -1,0 +1,122 @@
+[
+  {
+    "near": 71,
+    "far": 558,
+    "near_id": "ENH_01387_S1",
+    "far_id": "ENH_01526_S1",
+    "near_region": "ENH_01387",
+    "far_region": "ENH_01526",
+    "pwm_difference": -0.12033719121761344,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 106,
+    "far": 70,
+    "near_id": "ENH_01396_S2",
+    "far_id": "ENH_01386_S4",
+    "near_region": "ENH_01396",
+    "far_region": "ENH_01386",
+    "pwm_difference": -0.052993336779991296,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 117,
+    "far": 1015,
+    "near_id": "ENH_01399_S1",
+    "far_id": "ENH_01657_S2",
+    "near_region": "ENH_01399",
+    "far_region": "ENH_01657",
+    "pwm_difference": 0.26247208262944,
+    "gc_difference": 0.013333333333333308
+  },
+  {
+    "near": 121,
+    "far": 476,
+    "near_id": "ENH_01400_S2",
+    "far_id": "ENH_01501_S3",
+    "near_region": "ENH_01400",
+    "far_region": "ENH_01501",
+    "pwm_difference": 0.06112892868386943,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 299,
+    "far": 881,
+    "near_id": "ENH_01453_S1",
+    "far_id": "ENH_01618_S2",
+    "near_region": "ENH_01453",
+    "far_region": "ENH_01618",
+    "pwm_difference": -0.10437140306276937,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 300,
+    "far": 742,
+    "near_id": "ENH_01453_S2",
+    "far_id": "ENH_01577_S1",
+    "near_region": "ENH_01453",
+    "far_region": "ENH_01577",
+    "pwm_difference": 0.00600610495053111,
+    "gc_difference": -0.00666666666666671
+  },
+  {
+    "near": 533,
+    "far": 157,
+    "near_id": "ENH_01518_S1",
+    "far_id": "ENH_01411_S2",
+    "near_region": "ENH_01518",
+    "far_region": "ENH_01411",
+    "pwm_difference": 0.032353077084674275,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 535,
+    "far": 929,
+    "near_id": "ENH_01518_S3",
+    "far_id": "ENH_01632_S3",
+    "near_region": "ENH_01518",
+    "far_region": "ENH_01632",
+    "pwm_difference": 0.023542116365744548,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 902,
+    "far": 369,
+    "near_id": "ENH_01624_S3",
+    "far_id": "ENH_01471_S3",
+    "near_region": "ENH_01624",
+    "far_region": "ENH_01471",
+    "pwm_difference": -0.08087852281958696,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 958,
+    "far": 684,
+    "near_id": "ENH_01640_S1",
+    "far_id": "ENH_01560_S2",
+    "near_region": "ENH_01640",
+    "far_region": "ENH_01560",
+    "pwm_difference": 0.01706099769621261,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 960,
+    "far": 876,
+    "near_id": "ENH_01640_S3",
+    "far_id": "ENH_01616_S4",
+    "near_region": "ENH_01640",
+    "far_region": "ENH_01616",
+    "pwm_difference": 0.020216805663940463,
+    "gc_difference": 0.0
+  },
+  {
+    "near": 1047,
+    "far": 111,
+    "near_id": "ENH_01665_S2",
+    "far_id": "ENH_01397_S3",
+    "near_region": "ENH_01665",
+    "far_region": "ENH_01397",
+    "pwm_difference": 0.013204373136252556,
+    "gc_difference": 0.00666666666666671
+  }
+]

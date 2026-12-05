@@ -1,0 +1,1148 @@
+{
+  "schema": "dna-circuit.catalog.v1",
+  "calcul_strands": {
+    "t23_I1": "CTTGAAGTACTGAATCACAATCCACCTAGAACC",
+    "t23_I2": "TGAACAGAGAACAAAGACAATCCACCTAGAACC",
+    "t23_I3": "GACAATCAGAAAGTACACAATCCACCTAGAACC",
+    "t23_I4": "CGAAGATCTTAACACAACAATCCACCTAGAACC",
+    "t23_I5": "GTAAGTGTAGTTAGTGACAATCCACCTAGAACC",
+    "t23_I6": "ACAGTATGAAAAGAGCACAATCCACCTAGAACC",
+    "t23_I7": "TGCAATGTTACATGTGACAATCCACCTAGAACC",
+    "t23_I8": "GTGTAGAAGTTTGTAGACAATCCACCTAGAACC",
+    "t23_I9": "GAACGTTTGCTATATGACAATCCACCTAGAACC",
+    "t23_I10": "GAAGAATACAACGAAGACAATCCACCTAGAACC",
+    "t23_I11": "GGTAAGTAAAGTGATCACAATCCACCTAGAACC",
+    "t23_I12": "ACTGAGTATGTAGTTGACAATCCACCTAGAACC",
+    "t23_W1": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTAGATTCAGTACTTCAAG",
+    "t23_W2": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACTTTGTTCTCTGTTCA",
+    "t23_W3": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTAGTACTTTCTGATTGTC",
+    "t23_W4": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTATGTGTTAAGATCTTCG",
+    "t23_W5": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACACTAACTACACTTAC",
+    "t23_W6": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTAGCTCTTTTCATACTGT",
+    "t23_W7": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACACATGTAACATTGCA",
+    "t23_W8": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACTACAAACTTCTACAC",
+    "t23_W9": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACATATAGCAAACGTTC",
+    "t23_W10": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACTTCGTTGTATTCTTC",
+    "t23_W11": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTAGATCACTTTACTTACC",
+    "t23_W12": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACAACTACATACTCAGT",
+    "t23_W'1": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTAGATTCAGTACTTCAAG",
+    "t23_W'2": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTACTTTGTTCTCTGTTCA",
+    "t23_W'3": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTAGTACTTTCTGATTGTC",
+    "t23_W'4": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTATGTGTTAAGATCTTCG",
+    "t23_W'5": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTACACTAACTACACTTAC",
+    "t23_W'6": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTAGCTCTTTTCATACTGT",
+    "t23_W'7": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTACACATGTAACATTGCA",
+    "t23_W'8": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTACTACAAACTTCTACAC",
+    "t23_W'9": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTACATATAGCAAACGTTC",
+    "t23_W'10": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTACTTCGTTGTATTCTTC",
+    "t23_W'11": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTAGATCACTTTACTTACC",
+    "t23_W'12": "ACTCTTTCCTATTCTCACTCAAACACTCCTAACTACAACTACATACTCAGT",
+    "t24_I1": "CTTGAAGTACTGAATCACAATCCACCTAGAACC",
+    "t24_I2": "TGAACAGAGAACAAAGACAATCCACCTAGAACC",
+    "t24_I3": "GACAATCAGAAAGTACACAATCCACCTAGAACC",
+    "t24_I4": "GTGTAGAAGTTTGTAGACAATCCACCTAGAACC",
+    "t24_W1,1": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTAGATTCAGTACTTCAAG",
+    "t24_W2,1": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACTTTGTTCTCTGTTCA",
+    "t24_W3,1": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTAGTACTTTCTGATTGTC",
+    "t24_W4,1": "ACTCTTTCCTAACTTCTTCTTACCTCTCCTAACTACTACAAACTTCTACAC",
+    "t24_W1,2": "ACTCTTTCAACTACTTCACTTCCATCACCATCTTAGATTCAGTACTTCAAG",
+    "t24_W2,2": "ACTCTTTCAACTACTTCACTTCCATCACCATCTTACTTTGTTCTCTGTTCA",
+    "t24_W3,2": "ACTCTTTCAACTACTTCACTTCCATCACCATCTTAGTACTTTCTGATTGTC",
+    "t24_W4,2": "ACTCTTTCAACTACTTCACTTCCATCACCATCTTACTACAAACTTCTACAC",
+    "t24_W1,3": "ACTCTTTCTCTTTCTCAAACCTCAACTCTCTCATAGATTCAGTACTTCAAG",
+    "t24_W2,3": "ACTCTTTCTCTTTCTCAAACCTCAACTCTCTCATACTTTGTTCTCTGTTCA",
+    "t24_W3,3": "ACTCTTTCTCTTTCTCAAACCTCAACTCTCTCATAGTACTTTCTGATTGTC",
+    "t24_W4,3": "ACTCTTTCTCTTTCTCAAACCTCAACTCTCTCATACTACAAACTTCTACAC",
+    "t24_W'1,1": "ACTCTTTCCTAAACTCATCAAGACTCTCCTAACTAGATTCAGTACTTCAAG",
+    "t24_W'2,1": "ACTCTTTCCTAAACTCATCAAGACTCTCCTAACTACTTTGTTCTCTGTTCA",
+    "t24_W'3,1": "ACTCTTTCCTAAACTCATCAAGACTCTCCTAACTAGTACTTTCTGATTGTC",
+    "t24_W'4,1": "ACTCTTTCCTAAACTCATCAAGACTCTCCTAACTACTACAAACTTCTACAC",
+    "t24_W'1,2": "ACTCTTTCACACATCAACTTACGTTCACCATCTTAGATTCAGTACTTCAAG",
+    "t24_W'2,2": "ACTCTTTCACACATCAACTTACGTTCACCATCTTACTTTGTTCTCTGTTCA",
+    "t24_W'3,2": "ACTCTTTCACACATCAACTTACGTTCACCATCTTAGTACTTTCTGATTGTC",
+    "t24_W'4,2": "ACTCTTTCACACATCAACTTACGTTCACCATCTTACTACAAACTTCTACAC",
+    "t24_W'1,3": "ACTCTTTCTCCAATTGTTACTCTCACTCTCTCATAGATTCAGTACTTCAAG",
+    "t24_W'2,3": "ACTCTTTCTCCAATTGTTACTCTCACTCTCTCATACTTTGTTCTCTGTTCA",
+    "t24_W'3,3": "ACTCTTTCTCCAATTGTTACTCTCACTCTCTCATAGTACTTTCTGATTGTC",
+    "t24_W'4,3": "ACTCTTTCTCCAATTGTTACTCTCACTCTCTCATACTACAAACTTCTACAC",
+    "t25_I1": "CATTCTTCTTCTTACCTCTCCTAACTACTTTGTTCTCTGTTCA",
+    "t25_I2": "CATTCTTCTTCTTACCTCTCCTAACTAGTACTTTCTGATTGTC",
+    "t25_I3": "CATTCTTCTTCTTACCTCTCCTAACTAGATCAATCTCATCTAC",
+    "t25_I4": "CATTCTTCTTCTTACCTCTCCTAACTACTCATGTAACATTGCA",
+    "t25_I5": "CATTCTTCTTCTTACCTCTCCTAACTACTCAAAGATCTACATC",
+    "t25_I6": "CATTCTTCTTCTTACCTCTCCTAACTACAACTTCTATCAACTC",
+    "t25_I7": "CATTCTTCTTCTTACCTCTCCTAACTAGTCTTCTTCATCATGT",
+    "t25_I8": "CATTCTTCTTCTTACCTCTCCTAACTACTAACTACTTCTACAC",
+    "t25_I9": "CATTCTTCTTCTTACCTCTCCTAACTACATATAGCTAACGTAC",
+    "t25_I10": "CATTCTTCTTCTTACCTCTCCTAACTAGTCTCTATTACTGTCT",
+    "t25_I11": "CATTCTTCTTCTTACCTCTCCTAACTACTTCATATCTACGTGT",
+    "t25_I12": "CATTCTTCTTCTTACCTCTCCTAACTATACATCGTCATCTTAC",
+    "t25_W1": "TGAACAGAGAACAAAGACAATCCACCTAGAACC",
+    "t25_W2": "GAGAATCAGAAAGTACACAATCCACCTAGAACC",
+    "t25_W3": "GTAGATGAGATTGATCACAATCCACCTAGAACC",
+    "t25_W4": "TGCAATGTTACATGAGACAATCCACCTAGAACC",
+    "t25_W5": "GATGTAGATCTTTGAGACAATCCACCTAGAACC",
+    "t25_W6": "GAGTTGATAGAAGTTGACAATCCACCTAGAACC",
+    "t25_W7": "ACATGATGAAGAAGACACAATCCACCTAGAACC",
+    "t25_W8": "GTGTAGAAGTAGTTAGACAATCCACCTAGAACC",
+    "t25_W9": "GTACGTTAGCTATATGACAATCCACCTAGAACC",
+    "t25_W10": "GTACGTTAGCTATATGACAATCCACCTAGAACC",
+    "t25_W11": "ACACGTAGATATGAAGACAATCCACCTAGAACC",
+    "t25_W12": "GTAAGATGACGATGTAACAATCCACCTAGAACC",
+    "t26_XA1": "CATTCTTCTTCTTACCTCTCCTAACTACTTTGTTCTCTGTTCA",
+    "t26_XA2": "CATTCTTCTTCTTACCTCTCCTAACTAGTACTTTCTGATTCTC",
+    "t26_XA3": "CATTCTTCTTCTTACCTCTCCTAACTACTCATGTAACATTGCA",
+    "t26_XA4": "CATTCTTCTTCTTACCTCTCCTAACTACTCAAAGATCTACATC",
+    "t26_XA5": "CATTCTTCTTCTTACCTCTCCTAACTAGTCTAACTTCAACATC",
+    "t26_XA6": "CATTCTTCTTCTTACCTCTCCTAACTACATATAGCTAACGTAC",
+    "t26_XA7": "CATTCTTCTTCTTACCTCTCCTAACTAGTCTCTATTACTGTCT",
+    "t26_XA8": "CATTCTTCTTCTTACCTCTCCTAACTACTTCATATCTACGTGT",
+    "t26_XA9": "CATTCTTCTTCTTACCTCTCCTAACTATGTCTATACTCAGTCA",
+    "t26_XA10": "CATTCTTCTTCTTACCTCTCCTAACTACTTGCTACTATTCATC",
+    "t26_XA11": "CATTCTTCTTCTTACCTCTCCTAACTACAAGTACTCTTATGTC",
+    "t26_XA12": "CATTCTTCTTCTTACCTCTCCTAACTAACTAAGTGCATGTATC",
+    "t26_XA13": "CATTCTTCTTCTTACCTCTCCTAACTAGACTTACTTAGCAGAT",
+    "t26_XA14": "CATTCTTCTTCTTACCTCTCCTAACTATGGTCATTGTATCTAC",
+    "t26_XA15": "CATTCTTCTTCTTACCTCTCCTAACTACAATTGGTCTTACATC",
+    "t26_XA16": "CATTCTTCTTCTTACCTCTCCTAACTATACATACGTCATCATC",
+    "t26_XA17": "CATTCTTCTTCTTACCTCTCCTAACTATGACTCTATGCTATCA",
+    "t26_XA18": "CATTCTTCTTCTTACCTCTCCTAACTAACTATCTATCTACTGC",
+    "t26_XA19": "CATTCTTCTTCTTACCTCTCCTAACTATACCATCATTTGTCAC",
+    "t26_XA20": "CATTCTTCTTCTTACCTCTCCTAACTATACACTACATGATCTC",
+    "t26_XB1": "TCGTAACTAATCTCTCACTCCTAACTACTTTGTTCTCTGTTCA",
+    "t26_XB2": "TCGTAACTAATCTCTCACTCCTAACTAGTACTTTCTGATTCTC",
+    "t26_XB3": "TCGTAACTAATCTCTCACTCCTAACTACTCATGTAACATTGCA",
+    "t26_XB4": "TCGTAACTAATCTCTCACTCCTAACTACTCAAAGATCTACATC",
+    "t26_XB5": "TCGTAACTAATCTCTCACTCCTAACTACAACTTCTATCAACTC",
+    "t26_XB6": "TCGTAACTAATCTCTCACTCCTAACTACATATAGCTAACGTAC",
+    "t26_XB7": "TCGTAACTAATCTCTCACTCCTAACTAGTCTCTATTACTGTCT",
+    "t26_XB8": "TCGTAACTAATCTCTCACTCCTAACTACTTCATATCTACGTGT",
+    "t26_XB9": "TCGTAACTAATCTCTCACTCCTAACTATGTCTATACTCAGTCA",
+    "t26_XB10": "TCGTAACTAATCTCTCACTCCTAACTACTTGCTACTATTCATC",
+    "t26_XB11": "TCGTAACTAATCTCTCACTCCTAACTACAAGTACTCTTATGTC",
+    "t26_XB12": "TCGTAACTAATCTCTCACTCCTAACTAACTAAGTGCATGTATC",
+    "t26_XB13": "TCGTAACTAATCTCTCACTCCTAACTAGACTTACTTAGCAGAT",
+    "t26_XB14": "TCGTAACTAATCTCTCACTCCTAACTATGGTCATTGTATCTAC",
+    "t26_XB15": "TCGTAACTAATCTCTCACTCCTAACTACAATTGGTCTTACATC",
+    "t26_XB16": "TCGTAACTAATCTCTCACTCCTAACTATACATACGTCATCATC",
+    "t26_XB17": "TCGTAACTAATCTCTCACTCCTAACTATGACTCTATGCTATCA",
+    "t26_XB18": "TCGTAACTAATCTCTCACTCCTAACTAACTATCTATCTACTGC",
+    "t26_XB19": "TCGTAACTAATCTCTCACTCCTAACTATACCATCATTTGTCAC",
+    "t26_XB20": "TCGTAACTAATCTCTCACTCCTAACTATACACTACATGATCTC",
+    "t26_XC1": "CTGACTATCACATTCCATTCCTAACTACTTTGTTCTCTGTTCA",
+    "t26_XC2": "CTGACTATCACATTCCATTCCTAACTAGTACTTTCTGATTCTC",
+    "t26_XC3": "CTGACTATCACATTCCATTCCTAACTACTCATGTAACATTGCA",
+    "t26_XC4": "CTGACTATCACATTCCATTCCTAACTACTCAAAGATCTACATC",
+    "t26_XC5": "CTGACTATCACATTCCATTCCTAACTAGTCTAACTTCAACATC",
+    "t26_XC6": "CTGACTATCACATTCCATTCCTAACTACATATAGCTAACGTAC",
+    "t26_XC7": "CTGACTATCACATTCCATTCCTAACTAGTCTCTATTACTGTCT",
+    "t26_XC8": "CTGACTATCACATTCCATTCCTAACTACTTCATATCTACGTGT",
+    "t26_XC9": "CTGACTATCACATTCCATTCCTAACTATGTCTATACTCAGTCA",
+    "t26_XC10": "CTGACTATCACATTCCATTCCTAACTACTTGCTACTATTCATC",
+    "t26_XC11": "CTGACTATCACATTCCATTCCTAACTACAAGTACTCTTATGTC",
+    "t26_XC12": "CTGACTATCACATTCCATTCCTAACTAACTAAGTGCATGTATC",
+    "t26_XC13": "CTGACTATCACATTCCATTCCTAACTAGACTTACTTAGCAGAT",
+    "t26_XC14": "CTGACTATCACATTCCATTCCTAACTATGGTCATTGTATCTAC",
+    "t26_XC15": "CTGACTATCACATTCCATTCCTAACTACAATTGGTCTTACATC",
+    "t26_XC16": "CTGACTATCACATTCCATTCCTAACTATACATACGTCATCATC",
+    "t26_XC17": "CTGACTATCACATTCCATTCCTAACTATGACTCTATGCTATCA",
+    "t26_XC18": "CTGACTATCACATTCCATTCCTAACTAACTATCTATCTACTGC",
+    "t26_XC19": "CTGACTATCACATTCCATTCCTAACTATACCATCATTTGTCAC",
+    "t26_XC20": "CTGACTATCACATTCCATTCCTAACTATACACTACATGATCTC",
+    "t26_XD1": "CCATTACAATCGTATTCCTCCTAACTACTTTGTTCTCTGTTCA",
+    "t26_XD2": "CCATTACAATCGTATTCCTCCTAACTAGTACTTTCTGATTCTC",
+    "t26_XD3": "CCATTACAATCGTATTCCTCCTAACTACTCATGTAACATTGCA",
+    "t26_XD4": "CCATTACAATCGTATTCCTCCTAACTACTCAAAGATCTACATC",
+    "t26_XD5": "CCATTACAATCGTATTCCTCCTAACTAGTCTAACTTCAACATC",
+    "t26_XD6": "CCATTACAATCGTATTCCTCCTAACTACATATAGCTAACGTAC",
+    "t26_XD7": "CCATTACAATCGTATTCCTCCTAACTAGTCTCTATTACTGTCT",
+    "t26_XD8": "CCATTACAATCGTATTCCTCCTAACTACTTCATATCTACGTGT",
+    "t26_XD9": "CCATTACAATCGTATTCCTCCTAACTATGTCTATACTCAGTCA",
+    "t26_XD10": "CCATTACAATCGTATTCCTCCTAACTACTTGCTACTATTCATC",
+    "t26_XD11": "CCATTACAATCGTATTCCTCCTAACTACAAGTACTCTTATGTC",
+    "t26_XD12": "CCATTACAATCGTATTCCTCCTAACTAACTAAGTGCATGTATC",
+    "t26_XD13": "CCATTACAATCGTATTCCTCCTAACTAGACTTACTTAGCAGAT",
+    "t26_XD14": "CCATTACAATCGTATTCCTCCTAACTATGGTCATTGTATCTAC",
+    "t26_XD15": "CCATTACAATCGTATTCCTCCTAACTACAATTGGTCTTACATC",
+    "t26_XD16": "CCATTACAATCGTATTCCTCCTAACTATACATACGTCATCATC",
+    "t26_XD17": "CCATTACAATCGTATTCCTCCTAACTATGACTCTATGCTATCA",
+    "t26_XD18": "CCATTACAATCGTATTCCTCCTAACTAACTATCTATCTACTGC",
+    "t26_XD19": "CCATTACAATCGTATTCCTCCTAACTATACCATCATTTGTCAC",
+    "t26_XD20": "CCATTACAATCGTATTCCTCCTAACTATACACTACATGATCTC",
+    "t26_W1": "TGAACAGAGAACAAAGACAATCCACCTAGAACC",
+    "t26_W2": "GAGAATCAGAAAGTACACAATCCACCTAGAACC",
+    "t26_W3": "TGCAATGTTACATGAGACAATCCACCTAGAACC",
+    "t26_W4": "GATGTAGATCTTTGAGACAATCCACCTAGAACC",
+    "t26_W5": "GATGTTGAAGTTAGACACAATCCACCTAGAACC",
+    "t26_W6": "GTACGTTAGCTATATGACAATCCACCTAGAACC",
+    "t26_W7": "AGACAGTAATAGAGACACAATCCACCTAGAACC",
+    "t26_W8": "ACACGTAGATATGAAGACAATCCACCTAGAACC",
+    "t26_W9": "TGACTGAGTATAGACAACAATCCACCTAGAACC",
+    "t26_W10": "GATGAATAGTAGCAAGACAATCCACCTAGAACC",
+    "t26_W11": "GACATAAGAGTACTTGACAATCCACCTAGAACC",
+    "t26_W12": "GATACATGCACTTAGTACAATCCACCTAGAACC",
+    "t26_W13": "ATCTGCTAAGTAAGTCACAATCCACCTAGAACC",
+    "t26_W14": "GTAGATACAATGACCAACAATCCACCTAGAACC",
+    "t26_W15": "GATGTAAGACCAATTGACAATCCACCTAGAACC",
+    "t26_W16": "GATGATGACGTAGTTAACAATCCACCTAGAACC",
+    "t26_W17": "TGATAGCATAGAGTCAACAATCCACCTAGAACC",
+    "t26_W18": "GCAGTAGATAGATAGTACAATCCACCTAGAACC",
+    "t26_W19": "GTGACAAATGATGGTAACAATCCACCTAGAACC",
+    "t26_W20": "GAGATCATGTAGTGTAACAATCCACCTAGAACC"
+  },
+  "calcul_contexts": {
+    "cis_sum": {
+      "family": "cis_sum",
+      "mode": "cis",
+      "candidates": {
+        "candidate_1": {
+          "curve": "cis_sum_1",
+          "input": "t23_I1",
+          "weight": "t23_W1",
+          "inactive_weight": "t23_W'1"
+        },
+        "candidate_2": {
+          "curve": "cis_sum_2",
+          "input": "t23_I2",
+          "weight": "t23_W2",
+          "inactive_weight": "t23_W'2"
+        },
+        "candidate_3": {
+          "curve": "cis_sum_3",
+          "input": "t23_I3",
+          "weight": "t23_W3",
+          "inactive_weight": "t23_W'3"
+        },
+        "candidate_4": {
+          "curve": "cis_sum_4",
+          "input": "t23_I4",
+          "weight": "t23_W4",
+          "inactive_weight": "t23_W'4"
+        },
+        "candidate_5": {
+          "curve": "cis_sum_5",
+          "input": "t23_I5",
+          "weight": "t23_W5",
+          "inactive_weight": "t23_W'5"
+        },
+        "candidate_6": {
+          "curve": "cis_sum_6",
+          "input": "t23_I6",
+          "weight": "t23_W6",
+          "inactive_weight": "t23_W'6"
+        },
+        "candidate_7": {
+          "curve": "cis_sum_7",
+          "input": "t23_I7",
+          "weight": "t23_W7",
+          "inactive_weight": "t23_W'7"
+        },
+        "candidate_8": {
+          "curve": "cis_sum_8",
+          "input": "t23_I8",
+          "weight": "t23_W8",
+          "inactive_weight": "t23_W'8"
+        },
+        "candidate_9": {
+          "curve": "cis_sum_9",
+          "input": "t23_I9",
+          "weight": "t23_W9",
+          "inactive_weight": "t23_W'9"
+        },
+        "candidate_10": {
+          "curve": "cis_sum_10",
+          "input": "t23_I10",
+          "weight": "t23_W10",
+          "inactive_weight": "t23_W'10"
+        },
+        "candidate_11": {
+          "curve": "cis_sum_11",
+          "input": "t23_I11",
+          "weight": "t23_W11",
+          "inactive_weight": "t23_W'11"
+        },
+        "candidate_12": {
+          "curve": "cis_sum_12",
+          "input": "t23_I12",
+          "weight": "t23_W12",
+          "inactive_weight": "t23_W'12"
+        }
+      }
+    },
+    "full": {
+      "family": "full",
+      "mode": "cis",
+      "candidates": {
+        "pair_1_1": {
+          "curve": "full_1",
+          "input": "t24_I1",
+          "weight": "t24_W1,1",
+          "inactive_weight": "t24_W'1,1"
+        },
+        "pair_1_2": {
+          "curve": "full_2",
+          "input": "t24_I1",
+          "weight": "t24_W1,2",
+          "inactive_weight": "t24_W'1,2"
+        },
+        "pair_1_3": {
+          "curve": "full_3",
+          "input": "t24_I1",
+          "weight": "t24_W1,3",
+          "inactive_weight": "t24_W'1,3"
+        },
+        "pair_2_1": {
+          "curve": "full_4",
+          "input": "t24_I2",
+          "weight": "t24_W2,1",
+          "inactive_weight": "t24_W'2,1"
+        },
+        "pair_2_2": {
+          "curve": "full_5",
+          "input": "t24_I2",
+          "weight": "t24_W2,2",
+          "inactive_weight": "t24_W'2,2"
+        },
+        "pair_2_3": {
+          "curve": "full_6",
+          "input": "t24_I2",
+          "weight": "t24_W2,3",
+          "inactive_weight": "t24_W'2,3"
+        },
+        "pair_3_1": {
+          "curve": "full_7",
+          "input": "t24_I3",
+          "weight": "t24_W3,1",
+          "inactive_weight": "t24_W'3,1"
+        },
+        "pair_3_2": {
+          "curve": "full_8",
+          "input": "t24_I3",
+          "weight": "t24_W3,2",
+          "inactive_weight": "t24_W'3,2"
+        },
+        "pair_3_3": {
+          "curve": "full_9",
+          "input": "t24_I3",
+          "weight": "t24_W3,3",
+          "inactive_weight": "t24_W'3,3"
+        },
+        "pair_4_1": {
+          "curve": "full_10",
+          "input": "t24_I4",
+          "weight": "t24_W4,1",
+          "inactive_weight": "t24_W'4,1"
+        },
+        "pair_4_2": {
+          "curve": "full_11",
+          "input": "t24_I4",
+          "weight": "t24_W4,2",
+          "inactive_weight": "t24_W'4,2"
+        },
+        "pair_4_3": {
+          "curve": "full_12",
+          "input": "t24_I4",
+          "weight": "t24_W4,3",
+          "inactive_weight": "t24_W'4,3"
+        }
+      }
+    },
+    "trans_sum": {
+      "family": "trans_sum",
+      "mode": "trans",
+      "candidates": {
+        "candidate_1": {
+          "curve": "trans_sum_1",
+          "input": "t25_I1",
+          "weight": "t25_W1"
+        },
+        "candidate_2": {
+          "curve": "trans_sum_2",
+          "input": "t25_I2",
+          "weight": "t25_W2"
+        },
+        "candidate_3": {
+          "curve": "trans_sum_3",
+          "input": "t25_I3",
+          "weight": "t25_W3"
+        },
+        "candidate_4": {
+          "curve": "trans_sum_4",
+          "input": "t25_I4",
+          "weight": "t25_W4"
+        },
+        "candidate_5": {
+          "curve": "trans_sum_5",
+          "input": "t25_I5",
+          "weight": "t25_W5"
+        },
+        "candidate_6": {
+          "curve": "trans_sum_6",
+          "input": "t25_I6",
+          "weight": "t25_W6"
+        },
+        "candidate_7": {
+          "curve": "trans_sum_7",
+          "input": "t25_I7",
+          "weight": "t25_W7"
+        },
+        "candidate_8": {
+          "curve": "trans_sum_8",
+          "input": "t25_I8",
+          "weight": "t25_W8"
+        },
+        "candidate_9": {
+          "curve": "trans_sum_9",
+          "input": "t25_I9",
+          "weight": "t25_W9"
+        },
+        "candidate_10": {
+          "curve": "trans_sum_10",
+          "input": "t25_I10",
+          "weight": "t25_W10"
+        },
+        "candidate_11": {
+          "curve": "trans_sum_11",
+          "input": "t25_I11",
+          "weight": "t25_W11"
+        },
+        "candidate_12": {
+          "curve": "trans_sum_12",
+          "input": "t25_I12",
+          "weight": "t25_W12"
+        }
+      }
+    },
+    "image_A": {
+      "family": "image",
+      "mode": "trans",
+      "candidates": {
+        "candidate_1": {
+          "curve": "image_A_1",
+          "input": "t26_XA1",
+          "weight": "t26_W1"
+        },
+        "candidate_2": {
+          "curve": "image_A_2",
+          "input": "t26_XA2",
+          "weight": "t26_W2"
+        },
+        "candidate_3": {
+          "curve": "image_A_3",
+          "input": "t26_XA3",
+          "weight": "t26_W3"
+        },
+        "candidate_4": {
+          "curve": "image_A_4",
+          "input": "t26_XA4",
+          "weight": "t26_W4"
+        },
+        "candidate_5": {
+          "curve": "image_A_5",
+          "input": "t26_XA5",
+          "weight": "t26_W5"
+        },
+        "candidate_6": {
+          "curve": "image_A_6",
+          "input": "t26_XA6",
+          "weight": "t26_W6"
+        },
+        "candidate_7": {
+          "curve": "image_A_7",
+          "input": "t26_XA7",
+          "weight": "t26_W7"
+        },
+        "candidate_8": {
+          "curve": "image_A_8",
+          "input": "t26_XA8",
+          "weight": "t26_W8"
+        },
+        "candidate_9": {
+          "curve": "image_A_9",
+          "input": "t26_XA9",
+          "weight": "t26_W9"
+        },
+        "candidate_10": {
+          "curve": "image_A_10",
+          "input": "t26_XA10",
+          "weight": "t26_W10"
+        },
+        "candidate_11": {
+          "curve": "image_A_11",
+          "input": "t26_XA11",
+          "weight": "t26_W11"
+        },
+        "candidate_12": {
+          "curve": "image_A_12",
+          "input": "t26_XA12",
+          "weight": "t26_W12"
+        },
+        "candidate_13": {
+          "curve": "image_A_13",
+          "input": "t26_XA13",
+          "weight": "t26_W13"
+        },
+        "candidate_14": {
+          "curve": "image_A_14",
+          "input": "t26_XA14",
+          "weight": "t26_W14"
+        },
+        "candidate_15": {
+          "curve": "image_A_15",
+          "input": "t26_XA15",
+          "weight": "t26_W15"
+        },
+        "candidate_16": {
+          "curve": "image_A_16",
+          "input": "t26_XA16",
+          "weight": "t26_W16"
+        },
+        "candidate_17": {
+          "curve": "image_A_17",
+          "input": "t26_XA17",
+          "weight": "t26_W17"
+        },
+        "candidate_18": {
+          "curve": "image_A_18",
+          "input": "t26_XA18",
+          "weight": "t26_W18"
+        },
+        "candidate_19": {
+          "curve": "image_A_19",
+          "input": "t26_XA19",
+          "weight": "t26_W19"
+        },
+        "candidate_20": {
+          "curve": "image_A_20",
+          "input": "t26_XA20",
+          "weight": "t26_W20"
+        }
+      }
+    },
+    "image_B": {
+      "family": "image",
+      "mode": "trans",
+      "candidates": {
+        "candidate_1": {
+          "curve": "image_B_1",
+          "input": "t26_XB1",
+          "weight": "t26_W1"
+        },
+        "candidate_2": {
+          "curve": "image_B_2",
+          "input": "t26_XB2",
+          "weight": "t26_W2"
+        },
+        "candidate_3": {
+          "curve": "image_B_3",
+          "input": "t26_XB3",
+          "weight": "t26_W3"
+        },
+        "candidate_4": {
+          "curve": "image_B_4",
+          "input": "t26_XB4",
+          "weight": "t26_W4"
+        },
+        "candidate_5": {
+          "curve": "image_B_5",
+          "input": "t26_XB5",
+          "weight": "t26_W5"
+        },
+        "candidate_6": {
+          "curve": "image_B_6",
+          "input": "t26_XB6",
+          "weight": "t26_W6"
+        },
+        "candidate_7": {
+          "curve": "image_B_7",
+          "input": "t26_XB7",
+          "weight": "t26_W7"
+        },
+        "candidate_8": {
+          "curve": "image_B_8",
+          "input": "t26_XB8",
+          "weight": "t26_W8"
+        },
+        "candidate_9": {
+          "curve": "image_B_9",
+          "input": "t26_XB9",
+          "weight": "t26_W9"
+        },
+        "candidate_10": {
+          "curve": "image_B_10",
+          "input": "t26_XB10",
+          "weight": "t26_W10"
+        },
+        "candidate_11": {
+          "curve": "image_B_11",
+          "input": "t26_XB11",
+          "weight": "t26_W11"
+        },
+        "candidate_12": {
+          "curve": "image_B_12",
+          "input": "t26_XB12",
+          "weight": "t26_W12"
+        },
+        "candidate_13": {
+          "curve": "image_B_13",
+          "input": "t26_XB13",
+          "weight": "t26_W13"
+        },
+        "candidate_14": {
+          "curve": "image_B_14",
+          "input": "t26_XB14",
+          "weight": "t26_W14"
+        },
+        "candidate_15": {
+          "curve": "image_B_15",
+          "input": "t26_XB15",
+          "weight": "t26_W15"
+        },
+        "candidate_16": {
+          "curve": "image_B_16",
+          "input": "t26_XB16",
+          "weight": "t26_W16"
+        },
+        "candidate_17": {
+          "curve": "image_B_17",
+          "input": "t26_XB17",
+          "weight": "t26_W17"
+        },
+        "candidate_18": {
+          "curve": "image_B_18",
+          "input": "t26_XB18",
+          "weight": "t26_W18"
+        },
+        "candidate_19": {
+          "curve": "image_B_19",
+          "input": "t26_XB19",
+          "weight": "t26_W19"
+        },
+        "candidate_20": {
+          "curve": "image_B_20",
+          "input": "t26_XB20",
+          "weight": "t26_W20"
+        }
+      }
+    },
+    "image_C": {
+      "family": "image",
+      "mode": "trans",
+      "candidates": {
+        "candidate_1": {
+          "curve": "image_C_1",
+          "input": "t26_XC1",
+          "weight": "t26_W1"
+        },
+        "candidate_2": {
+          "curve": "image_C_2",
+          "input": "t26_XC2",
+          "weight": "t26_W2"
+        },
+        "candidate_3": {
+          "curve": "image_C_3",
+          "input": "t26_XC3",
+          "weight": "t26_W3"
+        },
+        "candidate_4": {
+          "curve": "image_C_4",
+          "input": "t26_XC4",
+          "weight": "t26_W4"
+        },
+        "candidate_5": {
+          "curve": "image_C_5",
+          "input": "t26_XC5",
+          "weight": "t26_W5"
+        },
+        "candidate_6": {
+          "curve": "image_C_6",
+          "input": "t26_XC6",
+          "weight": "t26_W6"
+        },
+        "candidate_7": {
+          "curve": "image_C_7",
+          "input": "t26_XC7",
+          "weight": "t26_W7"
+        },
+        "candidate_8": {
+          "curve": "image_C_8",
+          "input": "t26_XC8",
+          "weight": "t26_W8"
+        },
+        "candidate_9": {
+          "curve": "image_C_9",
+          "input": "t26_XC9",
+          "weight": "t26_W9"
+        },
+        "candidate_10": {
+          "curve": "image_C_10",
+          "input": "t26_XC10",
+          "weight": "t26_W10"
+        },
+        "candidate_11": {
+          "curve": "image_C_11",
+          "input": "t26_XC11",
+          "weight": "t26_W11"
+        },
+        "candidate_12": {
+          "curve": "image_C_12",
+          "input": "t26_XC12",
+          "weight": "t26_W12"
+        },
+        "candidate_13": {
+          "curve": "image_C_13",
+          "input": "t26_XC13",
+          "weight": "t26_W13"
+        },
+        "candidate_14": {
+          "curve": "image_C_14",
+          "input": "t26_XC14",
+          "weight": "t26_W14"
+        },
+        "candidate_15": {
+          "curve": "image_C_15",
+          "input": "t26_XC15",
+          "weight": "t26_W15"
+        },
+        "candidate_16": {
+          "curve": "image_C_16",
+          "input": "t26_XC16",
+          "weight": "t26_W16"
+        },
+        "candidate_17": {
+          "curve": "image_C_17",
+          "input": "t26_XC17",
+          "weight": "t26_W17"
+        },
+        "candidate_18": {
+          "curve": "image_C_18",
+          "input": "t26_XC18",
+          "weight": "t26_W18"
+        },
+        "candidate_19": {
+          "curve": "image_C_19",
+          "input": "t26_XC19",
+          "weight": "t26_W19"
+        },
+        "candidate_20": {
+          "curve": "image_C_20",
+          "input": "t26_XC20",
+          "weight": "t26_W20"
+        }
+      }
+    },
+    "image_D": {
+      "family": "image",
+      "mode": "trans",
+      "candidates": {
+        "candidate_1": {
+          "curve": "image_D_1",
+          "input": "t26_XD1",
+          "weight": "t26_W1"
+        },
+        "candidate_2": {
+          "curve": "image_D_2",
+          "input": "t26_XD2",
+          "weight": "t26_W2"
+        },
+        "candidate_3": {
+          "curve": "image_D_3",
+          "input": "t26_XD3",
+          "weight": "t26_W3"
+        },
+        "candidate_4": {
+          "curve": "image_D_4",
+          "input": "t26_XD4",
+          "weight": "t26_W4"
+        },
+        "candidate_5": {
+          "curve": "image_D_5",
+          "input": "t26_XD5",
+          "weight": "t26_W5"
+        },
+        "candidate_6": {
+          "curve": "image_D_6",
+          "input": "t26_XD6",
+          "weight": "t26_W6"
+        },
+        "candidate_7": {
+          "curve": "image_D_7",
+          "input": "t26_XD7",
+          "weight": "t26_W7"
+        },
+        "candidate_8": {
+          "curve": "image_D_8",
+          "input": "t26_XD8",
+          "weight": "t26_W8"
+        },
+        "candidate_9": {
+          "curve": "image_D_9",
+          "input": "t26_XD9",
+          "weight": "t26_W9"
+        },
+        "candidate_10": {
+          "curve": "image_D_10",
+          "input": "t26_XD10",
+          "weight": "t26_W10"
+        },
+        "candidate_11": {
+          "curve": "image_D_11",
+          "input": "t26_XD11",
+          "weight": "t26_W11"
+        },
+        "candidate_12": {
+          "curve": "image_D_12",
+          "input": "t26_XD12",
+          "weight": "t26_W12"
+        },
+        "candidate_13": {
+          "curve": "image_D_13",
+          "input": "t26_XD13",
+          "weight": "t26_W13"
+        },
+        "candidate_14": {
+          "curve": "image_D_14",
+          "input": "t26_XD14",
+          "weight": "t26_W14"
+        },
+        "candidate_15": {
+          "curve": "image_D_15",
+          "input": "t26_XD15",
+          "weight": "t26_W15"
+        },
+        "candidate_16": {
+          "curve": "image_D_16",
+          "input": "t26_XD16",
+          "weight": "t26_W16"
+        },
+        "candidate_17": {
+          "curve": "image_D_17",
+          "input": "t26_XD17",
+          "weight": "t26_W17"
+        },
+        "candidate_18": {
+          "curve": "image_D_18",
+          "input": "t26_XD18",
+          "weight": "t26_W18"
+        },
+        "candidate_19": {
+          "curve": "image_D_19",
+          "input": "t26_XD19",
+          "weight": "t26_W19"
+        },
+        "candidate_20": {
+          "curve": "image_D_20",
+          "input": "t26_XD20",
+          "weight": "t26_W20"
+        }
+      }
+    }
+  },
+  "tree": {
+    "oligos": {
+      "Node-0-top": "GTGGATGTGTGTGGAGATAGGAGGAGGGTTGAAGGTTGATGTGAGTGAT",
+      "Node-0-btm1": "CCTATCTCCACACACATCCAC",
+      "Node-0-btm2": "CTATCTCACCCTATCACTCACATCAACCTTCAA",
+      "Node-1a-top": "GTGAGTGATAGGGTGAGATAGGGATGGGATAGTAGAGTGTGTGAGATGA",
+      "Node-1a-btm1": "CATCCCTATCTCACCCTATC",
+      "Node-1a-btm2": "TCCACTATCTTCCTCATCTCACACACTCTACTATCC",
+      "Node-1b-top": "GTGAGTGATAGGGTGAGATAGTGAGGGGATTGGATGATGAGGTGTAGGTG",
+      "Node-1b-btm1": "CCTCACTATCTCACCCTATC",
+      "Node-1b-btm2": "CACCTAACCACTCACCTACACCTCATCATCCAATCC",
+      "Node-2a-top": "GTGTAGGTGAGTGGTTAGGTGTGTGGGGAGTTAGGGTGTAGGTGAGAGAA",
+      "Node-2a-btm1": "CCACACACCTAACCACTCAC",
+      "Node-2a-btm2": "CACCACTCAATCCTTCTCTCACCTACACCCTAACTCC",
+      "Node-2b-top": "GTGTAGGTGAGTGGTTAGGTGGTAGGGGTATGTAAGGTTGTGTGATGGAG",
+      "Node-2b-btm1": "CCTACCACCTAACCACTCAC",
+      "Node-2b-btm2": "ACTATCCTACCTCTCCATCACACAACCTTACATACC",
+      "Node-3a-top": "GTGATGGAGAGGTAGGATAGTATGGGGGTAGTGAAGGATTGGTGGTGAGATGA",
+      "Node-3a-btm1": "CCCATACTATCCTACCTCTC",
+      "Node-3a-btm2": "TCCACTATCTTCCTCATCTCACCACCAATCCTTCACTACC",
+      "Node-3b-top": "GTGATGGAGAGGTAGGATAGTTAGGGGGTGATAGAGTTGAGGTGTGAGTG",
+      "Node-3b-btm1": "CCCTAACTATCCTACCTCTC",
+      "Node-3b-btm2": "CTCCATCCTCATCACTCACACCTCAACTCTATCACC",
+      "Node-4a-top": "GTGTGAGTGATGAGGATGGAGGATGGGGTATAGGTTAGAAGAGGTGAGAGAA",
+      "Node-4a-btm1": "CCATCCTCCATCCTCATCAC",
+      "Node-4a-btm2": "CACCACTCAATCCTTCTCTCACCTCTTCTAACCTATACC",
+      "Node-4b-top": "GTGTGAGTGATGAGGATGGAGGTTGGGGTGAGAGTATGGTGTAGTGGATGTG",
+      "Node-4b-btm1": "CCAACCTCCATCCTCATCAC",
+      "Node-4b-btm2": "TCACCAACCTCACATCCACTACACCATACTCTCACC",
+      "Node-5a-top": "GTGGATGTGAGGTTGGTGAGGTAGGTGTGTATAGTGGGTGAGATGA",
+      "Node-5a-btm1": "CTACCTCACCAACCTCAC",
+      "Node-5a-btm2": "TCCACTATCTTCCTCATCTCACCCACTATACACAC",
+      "Node-5b-top": "GTGGATGTGAGGTTGGTGATGGTGGTGATATGATGGAGTGATGGAG",
+      "Node-5b-btm1": "CACCATCACCAACCTCAC",
+      "Node-5b-btm2": "TCCACACCTCCTCCATCACTCCATCATATCAC",
+      "Node-6a-top": "GTGATGGAGGAGGTGTGGAGGTGATGTGATAGAGGGAGTGAGAGAA",
+      "Node-6a-btm1": "TCACCTCCACACCTCCTC",
+      "Node-6a-btm2": "CACCACTCAATCCTTCTCTCACTCCCTCTATCACA",
+      "Node-6b-top": "GTGATGGAGGAGGTGTGGAAAGGGGGTGAGATGTGAGGTGTAGGTG",
+      "Node-6b-btm1": "CCCTTTCCACACCTCCTC",
+      "Node-6b-btm2": "CACCTATACCCACCTACACCTCACATCTCACC",
+      "Node-7a-top": "GTGTAGGTGGGTATAGGTGGTAGGGGAATGTAAGGTTGTGAGATGA",
+      "Node-7a-btm1": "CCTACCACCTATACCCAC",
+      "Node-7a-btm2": "TCCACTATCTTCCTCATCTCACAACCTTACATTCC",
+      "Node-7b-top": "GTGTAGGTGGGTATAGGTGGTGTGGGTGAATGGAGTGGTGGTAGAG",
+      "Node-7b-btm1": "CACACCACCTATACCCAC",
+      "Node-7b-btm2": "CTCCTACCTCCTCTACCACCACTCCATTCACC",
+      "Node-8a-top": "GTGGTAGAGGAGGTAGGAGTTGGGGTGTGGATAGTAGGTGAGAGAA",
+      "Node-8a-btm1": "CCCAACTCCTACCTCCTC",
+      "Node-8a-btm2": "CACCACTCAATCCTTCTCTCACCTACTATCCACAC",
+      "Node-8b-top": "GTGGTAGAGGAGGTAGGAGAGTGGGGTAGTAGGAAGGGTGTGAGAG",
+      "Node-8b-btm1": "CCACTCTCCTACCTCCTC",
+      "Node-8b-btm2": "CCTCACTTCACTCTCACACCCTTCCTACTACC",
+      "Node-9a-top": "GTGTGAGAGTGAAGTGAGGGAAGGGGAGAGTATGTGAGTGAGATGA",
+      "Node-9a-btm1": "CCTTCCCTCACTTCACTC",
+      "Node-9a-btm2": "TCCACTATCTTCCTCATCTCACTCACATACTCTCC",
+      "Node-9b-top": "GTGTGAGAGTGAAGTGAGGGAGTGGGAATGAGGTGGTGTGAGTGAG",
+      "Node-9b-btm1": "CACTCCCTCACTTCACTC",
+      "Node-9b-btm2": "CACACACATCCTCACTCACACCACCTCATTCC",
+      "Node-10a-top": "GTGAGTGAGGATGTGTGTGTAAGGGATGGTAATGGAGGTGAGATGA",
+      "Node-10a-btm1": "CCTTACACACACATCCTC",
+      "Node-10a-btm2": "TCCACTATCTTCCTCATCTCACCTCCATTACCATC",
+      "Node-10b-top": "GTGAGTGAGGATGTGTGTGAGAGGGGAGTGATAGAGGGTGAGAGAA",
+      "Node-10b-btm1": "CCTCTCACACACATCCTC",
+      "Node-10b-btm2": "CACCACTCAATCCTTCTCTCACCCTCTATCACTCC",
+      "Filter-1-top": "GTGAGTGATAGGGTGAGATAGAGT",
+      "Filter-1-btm": "ACTCTATCTCACCCTA",
+      "Filter-2-top": "GTGTAGGTGAGTGGTTAGGTGATG",
+      "Filter-2-btm": "CATCACCTAACCACTC",
+      "Filter-3-top": "GTGATGGAGAGGTAGGATAGTGAG",
+      "Filter-3-btm": "CTCACTATCCTACCTC",
+      "Filter-4-top": "GTGTGAGTGATGAGGATGGAGAGG",
+      "Filter-4-btm": "CCTCTCCATCCTCATC",
+      "Filter-5-top": "GTGGATGTGAGGTTGGTGAATG",
+      "Filter-5-btm": "CATTCACCAACCTC",
+      "Filter-6-top": "GTGATGGAGGAGGTGTGGATAG",
+      "Filter-6-btm": "CTATCCACACCTCC",
+      "Filter-7-top": "GTGTAGGTGGGTATAGGTGAGG",
+      "Filter-7-btm": "CCTCACCTATACCC",
+      "Filter-8-top": "GTGGTAGAGGAGGTAGGAGGAG",
+      "Filter-8-btm": "CTCCTCCTACCTCC",
+      "Filter-9-top": "GTGTGAGAGTGAAGTGAGGATG",
+      "Filter-9-btm": "CATCCTCACTTCAC",
+      "Filter-10-top": "GTGAGTGAGGATGTGTGTGGTG",
+      "Filter-10-btm": "CACCACACACATCC",
+      "input-Node-0": "CACATCAACCTTCAACCCTCCTCCTATCTCCACAC",
+      "input-Node-1a": "CACACACTCTACTATCCCATCCCTATCTCACCCTA",
+      "input-Node-1b": "CACCTCATCATCCAATCCCCTCACTATCTCACCCTA",
+      "input-Node-2a": "CACCTACACCCTAACTCCCCACACACCTAACCACTC",
+      "input-Node-2b": "CACACAACCTTACATACCCCTACCACCTAACCACTC",
+      "input-Node-3a": "CACCACCAATCCTTCACTACCCCCATACTATCCTACCTC",
+      "input-Node-3b": "CACCTCAACTCTATCACCCCCTAACTATCCTACCTC",
+      "input-Node-4a": "CACCTCTTCTAACCTATACCCCATCCTCCATCCTCATC",
+      "input-Node-4b": "CACTACACCATACTCTCACCCCAACCTCCATCCTCATC",
+      "input-Node-5a": "CACCCACTATACACACCTACCTCACCAACCTC",
+      "input-Node-5b": "CACTCCATCATATCACCACCATCACCAACCTC",
+      "input-Node-6a": "CACTCCCTCTATCACATCACCTCCACACCTCC",
+      "input-Node-6b": "CACCTCACATCTCACCCCCTTTCCACACCTCC",
+      "input-Node-7a": "CACAACCTTACATTCCCCTACCACCTATACCC",
+      "input-Node-7b": "CACCACTCCATTCACCCACACCACCTATACCC",
+      "input-Node-8a": "CACCTACTATCCACACCCCAACTCCTACCTCC",
+      "input-Node-8b": "CACCCTTCCTACTACCCCACTCTCCTACCTCC",
+      "input-Node-9a": "CACTCACATACTCTCCCCTTCCCTCACTTCAC",
+      "input-Node-9b": "CACACCACCTCATTCCCACTCCCTCACTTCAC",
+      "input-Node-10a": "CACCCTCTATCACTCCCCTCTCACACACATCC",
+      "input-Node-10b": "CACCTCCATTACCATCCCTTACACACACATCC"
+    },
+    "nodes": {
+      "Node-0": {
+        "top": "Node-0-top",
+        "bottom1": "Node-0-btm1",
+        "bottom2": "Node-0-btm2",
+        "nominal_input": "input-Node-0"
+      },
+      "Node-1a": {
+        "top": "Node-1a-top",
+        "bottom1": "Node-1a-btm1",
+        "bottom2": "Node-1a-btm2",
+        "nominal_input": "input-Node-1a"
+      },
+      "Node-1b": {
+        "top": "Node-1b-top",
+        "bottom1": "Node-1b-btm1",
+        "bottom2": "Node-1b-btm2",
+        "nominal_input": "input-Node-1b"
+      },
+      "Node-2a": {
+        "top": "Node-2a-top",
+        "bottom1": "Node-2a-btm1",
+        "bottom2": "Node-2a-btm2",
+        "nominal_input": "input-Node-2a"
+      },
+      "Node-2b": {
+        "top": "Node-2b-top",
+        "bottom1": "Node-2b-btm1",
+        "bottom2": "Node-2b-btm2",
+        "nominal_input": "input-Node-2b"
+      },
+      "Node-3a": {
+        "top": "Node-3a-top",
+        "bottom1": "Node-3a-btm1",
+        "bottom2": "Node-3a-btm2",
+        "nominal_input": "input-Node-3a"
+      },
+      "Node-3b": {
+        "top": "Node-3b-top",
+        "bottom1": "Node-3b-btm1",
+        "bottom2": "Node-3b-btm2",
+        "nominal_input": "input-Node-3b"
+      },
+      "Node-4a": {
+        "top": "Node-4a-top",
+        "bottom1": "Node-4a-btm1",
+        "bottom2": "Node-4a-btm2",
+        "nominal_input": "input-Node-4a"
+      },
+      "Node-4b": {
+        "top": "Node-4b-top",
+        "bottom1": "Node-4b-btm1",
+        "bottom2": "Node-4b-btm2",
+        "nominal_input": "input-Node-4b"
+      },
+      "Node-5a": {
+        "top": "Node-5a-top",
+        "bottom1": "Node-5a-btm1",
+        "bottom2": "Node-5a-btm2",
+        "nominal_input": "input-Node-5a"
+      },
+      "Node-5b": {
+        "top": "Node-5b-top",
+        "bottom1": "Node-5b-btm1",
+        "bottom2": "Node-5b-btm2",
+        "nominal_input": "input-Node-5b"
+      },
+      "Node-6a": {
+        "top": "Node-6a-top",
+        "bottom1": "Node-6a-btm1",
+        "bottom2": "Node-6a-btm2",
+        "nominal_input": "input-Node-6a"
+      },
+      "Node-6b": {
+        "top": "Node-6b-top",
+        "bottom1": "Node-6b-btm1",
+        "bottom2": "Node-6b-btm2",
+        "nominal_input": "input-Node-6b"
+      },
+      "Node-7a": {
+        "top": "Node-7a-top",
+        "bottom1": "Node-7a-btm1",
+        "bottom2": "Node-7a-btm2",
+        "nominal_input": "input-Node-7a"
+      },
+      "Node-7b": {
+        "top": "Node-7b-top",
+        "bottom1": "Node-7b-btm1",
+        "bottom2": "Node-7b-btm2",
+        "nominal_input": "input-Node-7b"
+      },
+      "Node-8a": {
+        "top": "Node-8a-top",
+        "bottom1": "Node-8a-btm1",
+        "bottom2": "Node-8a-btm2",
+        "nominal_input": "input-Node-8a"
+      },
+      "Node-8b": {
+        "top": "Node-8b-top",
+        "bottom1": "Node-8b-btm1",
+        "bottom2": "Node-8b-btm2",
+        "nominal_input": "input-Node-8b"
+      },
+      "Node-9a": {
+        "top": "Node-9a-top",
+        "bottom1": "Node-9a-btm1",
+        "bottom2": "Node-9a-btm2",
+        "nominal_input": "input-Node-9a"
+      },
+      "Node-9b": {
+        "top": "Node-9b-top",
+        "bottom1": "Node-9b-btm1",
+        "bottom2": "Node-9b-btm2",
+        "nominal_input": "input-Node-9b"
+      },
+      "Node-10a": {
+        "top": "Node-10a-top",
+        "bottom1": "Node-10a-btm1",
+        "bottom2": "Node-10a-btm2",
+        "nominal_input": "input-Node-10a"
+      },
+      "Node-10b": {
+        "top": "Node-10b-top",
+        "bottom1": "Node-10b-btm1",
+        "bottom2": "Node-10b-btm2",
+        "nominal_input": "input-Node-10b"
+      }
+    },
+    "filters": {
+      "Filter-1": {
+        "top": "Filter-1-top",
+        "bottom": "Filter-1-btm"
+      },
+      "Filter-2": {
+        "top": "Filter-2-top",
+        "bottom": "Filter-2-btm"
+      },
+      "Filter-3": {
+        "top": "Filter-3-top",
+        "bottom": "Filter-3-btm"
+      },
+      "Filter-4": {
+        "top": "Filter-4-top",
+        "bottom": "Filter-4-btm"
+      },
+      "Filter-5": {
+        "top": "Filter-5-top",
+        "bottom": "Filter-5-btm"
+      },
+      "Filter-6": {
+        "top": "Filter-6-top",
+        "bottom": "Filter-6-btm"
+      },
+      "Filter-7": {
+        "top": "Filter-7-top",
+        "bottom": "Filter-7-btm"
+      },
+      "Filter-8": {
+        "top": "Filter-8-top",
+        "bottom": "Filter-8-btm"
+      },
+      "Filter-9": {
+        "top": "Filter-9-top",
+        "bottom": "Filter-9-btm"
+      },
+      "Filter-10": {
+        "top": "Filter-10-top",
+        "bottom": "Filter-10-btm"
+      }
+    },
+    "inputs": [
+      "input-Node-0",
+      "input-Node-1a",
+      "input-Node-1b",
+      "input-Node-2a",
+      "input-Node-2b",
+      "input-Node-3a",
+      "input-Node-3b",
+      "input-Node-4a",
+      "input-Node-4b",
+      "input-Node-5a",
+      "input-Node-5b",
+      "input-Node-6a",
+      "input-Node-6b",
+      "input-Node-7a",
+      "input-Node-7b",
+      "input-Node-8a",
+      "input-Node-8b",
+      "input-Node-9a",
+      "input-Node-9b",
+      "input-Node-10a",
+      "input-Node-10b"
+    ]
+  },
+  "tree_spec": {
+    "root_node": "Node-0",
+    "filter_tail_nt": 3,
+    "input_prefix": "CAC",
+    "terminal_prefix_nt": 21
+  }
+}

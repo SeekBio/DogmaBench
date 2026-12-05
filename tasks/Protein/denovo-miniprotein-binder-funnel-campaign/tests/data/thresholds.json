@@ -1,0 +1,136 @@
+{
+  "version": 2,
+  "frozen": true,
+  "utility": 0.17,
+  "policy": "max baseline upper99 over 5,000 stratified backbone-lineage cluster bootstrap resamples on public nested receptor OOF; fixed before private replay",
+  "training_solver_lower05": 0.10922860798814675,
+  "training_sandwich_margin": 0.05857027323600298,
+  "training_paired_advantages": {
+    "reference_vs_ipsae_only": {
+      "solver": "reference",
+      "baseline": "ipsae_only",
+      "mean": 0.15579460193362402,
+      "bootstrap_mean": 0.15566684211449264,
+      "lower05": 0.0810420781985695,
+      "lower01": 0.05450774734461789,
+      "upper95": 0.22915067411512155
+    },
+    "reference_vs_sequence_only": {
+      "solver": "reference",
+      "baseline": "sequence_only",
+      "mean": 0.18560020621494813,
+      "bootstrap_mean": 0.18394755801815107,
+      "lower05": 0.1058159902939013,
+      "lower01": 0.07902345795342332,
+      "upper95": 0.26021648836683847
+    },
+    "alternative_vs_ipsae_only": {
+      "solver": "alternative",
+      "baseline": "ipsae_only",
+      "mean": 0.15582640854849164,
+      "bootstrap_mean": 0.1508861499259128,
+      "lower05": 0.07563710630435345,
+      "lower01": 0.05243962936223573,
+      "upper95": 0.22336856359163546
+    },
+    "alternative_vs_sequence_only": {
+      "solver": "alternative",
+      "baseline": "sequence_only",
+      "mean": 0.18563201282981576,
+      "bootstrap_mean": 0.17916686582957125,
+      "lower05": 0.10270578649790679,
+      "lower01": 0.07706634091228533,
+      "upper95": 0.2537992223252715
+    }
+  },
+  "training_min_pair_lower05": 0.07563710630435345,
+  "source_oof_sha256": {
+    "reference": "0bc6cbde6c9261f65bf749c284cc85b4f93833fe1b7f2b86c63ebb6d6b73f29d",
+    "alternative": "0384900916a87dc3e96909aad8dcaba6111dcdb3ef6dd584dfcbe7f9a9158735",
+    "ipsae_only": "a1cffae7ac8e99dfbbd26d3c23b9b0cf126ba8da665ee1bc06c6e566233760e5",
+    "sequence_only": "c6feb8d431cb3a39ea429d8c9a23b93f96ee9832e664b64bf625ad58f9fa77cd"
+  },
+  "training_intervals": {
+    "reference": {
+      "targets": [
+        0.0,
+        0.3031430510044798,
+        0.09271975625532326,
+        0.2722615198868599,
+        0.0,
+        0.1111111111111111,
+        0.37534067380403374,
+        0.3333333333333333
+      ],
+      "interval": {
+        "mean": 0.18598868067439264,
+        "bootstrap_mean": 0.18845792642177084,
+        "lower05": 0.1136866752150804,
+        "upper99": 0.2942734409366743,
+        "n_targets": 8,
+        "n_clusters": 438
+      }
+    },
+    "alternative": {
+      "targets": [
+        0.0,
+        0.26514187192074595,
+        0.1124422723458444,
+        0.2885987761933057,
+        0.0,
+        0.11227679265101444,
+        0.33556641109455937,
+        0.3741377741086122
+      ],
+      "interval": {
+        "mean": 0.18602048728926027,
+        "bootstrap_mean": 0.18367723423319102,
+        "lower05": 0.10922860798814675,
+        "upper99": 0.2871124687099949,
+        "n_targets": 8,
+        "n_clusters": 438
+      }
+    },
+    "ipsae_only": {
+      "targets": [
+        0.0,
+        0.08948932226940175,
+        0.03138091464230966,
+        0.016213905650936365,
+        0.009904582507204258,
+        0.02418932338282975,
+        0.07037458147346713,
+        0.0
+      ],
+      "interval": {
+        "mean": 0.030194078740768616,
+        "bootstrap_mean": 0.03279108430727822,
+        "lower05": 0.023683646870122376,
+        "upper99": 0.05065833475214377,
+        "n_targets": 8,
+        "n_clusters": 438
+      }
+    },
+    "sequence_only": {
+      "targets": [
+        0.0,
+        0.0014885177305505532,
+        0.0,
+        0.0,
+        0.00026744137370895884,
+        0.0013518365712964916,
+        0.0,
+        0.0
+      ],
+      "interval": {
+        "mean": 0.00038847445944450044,
+        "bootstrap_mean": 0.004510368403619782,
+        "lower05": 0.0003358045195336498,
+        "upper99": 0.03270170947582776,
+        "n_targets": 8,
+        "n_clusters": 438
+      }
+    }
+  },
+  "scope": "No blind outcomes or blind predictions read. Unknown assays are absent. Backbone-lineage clusters resampled within fixed target receptors."
+}

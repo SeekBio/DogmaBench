@@ -1,0 +1,5 @@
+challenge_id	direction	chromosome_min	chromosome_max	budget	max_per_clone	min_chromosomes
+P1	1	1	9	6	2	3
+P2	-1	1	9	6	2	3
+P3	1	10	19	6	2	3
+P4	-1	10	19	6	2	3

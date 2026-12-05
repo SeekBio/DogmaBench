@@ -1,0 +1,11 @@
+{
+  "input": [
+    "ids",
+    "enzyme",
+    "position",
+    "wt",
+    "mut"
+  ],
+  "optional": "geometry_delta: shape (N,6), additive offsets in distance(A), sasa(A^2), buried_sasa(A^2), contact_degree, bfactor(A^2), density; defaults to zero. Fractional contact_degree in inference probes represents a soft descriptor, distinct from exact integer geometry.json.",
+  "constraints": "For zero offsets use the supplied parent structure. CPU replay must support all 20 canonical substitutions at every mapped site, including WT, independent of ID and row order."
+}
