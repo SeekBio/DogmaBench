@@ -13,4 +13,7 @@ Self-contained static website for the DogmaBench leaderboard, Pareto charts, 14x
 
 ## Deployment
 
-Upload the contents of this folder directly to **GitHub Pages**, **Vercel**, **Cloudflare Pages**, or **Netlify** as a static site (no build command needed; publish directory = `.`).
+Deployed to **dogmabench.com** with Cloudflare Workers (static assets) from the `website` branch of `SeekBio/DogmaBench`. Every push to `website` redeploys automatically.
+
+- `wrangler.jsonc` tells Cloudflare to serve this folder as a static site (no build step).
+- `.assetsignore` lists repo files that are not published (README, config, `.git`, ...).

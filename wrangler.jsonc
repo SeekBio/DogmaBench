@@ -1,0 +1,9 @@
+// Cloudflare Workers config: serves this folder as a static site (no build step).
+// "name" must match the Worker name in the Cloudflare dashboard.
+{
+  "name": "dogmabench",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./"
+  }
+}
