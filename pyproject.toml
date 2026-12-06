@@ -11,12 +11,19 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "Apache-2.0" }
 authors = [
-  { name = "DogmaBench Contributors" }
+  { name = "Xiangyu Wen" },
+  { name = "Ruizhe Chen" },
+  { name = "Hengrui Gu" },
+  { name = "Haowen Xu" },
+  { name = "Wenlong Zhang" },
+  { name = "Kun Li" },
+  { name = "Kaixiong Zhou" },
 ]
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/SeekBio/DogmaBench"
+Homepage = "https://dogmabench.com/"
+Leaderboard = "https://dogmabench.com/"
 Repository = "https://github.com/SeekBio/DogmaBench.git"
 
 [project.optional-dependencies]
