@@ -43,9 +43,10 @@
     search: "",
     sortKey: "passPct",
     sortDir: "desc",
-    showRadar: true,
+    showRadar: false,       // radar pane is opt-in; row checkboxes only appear while it is shown
     hoveredModelId: null,
     pinnedModelIds: ["astra62", "hydrogen", "opus", "flash_1m"],
+    pinColors: {},           // id -> palette color, stable while a model stays pinned
     paretoX: "totalCost",    // totalCost | meanCost | totalTokens | meanOutTok | meanMin | meanTools
     paretoY: "passPct",      // passPct | scPct
     paretoLogX: true,
@@ -57,6 +58,26 @@
     taskSearch: "",
     theme: localStorage.getItem("dogmabench_theme") || "light",
   };
+
+  // ---------------- Radar pin selection ----------------
+  const MAX_PINS = 5;
+  state.pinnedModelIds.forEach((id, i) => { state.pinColors[id] = MODEL_PALETTE[i % MODEL_PALETTE.length]; });
+
+  function togglePin(id) {
+    const idx = state.pinnedModelIds.indexOf(id);
+    if (idx >= 0) {
+      state.pinnedModelIds.splice(idx, 1);
+      delete state.pinColors[id];
+      return;
+    }
+    if (state.pinnedModelIds.length >= MAX_PINS) {
+      const dropped = state.pinnedModelIds.shift();
+      delete state.pinColors[dropped];
+    }
+    const used = new Set(Object.values(state.pinColors));
+    state.pinColors[id] = MODEL_PALETTE.find((c) => !used.has(c)) || MODEL_PALETTE[0];
+    state.pinnedModelIds.push(id);
+  }
 
   // ---------------- Theme handling ----------------
   function applyTheme() {
@@ -340,17 +361,24 @@
 
   function renderTableAndRadar(container, rows) {
     const splitClass = state.showRadar ? "leaderboard-split" : "leaderboard-split radar-hidden";
+    const radarMode = state.showRadar;
+    const checkSvg = `<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2 5 8.6 9.5 3.6"/></svg>`;
 
     const rowsHtml = rows.length === 0
       ? `<tr><td colspan="7" style="text-align:center;padding:38px;color:var(--muted-foreground)">No leaderboard rows match the current filters.</td></tr>`
       : rows.map((r) => {
-          const isPinned = state.pinnedModelIds.includes(r.id);
+          // Pin highlight and hover dimming only apply while the radar is shown
+          const isPinned = radarMode && state.pinnedModelIds.includes(r.id);
           const isHov = state.hoveredModelId === r.id;
-          const anyFocus = state.hoveredModelId != null;
+          const anyFocus = radarMode && state.hoveredModelId != null;
           const dim = anyFocus && !isHov && !isPinned;
+          const pinCol = state.pinColors[r.id] || MODEL_PALETTE[state.pinnedModelIds.length % MODEL_PALETTE.length];
+          const pinBox = radarMode
+            ? `<span class="pin-box ${isPinned ? "on" : ""}" role="checkbox" aria-checked="${isPinned}" aria-label="Show ${r.model} on radar">${checkSvg}</span>`
+            : "";
           return `
-            <tr data-model-row="${r.id}" class="${isPinned ? "pinned" : ""} ${dim ? "dimmed" : ""}">
-              <td class="rank-cell mono ${r.rank === 1 ? "rank-badge-1" : ""}">${r.rank}</td>
+            <tr data-model-row="${r.id}" class="${isPinned ? "pinned" : ""} ${dim ? "dimmed" : ""}" style="--pin:${pinCol}">
+              <td class="rank-cell mono ${r.rank === 1 ? "rank-badge-1" : ""}"><span class="rank-inner">${pinBox}<span>${r.rank}</span></span></td>
               <td>
                 <div class="model-cell">
                   <img class="vendor-icon" src="assets/logos/${r.logo}" alt="${r.org}" />
@@ -394,7 +422,7 @@
     container.innerHTML = `
       <div class="${splitClass}">
         <div class="table-scroll">
-          <table class="lb-table">
+          <table class="lb-table ${radarMode ? "radar-mode" : ""}">
             <thead>
               <tr>
                 <th class="sortable" data-sort="passPct">#</th>
@@ -428,22 +456,17 @@
 
     container.querySelectorAll("[data-model-row]").forEach((tr) => {
       const id = tr.getAttribute("data-model-row");
+      if (!radarMode) return; // rows are plain (not selectable) when the radar is hidden
       tr.addEventListener("mouseenter", () => {
         state.hoveredModelId = id;
-        if (state.showRadar) renderRadarPane(rows);
+        renderRadarPane(rows);
       });
       tr.addEventListener("mouseleave", () => {
         state.hoveredModelId = null;
-        if (state.showRadar) renderRadarPane(rows);
+        renderRadarPane(rows);
       });
       tr.addEventListener("click", () => {
-        const idx = state.pinnedModelIds.indexOf(id);
-        if (idx >= 0) {
-          state.pinnedModelIds.splice(idx, 1);
-        } else {
-          if (state.pinnedModelIds.length >= 5) state.pinnedModelIds.shift();
-          state.pinnedModelIds.push(id);
-        }
+        togglePin(id);
         renderBoardContent();
       });
     });
@@ -491,10 +514,7 @@
             fill="var(--muted-foreground)" font-size="9" class="mono">${s}%</text>
     `).join("");
 
-    const pinnedColors = {};
-    state.pinnedModelIds.forEach((id, idx) => {
-      pinnedColors[id] = MODEL_PALETTE[idx % MODEL_PALETTE.length];
-    });
+    const pinnedColors = state.pinColors;
 
     const polys = rows.map((r) => {
       const isPinned = state.pinnedModelIds.includes(r.id);
@@ -554,7 +574,7 @@
     pane.querySelectorAll("[data-unpin]").forEach((el) => {
       el.addEventListener("click", () => {
         const id = el.getAttribute("data-unpin");
-        state.pinnedModelIds = state.pinnedModelIds.filter((x) => x !== id);
+        togglePin(id);
         renderBoardContent();
       });
     });
@@ -1165,7 +1185,7 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
               <input type="text" class="search-input" id="lb-search-in" placeholder="Filter models, agents, orgs..." value="${state.search.replace(/"/g, "&quot;")}" />
             </div>
-            <button type="button" class="small-btn" id="toggle-radar-btn">Hide Radar</button>
+            <button type="button" class="small-btn" id="toggle-radar-btn">Show Radar</button>
             <button type="button" class="small-btn" id="export-csv-btn">Export CSV</button>
           </div>
         </div>
@@ -1217,6 +1237,7 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
     if (rBtn) {
       rBtn.addEventListener("click", () => {
         state.showRadar = !state.showRadar;
+        state.hoveredModelId = null;
         renderBoardContent();
       });
     }
