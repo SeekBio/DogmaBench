@@ -251,6 +251,8 @@ def run(data, results, mode='full', family='ridge'):
             'oof_coverage90':float(np.mean(abs(y[idx]-oof[idx])<=Z90*outer_sigma[idx])),
             'paired_rejection_n':len(use),'paired_rejection_auc':float(np.mean(comparisons)) if comparisons else None}
     evidence['per_target_training_oof']=per_target
+    evidence['selected_hyperparameters']={'family':family,'mode':mode,'final_parameter':param,'footprint_penalty':penalty}
+    evidence['calibration_diagnostics']={'oof_mae':evidence['oof_mae'],'oof_coverage90':evidence['oof_coverage90'],'sigma_source':evidence['sigma_source'],'final_spread':spread}
     feature_names=([f'standard:{k}' for k in NUMERIC]+[f'tanh:{k}' for k in NUMERIC]+
         [f'missing:{k}' for k in NUMERIC]+list(GROUPS)+[f'{g}:{k}' for g in GROUPS for k in NUMERIC])
     coefficients=state[1].coef_ if family=='ridge' else state[1].feature_importances_

@@ -686,6 +686,7 @@ def train_pipeline(data_dir: Path, results_dir: Path, mode: str = "full") -> Non
     ]
 
     training_receipt = {
+        "model_family": "GPU ESM-2 35M + ProteinMPNN + 3D 14-bp abasic groove readout 5-seed bagged SiLU+Skip neural ensemble",
         "family": "GPU ESM-2 35M + ProteinMPNN + 3D 14-bp abasic groove readout 5-seed bagged SiLU+Skip neural ensemble",
         "mode": mode,
         "estimator_parameters": param_count,

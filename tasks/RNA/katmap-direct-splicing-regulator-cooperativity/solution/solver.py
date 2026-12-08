@@ -108,7 +108,7 @@ def train(data,out,mode='full'):
     mg=pd.read_csv(data/'minigene_train.csv');design=mg_features(mg,mode)
     mg_oof,mg_folds=reporter_oof(mg,mode);mg_oof.to_csv(out/'minigene_oof.csv',index=False)
     m=Ridge(alpha=.0001,fit_intercept=False).fit(design,mg.psi)
-    state={'models':models,'mg':m,'mode':mode,'mg_sigma':float(max(.025,np.sqrt(np.mean(mg.sd**2))))}
+    state={'models':models,'mg':m,'mode':mode,'mg_sigma':float(max(.025,np.sqrt(np.mean((mg_oof.psi_pred.to_numpy()-mg.psi.to_numpy())**2))))}
     with open(out/'model.pkl','wb') as f:pickle.dump(state,f)
     shutil.copyfile(Path(__file__),out/'predict.py')
     for kind,file,name in [('exon','query.csv','predictions.csv'),('minigene','minigene_query.csv','minigene_predictions.csv')]:

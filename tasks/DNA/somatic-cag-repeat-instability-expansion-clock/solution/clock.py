@@ -134,11 +134,13 @@ def fit(data):
 
 def trace_centroids(data):
     records=pd.read_csv(data/'traces.csv.gz'); out=[]
+    trapz=getattr(np,'trapezoid',getattr(np,'trapz',None))
     for sample,b in records.groupby('id'):
-        b=b.sort_values('repeat'); signal=np.maximum(b.signal.to_numpy()-b.baseline.to_numpy(),0)
-        loc,_=find_peaks(signal,prominence=max(2,float(signal.max())*.025),distance=8)
-        if len(loc)==0: loc=np.array([int(np.argmax(signal))])
-        w=signal[loc]; out.append(dict(id=sample,mean=float(np.dot(b.repeat.to_numpy()[loc],w)/sum(w))))
+        b=b.sort_values('repeat'); rep=b.repeat.to_numpy(float)
+        signal=np.maximum(b.signal.to_numpy(float)-b.baseline.to_numpy(float),0.0)
+        denom=float(trapz(signal,rep))
+        mean_rep=float(trapz(rep*signal,rep)/denom) if denom>0 else float(rep[int(np.argmax(signal))])
+        out.append(dict(id=sample,mean=mean_rep))
     return out
 
 

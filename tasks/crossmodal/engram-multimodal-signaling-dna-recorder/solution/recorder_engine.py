@@ -74,9 +74,9 @@ def contacts(path):
             if bs is None:
                 bs=bonds.get(pair[::-1]);bs=[(b,a) for a,b in bs] if bs else None
             if not bs:continue
-            ds=[np.linalg.norm(v[a]-w[b]) for a,b in bs if a in v and b in w]
-            if len(ds)>=2 and sum(x<=3.8 for x in ds)>=2:
-                paired.update([k,l]);a,b=bs[0];add('base_pair',k,a,l,b,float(np.mean(ds)),''.join(pair))
+            pairs_d=[(a,b,float(np.linalg.norm(v[a]-w[b]))) for a,b in bs if a in v and b in w]
+            if len(pairs_d)>=2 and sum(x<=3.8 for _,_,x in pairs_d)>=2:
+                paired.update([k,l]);a,b,dmin=min(pairs_d,key=lambda t:t[2]);add('base_pair',k,a,l,b,dmin,''.join(pair))
     for chain in sorted(set(k[0] for k in paired)):
         span=[k[1] for k in paired if k[0]==chain]
         for k in keys:
@@ -212,7 +212,10 @@ def register_probability(module):
 def design(challenges,bundle):
     candidates=bundle['design_candidates'];used=[];rows=[]
     for _,r in challenges.sort_values('challenge_id').iterrows():
-        motif=str(r.motif);starts=[int(i) for i in str(r.motif_starts_0based).split(',')];forbidden=str(r.forbidden_sites).split(',')
+        motif=str(r.motif);starts=[int(i) for i in str(r.motif_starts_0based).split(',')];forbidden=[s for s in str(r.forbidden_sites).split(',') if s]
+        hp=str(r.endoribonuclease_hairpin) if 'endoribonuclease_hairpin' in r and pd.notna(r.endoribonuclease_hairpin) else HAIRPIN
+        hp_run=int(r.max_homopolymer)+1 if 'max_homopolymer' in r and pd.notna(r.max_homopolymer) else 6
+        hp_re=re.compile(rf'(A{{{hp_run}}}|C{{{hp_run}}}|G{{{hp_run}}}|T{{{hp_run}}})')
         chosen=None
         best=-float('inf');first_score=None;evaluated=0
         for candidate in candidates:
@@ -223,8 +226,8 @@ def design(challenges,bundle):
             for attempt in range(100):
                 rng=np.random.default_rng(1000+attempt);cre=list(''.join(rng.choice(list('ACGT'),int(r.cre_length))))
                 for start in starts:cre[start:start+len(motif)]=motif
-                cre=''.join(cre);peg=pegrna(b);full=cre+HAIRPIN+peg+HAIRPIN
-                if any(s in full for s in forbidden) or re.search(r'(A{6}|C{6}|G{6}|T{6})',full):continue
+                cre=''.join(cre);peg=pegrna(b);full=cre+hp+peg+hp
+                if any(s in full for s in forbidden) or hp_re.search(full):continue
                 activity=float(bundle['cre'].predict(cre_features([cre]))[0])
                 evaluated+=1
                 if first_score is None:first_score=activity
@@ -232,8 +235,8 @@ def design(challenges,bundle):
             if chosen:break
         if chosen is None:raise ValueError(f'No feasible barcode/cassette for {r.challenge_id}')
         b,cre,peg,full,c=chosen;used.append(b)
-        context=transcript_context_probabilities(HAIRPIN,peg)
-        rows.append({'challenge_id':r.challenge_id,'tf_family':r.tf_family,'target_cell_type':r.target_cell_type,'barcode':b,'synthetic_cre_sequence':cre,'pegrna_sequence':peg,'cassette_sequence':full,'predicted_es':float(bundle['barcode'].predict(np.array([c['features']]))[0]),'predicted_rna_logcpm':best,'cre_candidates_evaluated':evaluated,'cre_selection_gain':best-first_score,'five_prime_cut_index_0based':len(cre)+20,'three_prime_cut_index_0based':len(cre)+len(HAIRPIN)+len(peg)+20,'endoribonuclease_register_probability':register_probability(HAIRPIN),'hairpin_stem_probability':hairpin_probability(HAIRPIN),'five_prime_context_stem_probability':context[0],'three_prime_context_stem_probability':context[1],'specificity_evidence':'motif-family prior; redesign cell specificity and context-dependent processing remain unmeasured'})
+        context=transcript_context_probabilities(hp,peg)
+        rows.append({'challenge_id':r.challenge_id,'tf_family':r.tf_family,'target_cell_type':r.target_cell_type,'barcode':b,'synthetic_cre_sequence':cre,'pegrna_sequence':peg,'cassette_sequence':full,'predicted_es':float(bundle['barcode'].predict(np.array([c['features']]))[0]),'predicted_rna_logcpm':best,'cre_candidates_evaluated':evaluated,'cre_selection_gain':best-first_score,'five_prime_cut_index_0based':len(cre)+20,'three_prime_cut_index_0based':len(cre)+len(hp)+len(peg)+20,'endoribonuclease_register_probability':register_probability(hp),'hairpin_stem_probability':hairpin_probability(hp),'five_prime_context_stem_probability':context[0],'three_prime_context_stem_probability':context[1],'specificity_evidence':'motif-family prior; redesign cell specificity and context-dependent processing remain unmeasured'})
     return pd.DataFrame(rows)
 
 def main():

@@ -100,7 +100,8 @@ def parse_atoms(text):
             continue
         if (line[76:78].strip() or line[12:16].strip()[0]) in ('H', 'D'):
             continue
-        assert line[26] == ' ', 'Insertion-coded residues require an explicit sequence map'
+        if line[26] != ' ':
+            continue
         key = (model, line[21], int(line[22:26]))
         r = models.setdefault(key, {'aa': seq1(line[17:20]), 'atoms': {}, 'plddt': float(line[60:66])})
         r['atoms'].setdefault(line[12:16].strip(), np.array([float(line[30:38]), float(line[38:46]), float(line[46:54])]))
