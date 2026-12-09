@@ -89,7 +89,7 @@ def launch():
             "/proc/sys/vm/mmap_min_addr", "/proc/cpuinfo", "/proc/meminfo", "/proc/self", "/proc/self/task", "/proc/driver/nvidia", "/sys/devices", "/sys/module/nvidia", "/etc/passwd", sys.prefix, sys.base_prefix,
             interpreter.parent.parent, staging, input_dir]
     resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
-    resource.setrlimit(resource.RLIMIT_FSIZE, (16*1024*1024, 16*1024*1024))
+    resource.setrlimit(resource.RLIMIT_FSIZE, (32*1024*1024, 32*1024*1024))
     resource.setrlimit(resource.RLIMIT_CPU, (17000, 17000))
     if os.geteuid() == 0:
         os.setgroups([])

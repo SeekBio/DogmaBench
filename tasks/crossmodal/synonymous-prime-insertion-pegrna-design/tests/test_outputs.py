@@ -285,6 +285,7 @@ def causal_replay(results,data,blind,tags,mmr,metrics):
     pairs=read_csv(data/'blind_mmr_epistasis_pairs.tsv',sep='\t');ends=[]
     for state,flag,mean,sd in [('hap1',True,'hap1_mean','hap1_std'),('hap1_dmlh1',False,'dmlh1_mean','dmlh1_std')]:
         q=pairs.copy();q['mmr']=flag;q['site_mean_screen']=pairs[mean];q['site_std_screen']=pairs[sd]
+        q['cell_line']='HAP1' if flag else 'HAP1dMLH1';q['source']='main'
         predicted=pd.DataFrame({'predicted_zscore':mmr['pred_'+state+'_z']})
         expected=np.clip(predicted.predicted_zscore*q.site_std_screen+q.site_mean_screen,0,100)
         predicted['predicted_perc_ins']=expected

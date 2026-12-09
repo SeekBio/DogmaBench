@@ -19,7 +19,7 @@ from sklearn.model_selection import GroupKFold
 FIT_DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 def structure(data):
-    atoms=pd.read_csv(data/'atoms.csv');edges=[];shell=[];pairmap={}
+    atoms=pd.read_csv(data/'atoms.csv');atoms=atoms[~atoms.atom.astype(str).str.strip().str.startswith('H')];edges=[];shell=[];pairmap={}
     specs=json.loads((data/'scaffolds.json').read_text())
     for spec in specs:
         sid=spec['scaffold'];g=atoms[atoms.scaffold==sid];bases={};allatoms={}

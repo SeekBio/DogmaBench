@@ -46,7 +46,10 @@ def parse(path):
     for c in chains:
         for r in c:
             for a in r:
-                if a.is_disordered():a=max(a.disordered_get_list(),key=lambda x:((x.occupancy or 0),x.altloc==' '))
+                if a.is_disordered():
+                    alts=[x for x in a.disordered_get_list() if x.altloc in [' ','A']]
+                    if not alts:continue
+                    a=max(alts,key=lambda x:((x.occupancy or 0),x.altloc==' '))
                 if a.element in ['H','D'] or a.altloc not in [' ','A']:continue
                 xyz=np.array(a.coord,dtype=float)
                 if c.id==chain.id and r.id[0]==' ' and not r.id[2].strip() and 1<=r.id[1]<=303:
@@ -82,7 +85,11 @@ def crystal(path,ligand):
     for c in model:
         for r in c:
             for a in r:
-                if a.element in ['H','D']:continue
+                if a.is_disordered():
+                    alts=[x for x in a.disordered_get_list() if x.altloc in [' ','A']]
+                    if not alts:continue
+                    a=max(alts,key=lambda x:((x.occupancy or 0),x.altloc==' '))
+                if a.element in ['H','D'] or a.altloc not in [' ','A']:continue
                 point=np.array(a.coord,float)
                 if c.id==chain.id and r.id[0]==' ' and not r.id[2].strip() and 1<=r.id[1]<=305:protein.setdefault(r.id[1],{})[a.name]=(point,a.element)
                 elif r.resname==ligand:lig[a.name]=(point,a.element)

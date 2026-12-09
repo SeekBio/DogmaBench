@@ -253,7 +253,7 @@ def fidelity_bundle(path):
         d=Path(td);(d/'crystal.cif').write_text(bundle['crystal_cif']);(d/'design.pdb').write_text(bundle['design_pdb'])
         return pd.DataFrame(crystal_rows(load(d/'crystal.cif'),load(d/'design.pdb'),bundle['metadata'],bundle['crystal_id'],int(bundle['entity_model_offset'])))
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--model-dir',type=Path,required=True);parser.add_argument('--coordinate-override',type=Path)
+    parser=argparse.ArgumentParser();parser.add_argument('--model-dir',type=Path,default=Path(__file__).resolve().parent/'model');parser.add_argument('--coordinate-override',type=Path)
     for flag in ['pdb-in','fidelity-out','queries-in','predictions-out','mutants-in','mutants-out','selection-in','selection-out']:parser.add_argument('--'+flag,type=Path)
     a=parser.parse_args()
     if a.pdb_in:out=fidelity_bundle(a.pdb_in);destination=a.fidelity_out

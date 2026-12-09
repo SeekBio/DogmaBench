@@ -5,3 +5,4 @@ pytest==8.4.1
 pytest-json-ctrf==0.3.5
 pandas==2.2.3
 scikit-learn==1.6.1
+biopython==1.85

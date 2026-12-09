@@ -21,25 +21,25 @@
     ],
     "ridge_lambda": 2.5,
     "mu": [
-      0.5115841722047781,
-      0.420863759146634,
+      0.5413683461252494,
+      0.44141683637556234,
       0.03479256683394479,
-      -0.31823682245906754,
+      -0.30586641812895643,
       0.6736764705882348
     ],
     "sd": [
-      0.44674791871821645,
-      0.4070761830119147,
+      0.4715199652198966,
+      0.4295196013113288,
       0.3536289042768853,
-      0.3532618708709169,
+      0.38717524143442894,
       0.554294149270961
     ],
     "weights": [
-      0.5001326504552553,
-      0.04943203754061598,
-      0.2212462812224762,
-      0.04705698604272364,
-      0.1821320447389288
+      0.49433851728873246,
+      0.04837873823850545,
+      0.2304961403086836,
+      0.046725571653308186,
+      0.18006103251077046
     ]
   },
   "calibration_ablations": {
@@ -68,121 +68,121 @@
       "oof_uncertainty_rank_error_spearman": 0.3902
     },
     "wt_1d": {
-      "macro_contact_f1": 0.835,
+      "macro_contact_f1": 0.8523,
       "per_target_contact_f1": {
         "TRP4P6": 0.8544,
         "PSL2IAV": 1.0,
-        "rnpB_cellfree": 0.7184,
-        "5S_cellfree": 0.7671
+        "rnpB_cellfree": 0.7126,
+        "5S_cellfree": 0.8421
       },
       "per_target_pseudoknot_recall": {
         "rnpB_cellfree": 0.6842
       },
-      "loto_rescue_auroc_pooled": 0.7023,
+      "loto_rescue_auroc_pooled": 0.6513,
       "loto_rescue_auroc_by_target": {
-        "TRP4P6": 0.2967,
-        "PSL2IAV": 0.9244
+        "TRP4P6": 0.1978,
+        "PSL2IAV": 0.8978
       },
-      "loto_rescue_spearman_pooled": 0.4022,
+      "loto_rescue_spearman_pooled": 0.3618,
       "loto_rescue_spearman_by_target": {
-        "TRP4P6": -0.4466,
-        "PSL2IAV": 0.795
+        "TRP4P6": -0.5699,
+        "PSL2IAV": 0.787
       },
-      "loto_partial_spearman_deconfounded": 0.1921,
-      "oof_uncertainty_rank_error_spearman": 0.3151
+      "loto_partial_spearman_deconfounded": 0.1159,
+      "oof_uncertainty_rank_error_spearman": 0.2238
     },
     "naive_2d": {
-      "macro_contact_f1": 0.7941,
+      "macro_contact_f1": 0.812,
       "per_target_contact_f1": {
         "TRP4P6": 0.8269,
         "PSL2IAV": 0.9189,
-        "rnpB_cellfree": 0.7184,
-        "5S_cellfree": 0.7123
+        "rnpB_cellfree": 0.7126,
+        "5S_cellfree": 0.7895
       },
       "per_target_pseudoknot_recall": {
         "rnpB_cellfree": 0.6842
       },
-      "loto_rescue_auroc_pooled": 0.7418,
+      "loto_rescue_auroc_pooled": 0.6711,
       "loto_rescue_auroc_by_target": {
-        "TRP4P6": 0.3407,
+        "TRP4P6": 0.1868,
         "PSL2IAV": 0.9067
       },
-      "loto_rescue_spearman_pooled": 0.5086,
+      "loto_rescue_spearman_pooled": 0.4101,
       "loto_rescue_spearman_by_target": {
-        "TRP4P6": -0.3714,
+        "TRP4P6": -0.5519,
         "PSL2IAV": 0.7997
       },
-      "loto_partial_spearman_deconfounded": 0.3772,
-      "oof_uncertainty_rank_error_spearman": 0.2691
+      "loto_partial_spearman_deconfounded": 0.211,
+      "oof_uncertainty_rank_error_spearman": 0.2077
     },
     "nested_2d": {
-      "macro_contact_f1": 0.8226,
+      "macro_contact_f1": 0.8349,
       "per_target_contact_f1": {
         "TRP4P6": 0.8544,
         "PSL2IAV": 0.9444,
-        "rnpB_cellfree": 0.7243,
+        "rnpB_cellfree": 0.7737,
         "5S_cellfree": 0.7671
       },
       "per_target_pseudoknot_recall": {
         "rnpB_cellfree": 0.6842
       },
-      "loto_rescue_auroc_pooled": 0.7401,
+      "loto_rescue_auroc_pooled": 0.6694,
       "loto_rescue_auroc_by_target": {
-        "TRP4P6": 0.3297,
+        "TRP4P6": 0.1978,
         "PSL2IAV": 0.9067
       },
-      "loto_rescue_spearman_pooled": 0.5035,
+      "loto_rescue_spearman_pooled": 0.3981,
       "loto_rescue_spearman_by_target": {
-        "TRP4P6": -0.4,
+        "TRP4P6": -0.5699,
         "PSL2IAV": 0.7994
       },
-      "loto_partial_spearman_deconfounded": 0.3692,
-      "oof_uncertainty_rank_error_spearman": 0.277
+      "loto_partial_spearman_deconfounded": 0.1878,
+      "oof_uncertainty_rank_error_spearman": 0.1716
     },
     "full": {
-      "macro_contact_f1": 0.8123,
+      "macro_contact_f1": 0.8246,
       "per_target_contact_f1": {
         "TRP4P6": 0.8544,
         "PSL2IAV": 0.9444,
-        "rnpB_cellfree": 0.6831,
+        "rnpB_cellfree": 0.7325,
         "5S_cellfree": 0.7671
       },
       "per_target_pseudoknot_recall": {
         "rnpB_cellfree": 0.6842
       },
-      "loto_rescue_auroc_pooled": 0.7484,
+      "loto_rescue_auroc_pooled": 0.7188,
       "loto_rescue_auroc_by_target": {
-        "TRP4P6": 0.3407,
+        "TRP4P6": 0.1868,
         "PSL2IAV": 0.8933
       },
-      "loto_rescue_spearman_pooled": 0.5744,
+      "loto_rescue_spearman_pooled": 0.5344,
       "loto_rescue_spearman_by_target": {
-        "TRP4P6": -0.3714,
-        "PSL2IAV": 0.8176
+        "TRP4P6": -0.5414,
+        "PSL2IAV": 0.8182
       },
-      "loto_partial_spearman_deconfounded": 0.4768,
-      "oof_uncertainty_rank_error_spearman": 0.2307
+      "loto_partial_spearman_deconfounded": 0.415,
+      "oof_uncertainty_rank_error_spearman": 0.1703
     }
   },
   "tertiary_1d_confounder_diagnostic": {
     "unregularized_with_raw_1d_protection": {
       "TRP4P6": {
-        "auroc": 0.2967,
-        "spearman": -0.3068
+        "auroc": 0.2418,
+        "spearman": -0.4391
       },
       "PSL2IAV": {
         "auroc": 0.9156,
-        "spearman": 0.809
+        "spearman": 0.8066
       }
     },
     "map_biophysical_excluding_raw_1d": {
       "TRP4P6": {
-        "auroc": 0.3407,
-        "spearman": -0.3714
+        "auroc": 0.1868,
+        "spearman": -0.5414
       },
       "PSL2IAV": {
         "auroc": 0.8933,
-        "spearman": 0.8176
+        "spearman": 0.8182
       }
     }
   },
@@ -191,13 +191,13 @@
       "ADD140_apo": {
         "length_nt": 128,
         "n_probing_tracks": 2,
-        "n_predicted_pairs": 31,
-        "n_pass2_residual_pairs": 4,
+        "n_predicted_pairs": 32,
+        "n_pass2_residual_pairs": 0,
         "n_crossing_pseudoknot_pairs": 0,
-        "mean_positional_ensemble_entropy_nats": 0.287,
+        "mean_positional_ensemble_entropy_nats": 0.2771,
         "cross_assay_m2_vs_pairmap_wc_spearman": 0.1606,
         "n_candidate_rescue_assays": 93,
-        "mean_predicted_uncertainty": 0.1772,
+        "mean_predicted_uncertainty": 0.1758,
         "track_alignments": {
           "ADD140_apo_M2_1M7": {
             "mapped_target_nt": 128,
@@ -214,13 +214,13 @@
       "ADD140_holo": {
         "length_nt": 128,
         "n_probing_tracks": 2,
-        "n_predicted_pairs": 30,
+        "n_predicted_pairs": 32,
         "n_pass2_residual_pairs": 0,
         "n_crossing_pseudoknot_pairs": 0,
-        "mean_positional_ensemble_entropy_nats": 0.1578,
+        "mean_positional_ensemble_entropy_nats": 0.1657,
         "cross_assay_m2_vs_pairmap_wc_spearman": 0.1503,
         "n_candidate_rescue_assays": 95,
-        "mean_predicted_uncertainty": 0.1469,
+        "mean_predicted_uncertainty": 0.1566,
         "track_alignments": {
           "ADD140_holo_M2_1M7": {
             "mapped_target_nt": 128,
@@ -240,10 +240,10 @@
         "n_predicted_pairs": 64,
         "n_pass2_residual_pairs": 0,
         "n_crossing_pseudoknot_pairs": 0,
-        "mean_positional_ensemble_entropy_nats": 0.22,
+        "mean_positional_ensemble_entropy_nats": 0.1548,
         "cross_assay_m2_vs_pairmap_wc_spearman": null,
         "n_candidate_rescue_assays": 34,
-        "mean_predicted_uncertainty": 0.3402,
+        "mean_predicted_uncertainty": 0.3179,
         "track_alignments": {
           "RNAPZ5_M2_1M7": {
             "mapped_target_nt": 188,
@@ -265,13 +265,13 @@
       "RNASEP": {
         "length_nt": 265,
         "n_probing_tracks": 2,
-        "n_predicted_pairs": 78,
+        "n_predicted_pairs": 79,
         "n_pass2_residual_pairs": 0,
         "n_crossing_pseudoknot_pairs": 0,
-        "mean_positional_ensemble_entropy_nats": 0.1943,
+        "mean_positional_ensemble_entropy_nats": 0.2082,
         "cross_assay_m2_vs_pairmap_wc_spearman": null,
         "n_candidate_rescue_assays": 10,
-        "mean_predicted_uncertainty": 0.1376,
+        "mean_predicted_uncertainty": 0.1404,
         "track_alignments": {
           "RNASEP_M2_DMS_rep1": {
             "mapped_target_nt": 265,
@@ -288,13 +288,13 @@
       "16SFWJ": {
         "length_nt": 110,
         "n_probing_tracks": 3,
-        "n_predicted_pairs": 31,
+        "n_predicted_pairs": 33,
         "n_pass2_residual_pairs": 0,
         "n_crossing_pseudoknot_pairs": 0,
-        "mean_positional_ensemble_entropy_nats": 0.3541,
+        "mean_positional_ensemble_entropy_nats": 0.1413,
         "cross_assay_m2_vs_pairmap_wc_spearman": null,
         "n_candidate_rescue_assays": 38,
-        "mean_predicted_uncertainty": 0.3295,
+        "mean_predicted_uncertainty": 0.2303,
         "track_alignments": {
           "16SFWJ_M2_1M7": {
             "mapped_target_nt": 110,
@@ -317,9 +317,9 @@
         "length_nt": 363,
         "n_probing_tracks": 1,
         "n_predicted_pairs": 96,
-        "n_pass2_residual_pairs": 6,
-        "n_crossing_pseudoknot_pairs": 19,
-        "mean_positional_ensemble_entropy_nats": 0.3512,
+        "n_pass2_residual_pairs": 0,
+        "n_crossing_pseudoknot_pairs": 0,
+        "mean_positional_ensemble_entropy_nats": 0.2981,
         "cross_assay_m2_vs_pairmap_wc_spearman": null,
         "n_candidate_rescue_assays": 0,
         "mean_predicted_uncertainty": null,
@@ -334,11 +334,11 @@
     },
     "add140_allosteric_switch": {
       "n_paired_double_mutants": 93,
-      "max_positive_rescue_shift_holo_minus_apo": 1.8585,
-      "max_negative_rescue_shift_holo_minus_apo": -1.4847,
-      "std_rescue_shift": 0.4037,
-      "n_pairs_stabilized_in_holo": 10,
-      "n_pairs_destabilized_from_apo": 11,
+      "max_positive_rescue_shift_holo_minus_apo": 1.864,
+      "max_negative_rescue_shift_holo_minus_apo": -1.4837,
+      "std_rescue_shift": 0.398,
+      "n_pairs_stabilized_in_holo": 5,
+      "n_pairs_destabilized_from_apo": 5,
       "sample_holo_specific_pairs": [
         [
           1,
@@ -353,24 +353,12 @@
           67
         ],
         [
-          4,
-          66
+          33,
+          40
         ],
         [
-          5,
-          65
-        ],
-        [
-          6,
-          64
-        ],
-        [
-          7,
-          63
-        ],
-        [
-          8,
-          62
+          34,
+          39
         ]
       ],
       "sample_apo_specific_pairs": [
@@ -383,28 +371,16 @@
           124
         ],
         [
-          62,
-          109
-        ],
-        [
-          63,
-          108
-        ],
-        [
-          64,
-          107
-        ],
-        [
-          65,
-          106
-        ],
-        [
           67,
           105
         ],
         [
           68,
           104
+        ],
+        [
+          69,
+          103
         ]
       ]
     }

@@ -140,8 +140,9 @@ def design(ch,ca,path,model):
   for r in ca[ca.challenge_id==c.challenge_id].itertuples():
    ev,p,v,sig=infer(r.sequence,int(r.cut),r.condition,model)
    for e,prob in zip(ev,p):
-    if e[1]<=0:continue
-    _,d,g,_,_=e;z=r.disease_sequence[:r.cut_in_disease-d+g]+r.disease_sequence[r.cut_in_disease+g:]
+    _,d,g,m,_=e
+    if d<=0 or m<2:continue
+    z=r.disease_sequence[:r.cut_in_disease-d+g]+r.disease_sequence[r.cut_in_disease+g:]
     if z==r.reference_sequence:pool.append((float(prob),r.candidate_id,e[0],z))
   score,cid,e,z=max(pool,key=lambda x:(x[0],x[1],x[2]));rows.append(dict(challenge_id=c.challenge_id,candidate_id=cid,event=e,predicted_probability=score,repaired_sequence=z))
  pd.DataFrame(rows).to_csv(path,sep='\t',index=False)

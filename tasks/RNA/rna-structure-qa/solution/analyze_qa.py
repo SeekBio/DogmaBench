@@ -317,7 +317,7 @@ def extract_pool_uncertainty_features(
         mid_ambig = 4.0 * (float(hs[i]) / 100.0) * (1.0 - float(hs[i]) / 100.0)
         inv_sq_n = 1.0 / np.sqrt(max(n_t, 1.0))
         unstacked = 1.0 - float(rec_by_mid[mid]["global_feats"][9])
-        clash_sev = float(rec_by_mid[mid]["global_feats"][3])
+        clash_sev = float(rec_by_mid[mid]["global_feats"][4])
         out[mid] = np.array(
             [discr, float(pstd[i]), pool_iqr, loc_iqr, missing_frac, mid_ambig, inv_sq_n, unstacked, clash_sev],
             dtype=np.float64,

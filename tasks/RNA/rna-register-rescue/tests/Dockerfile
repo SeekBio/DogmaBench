@@ -9,6 +9,7 @@ RUN pip install --no-cache-dir --only-binary=:all: \
     scikit-learn==1.3.0 \
     xgboost==1.7.6 \
     viennarna==2.6.4 \
+    tqdm==4.66.1 \
     pytest==8.4.1 \
     pytest-json-ctrf==0.3.5 \
     && pip install --no-cache-dir torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu

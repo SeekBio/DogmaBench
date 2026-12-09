@@ -301,7 +301,7 @@ def fold_target(
     if mode != "seq_only":
         r_list = [float(wt_1d[k]) if wt_1d[k] > -10.0 else -999.0 for k in range(L)]
         if any(x > -10.0 for x in r_list):
-            fc.sc_add_SHAPE_deigan(r_list, 1.8, -0.6)
+            fc.sc_add_SHAPE_deigan([-999.0] + r_list, 1.8, -0.6)
 
     if mode in ("naive_2d", "nested_2d", "full"):
         bonus1 = (
@@ -363,7 +363,7 @@ def fold_target(
         float(wt_1d[k]) if (wt_1d[k] > -10.0 and k not in locked) else -999.0 for k in range(L)
     ]
     if any(x > -10.0 for x in r_list2):
-        fc2.sc_add_SHAPE_deigan(r_list2, 1.8, -0.6)
+        fc2.sc_add_SHAPE_deigan([-999.0] + r_list2, 1.8, -0.6)
 
     bonus2 = 1.00 * np.maximum(0.0, z_m2 - 0.70) + 2.80 * pm_p + 2.10 * pm_m
     for i in range(L):

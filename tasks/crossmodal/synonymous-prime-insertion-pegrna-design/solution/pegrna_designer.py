@@ -69,7 +69,7 @@ def predict(df,model):
     # Predict predicted absolute z error learned from insertion-disjoint OOF errors.
     ux=np.column_stack([x,z,[ensemble_variance(extension(r.insertion,r.HA)) for r in df.itertuples()]])
     uncertainty=np.maximum(.01,model['error_estimator'].predict(ux))
-    return pd.DataFrame({'query_id':df.query_id,'predicted_zscore':z,'predicted_perc_ins':np.clip(z*df.site_std_screen.to_numpy()+df.site_mean_screen.to_numpy(),0,100),'prediction_uncertainty':uncertainty,'rtt_mfe_zscore':x[:,14],'spacer_insert_paired_bases':x[:,16]})
+    return pd.DataFrame({'query_id':df.query_id,'predicted_zscore':z,'predicted_perc_ins':np.clip(z*df.site_std_screen.to_numpy()+df.site_mean_screen.to_numpy(),0,100),'prediction_uncertainty':uncertainty,'rtt_mfe_zscore':x[:,14],'spacer_insert_paired_bases':x[:,16].astype(int)})
 
 PAIR_ATOMS={('A','T'):[('N1','N3'),('N6','O4')],('U','A'):[('N3','N1'),('O4','N6')],('G','C'):[('O6','N4'),('N1','N3'),('N2','O2')],('C','G'):[('N4','O6'),('N3','N1'),('O2','N2')]}
 

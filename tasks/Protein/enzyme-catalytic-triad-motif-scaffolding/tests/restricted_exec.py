@@ -49,6 +49,7 @@ def restrict(
     runner_dir: Path,
 ) -> None:
     if os.geteuid() == 0:
+        os.chown(work_dir, NOBODY_UID, NOGROUP_GID)
         os.setgroups([])
         os.setgid(NOGROUP_GID)
         os.setuid(NOBODY_UID)

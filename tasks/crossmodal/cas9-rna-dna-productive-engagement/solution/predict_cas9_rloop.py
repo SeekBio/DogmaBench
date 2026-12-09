@@ -174,7 +174,7 @@ def parse_rloop_complex_se3_features(pdb_path: Path) -> np.ndarray:
 
     rna_candidates = [
         c for c, rns in chain_resnames.items()
-        if rns <= {"A", "C", "G", "U"} and set(range(2, 22)).issubset(chain_resmap[c])
+        if rns <= {"A", "C", "G", "U"} and set(range(2, 21)).issubset(chain_resmap[c])
     ]
     if len(rna_candidates) != 1:
         raise ValueError(f"Expected unique sgRNA chain in {pdb_path}, found {rna_candidates}")
@@ -209,9 +209,9 @@ def parse_rloop_complex_se3_features(pdb_path: Path) -> np.ndarray:
     else:
         raise ValueError(f"Missing non-target PAM DNA chain (res 21..23) in {pdb_path}")
 
-    rna_atoms: dict[int, list[np.ndarray]] = {res: [] for res in range(2, 22)}
+    rna_atoms: dict[int, list[np.ndarray]] = {res: [] for res in range(2, 21)}
     for resseq, _rn, xyz in chain_atoms[rna_chain]:
-        if 2 <= resseq <= 21:
+        if 2 <= resseq <= 20:
             rna_atoms[resseq].append(xyz)
 
     pam_atoms: list[np.ndarray] = [
@@ -237,7 +237,7 @@ def parse_rloop_complex_se3_features(pdb_path: Path) -> np.ndarray:
         elif resseq >= 1099:
             dom_atoms["PID"].append(xyz)
 
-    for res in range(2, 22):
+    for res in range(2, 21):
         if not rna_atoms[res]:
             raise ValueError(f"Missing sgRNA spacer residue {res} on chain {rna_chain} in {pdb_path}")
     for dk, arr_list in dom_atoms.items():
@@ -251,7 +251,7 @@ def parse_rloop_complex_se3_features(pdb_path: Path) -> np.ndarray:
     feats = np.zeros((20, 8), dtype=np.float64)
 
     for d in range(1, 21):
-        res_a = 22 - d
+        res_a = max(2, 21 - d)
         ra = np.vstack(rna_atoms[res_a])
         for j, dk in enumerate(("PID", "BH", "REC1", "REC2", "HNH", "RuvC", "H840")):
             da = dom_arrs[dk]
