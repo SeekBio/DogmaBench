@@ -1157,6 +1157,10 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
             View the tasks
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
           </button>
+          <a class="pill-action" href="https://huggingface.co/datasets/SeekBio/DogmaBench-Trajectories" target="_blank" rel="noreferrer">
+            View trajectories
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </a>
           <button type="button" class="pill-action" id="open-cite-btn">
             Cite the benchmark
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 8c0 2.5-1 4-4 4S2 10.5 2 8s1-4 4-4 4 1.5 4 4Zm0-1v4.5C10 15.5 7.5 18.8 4 20M22 8c0 2.5-1 4-4 4s-4-1.5-4-4 1-4 4-4 4 1.5 4 4Zm0-1v4.5c0 4-2.5 7.3-6 8.5" stroke-linecap="round"/></svg>

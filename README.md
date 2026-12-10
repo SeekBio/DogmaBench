@@ -1,19 +1,33 @@
-# DogmaBench Website (v0.1)
+# DogmaBench Website
 
-Self-contained static website for the DogmaBench leaderboard, Pareto charts, 14x46 gate matrix, context-scaling plot, and 59-task catalog.
+Source files for the official **DogmaBench** interactive leaderboard and task explorer at [dogmabench.com](https://dogmabench.com).
 
-## Local Preview
+## Links
 
-- **Direct open:** Double-click `index.html` in any modern browser (all data is bundled in `data.js`, so no backend or CORS setup is required).
-- **Local HTTP server:**
-  ```bash
-  python3 -m http.server 8765
-  # Open http://localhost:8765
-  ```
+- **Leaderboard & Task Explorer**: [dogmabench.com](https://dogmabench.com)
+- **Benchmark Code & Tasks (`main` branch)**: [github.com/SeekBio/DogmaBench](https://github.com/SeekBio/DogmaBench)
+- **Benchmark Dataset**: [huggingface.co/datasets/SeekBio/DogmaBench](https://huggingface.co/datasets/SeekBio/DogmaBench)
+- **Agent Trajectories Archive**: [huggingface.co/datasets/SeekBio/DogmaBench-Trajectories](https://huggingface.co/datasets/SeekBio/DogmaBench-Trajectories)
 
-## Deployment
+## Repository Structure
 
-Deployed to **dogmabench.com** with Cloudflare Workers (static assets) from the `website` branch of `SeekBio/DogmaBench`. Every push to `website` redeploys automatically.
+- `index.html` — main page layout, navigation bar, and citation dialog
+- `app.js` — leaderboard table, domain radar, cost/latency Pareto views, task-by-model gate matrix, and task catalog explorer
+- `data.js` — bundled evaluation metrics across the 15 leaderboard configurations and 46 canonical tasks (410 verification gates)
+- `styles.css` — light and dark theme styles
+- `assets/` — brand logos, organization icons, and static media
+- `wrangler.jsonc` — Cloudflare static site configuration
 
-- `wrangler.jsonc` tells Cloudflare to serve this folder as a static site (no build step).
-- `.assetsignore` lists repo files that are not published (README, config, `.git`, ...).
+## Local Development
+
+Serve the directory over any static HTTP server:
+
+```bash
+python3 -m http.server 8765
+```
+
+Then open `http://localhost:8765` in a browser.
+
+## License
+
+Apache-2.0
