@@ -36,7 +36,7 @@
   ];
 
   const state = {
-    page: "leaderboard",     // leaderboard | tasks | run | announcement
+    page: "leaderboard",     // leaderboard | tasks | case-studies | run | announcement
     domain: "all",           // all | DNA | RNA | Protein | crossmodal
     view: "table",           // table | pareto | matrix
     cohort: "all",           // all | rep
@@ -1117,8 +1117,24 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
     `;
   }
 
+  const VALID_PAGES = new Set(["leaderboard", "tasks", "case-studies", "announcement", "run"]);
+  function syncPageFromUrl() {
+    const h = (window.location.hash || "").replace(/^#\/?/, "").trim();
+    const q = new URLSearchParams(window.location.search).get("page") || "";
+    const target = VALID_PAGES.has(h) ? h : (VALID_PAGES.has(q) ? q : "");
+    if (target) state.page = target;
+  }
+  function pushPageHash(p) {
+    const nextHash = p === "leaderboard" ? "" : "#" + p;
+    if (window.location.hash !== nextHash) {
+      history.replaceState(null, "", nextHash || window.location.pathname + window.location.search);
+    }
+  }
+
   // ---------------- Top-level Page Router ----------------
+  let casePage;
   function renderAll() {
+    pushPageHash(state.page);
     document.querySelectorAll("[data-nav-page]").forEach((btn) => {
       btn.classList.toggle("active", btn.getAttribute("data-nav-page") === state.page);
     });
@@ -1126,6 +1142,25 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
     const mainRoot = document.getElementById("app-root");
     if (!mainRoot) return;
 
+    if (casePage) {
+      casePage.abort();
+      casePage = null;
+      window.scrollTo(0, 0);
+    }
+    if (state.page === "case-studies") {
+      window.scrollTo(0, 0);
+      casePage = new AbortController();
+      const { signal } = casePage;
+      mainRoot.innerHTML = '<p role="status">Loading case studies…</p>';
+      import("./cases/page.js")
+        .then(({ mount }) => !signal.aborted && mount(mainRoot, DATA.models, signal))
+        .catch((error) => {
+          if (signal.aborted) return;
+          console.error(error);
+          mainRoot.innerHTML = '<p role="alert">Could not load the case studies. Serve the site over HTTP and try again.</p>';
+        });
+      return;
+    }
     if (state.page === "tasks") {
       renderTasksPage(mainRoot);
       return;
@@ -1314,6 +1349,13 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
           setTimeout(() => { btn.textContent = orig; }, 1400);
         });
       });
+    });
+
+    syncPageFromUrl();
+    window.addEventListener("hashchange", () => {
+      const prev = state.page;
+      syncPageFromUrl();
+      if (state.page !== prev) renderAll();
     });
 
     renderAll();
