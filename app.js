@@ -1140,14 +1140,29 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
     }
 
     // Default: Leaderboard page
+    const heroTasks = DATA.active_tasks.length;
+    const heroGates = DATA.active_tasks.reduce((s, t) => s + (t.total_gates || 0), 0);
+    const heroTop = Math.max(...projectModels("all").map((m) => m.passPct));
+    const heroUpdated = fmtRelease(DATA.updated);
     mainRoot.innerHTML = `
-      <section class="hero">
-        <h1 class="glass-title" aria-label="DogmaBench v${DATA.version}">
-          <span class="glass-blobs" aria-hidden="true"></span>
-          <span class="glass-word" aria-hidden="true"><span class="glass-seg seg-dogma" data-text="DOGMA">DOGMA</span><span class="glass-seg seg-bench" data-text="BENCH">BENCH</span></span>
-          <span class="glass-ver mono" aria-hidden="true">v${DATA.version}</span>
-        </h1>
-        <p class="hero-subtitle">A benchmark for evaluating AI agents on biomolecular research workflows across the Central Dogma</p>
+      <section class="hero hero-lb">
+        <div class="hero-main">
+          <div class="hero-eyebrow mono">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Leaderboard · Release ${DATA.version} · Updated ${heroUpdated}
+          </div>
+          <h1 class="glass-title" aria-label="DogmaBench v${DATA.version}">
+            <span class="glass-word" aria-hidden="true"><span class="glass-seg seg-dogma" data-text="DOGMA">DOGMA</span><span class="glass-seg seg-bench" data-text="BENCH">BENCH</span></span>
+            <span class="glass-ver mono" aria-hidden="true">v${DATA.version}</span>
+          </h1>
+          <p class="hero-subtitle">Evaluating AI agents on execution-grounded biomolecular research across the Central Dogma, from genome to transcript to protein.</p>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Tasks</dt><dd>${heroTasks}</dd></div>
+          <div><dt>Acceptance gates</dt><dd>${heroGates}</dd></div>
+          <div><dt>Agent configs</dt><dd>${DATA.models.length}</dd></div>
+          <div><dt>Best resolution</dt><dd>${heroTop.toFixed(1)}<small>%</small></dd></div>
+        </dl>
         <div class="hero-actions">
           <button type="button" class="pill-action" data-goto="run">
             Run the benchmark
@@ -1168,7 +1183,13 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
         </div>
       </section>
 
-      <div class="domain-bar" id="domain-strip"></div>
+      <section class="dogma-figure" aria-label="Filter by Central Dogma modality">
+        <div class="fig-cap">
+          <span class="fig-no mono">Fig. 1</span>
+          <span class="fig-text">Select a modality along the Central Dogma to re-rank the board.</span>
+        </div>
+        <div class="domain-bar" id="domain-strip"></div>
+      </section>
 
       <section class="board-card">
         <div class="board-toolbar">
