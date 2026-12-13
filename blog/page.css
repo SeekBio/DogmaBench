@@ -8,48 +8,48 @@
   --terra: #2b9a99;
 }
 .dark .report { --flash: #9791ff; --terra: var(--brand-teal); }
-.report-head { text-align: center; padding: clamp(40px, 5vw, 76px) 0 44px; }
+.report-head { text-align: center; padding: clamp(32px, 4vw, 54px) 0 34px; }
 .report-eyebrow {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 16px;
-  font: 500 12px var(--font-mono);
-  letter-spacing: .1em;
+  gap: 14px;
+  font: 500 11.5px var(--font-mono);
+  letter-spacing: .09em;
   color: var(--report-teal);
 }
 .report-eyebrow::before, .report-eyebrow::after {
   content: "";
-  height: 3px;
-  width: 53px;
+  height: 2px;
+  width: 40px;
   background: linear-gradient(90deg, var(--domain-dna) 22%, transparent 22% 26%, var(--domain-rna) 26% 48%, transparent 48% 52%, var(--domain-protein) 52% 74%, transparent 74% 78%, var(--domain-crossmodal) 78%);
 }
 .report h1 {
-  margin: 28px auto 31px;
-  max-width: 1040px;
-  font: 500 clamp(38px, 5vw, 66px)/1.07 var(--font-serif);
-  letter-spacing: -.037em;
+  margin: 20px auto 22px;
+  max-width: 780px;
+  font: 400 clamp(25px, 2.4vw, 33px)/1.28 var(--font-serif);
+  letter-spacing: -.018em;
   text-wrap: balance;
-  color: var(--brand-navy);
+  color: var(--foreground);
 }
 .report .byline {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  width: min(100%, 690px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: min(100%, 560px);
   margin: auto;
-  gap: 10px 0;
-  font: 600 16px/1.35 Manrope, var(--font-sans);
+  gap: 6px 20px;
+  font: 500 14.5px/1.45 var(--font-sans);
+  color: var(--foreground);
 }
-.report-head sup { color: var(--report-teal); font: 500 .68em var(--font-mono); margin-left: 2px; }
+.report-head sup { color: var(--report-teal); font: 500 .7em var(--font-mono); margin-left: 1.5px; }
 .report .institutions, .report .resources, .report .chart-heading, .report-filters, .report .scaling-key {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
 }
-.report .institutions { justify-content: center; margin: 22px auto 30px; gap: 10px 26px; color: var(--muted-foreground); }
-.report .institutions span { display: inline-flex; align-items: center; gap: 4px; }
-.report .institutions img { height: 29px; width: auto; margin-right: 5px; background: white; border-radius: 3px; }
-.report .institutions sup { align-self: flex-start; margin-top: 4px; }
+.report .institutions { justify-content: center; margin: 10px auto 24px; gap: 6px 22px; font-size: 13.5px; color: var(--muted-foreground); }
+.report .institutions span { display: inline-flex; align-items: baseline; gap: 3px; }
 .report .resources { justify-content: center; gap: 8px; }
 .report .resources > *, .report-filters button {
   display: inline-flex;
@@ -93,27 +93,27 @@
   border-bottom: 2px solid transparent;
 }
 .report-toc button[aria-current], .report-toc button:hover { color: var(--report-teal); border-color: currentColor; }
-.report section[id] { margin-top: clamp(52px, 6vw, 86px); scroll-margin-top: calc(var(--nav-height) + 82px); }
-.report #blog-overview { margin-top: 52px; }
+.report section[id] { margin-top: clamp(42px, 5vw, 64px); scroll-margin-top: calc(var(--nav-height) + 74px); }
+.report #blog-overview { margin-top: 42px; }
 .report .prose { max-width: var(--measure); margin-inline: auto; }
 .report .prose h2 {
-  margin: 0 0 22px;
-  font: 500 clamp(32px, 3.5vw, 44px)/1.12 var(--font-serif);
-  letter-spacing: -.028em;
-  color: var(--brand-navy);
+  margin: 0 0 16px;
+  font: 400 clamp(21px, 2vw, 25px)/1.28 var(--font-serif);
+  letter-spacing: -.016em;
+  color: var(--foreground);
   text-wrap: balance;
 }
 .report .prose h2 small {
-  font: 500 13px var(--font-mono);
+  font: 500 12px var(--font-mono);
   color: var(--report-teal);
   vertical-align: middle;
   letter-spacing: .02em;
-  margin-right: 10px;
+  margin-right: 8px;
 }
 .report .prose p, .report .prose li {
-  font: 400 clamp(17px, 1.45vw, 18.5px)/1.72 var(--font-sans);
+  font: 400 clamp(16px, 1.25vw, 17px)/1.68 var(--font-sans);
   color: var(--foreground);
-  margin: 0 0 1.12em;
+  margin: 0 0 1.05em;
   overflow-wrap: anywhere;
 }
 .report .prose strong { font-weight: 600; color: var(--brand-navy); }
@@ -151,8 +151,8 @@
 .report-questions li { padding: 18px 0 0; border-top: 2px solid var(--domain-dna); }
 .report-questions li:nth-child(2) { border-color: var(--domain-rna); }
 .report-questions li:last-child { border-color: var(--domain-protein); }
-.report-questions b { display: block; font: 700 16px/1.4 Manrope, var(--font-sans); color: var(--brand-navy); }
-.report-questions em { display: block; margin-top: 14px; font: italic 400 20px/1.42 var(--font-serif); }
+.report-questions b { display: block; font: 600 14.5px/1.4 var(--font-sans); color: var(--brand-navy); }
+.report-questions em { display: block; margin-top: 10px; font: italic 400 17.5px/1.46 var(--font-serif); }
 .report-paper, .report-chart { margin: 38px 0 0; }
 .report-paper button {
   display: block;
@@ -187,7 +187,7 @@
 body:has(.report-zoom[open]) { overflow: hidden; }
 .report-chart { position: relative; background: var(--card); border: 1px solid var(--border); border-radius: 10px; }
 .report .chart-heading { gap: 14px; padding: 18px 20px; justify-content: space-between; border-bottom: 1px solid var(--border-subtle); }
-.report .chart-heading h3 { margin: 0; font: 700 19px Manrope, var(--font-sans); letter-spacing: -.035em; }
+.report .chart-heading h3 { margin: 0; font: 600 16.5px var(--font-sans); letter-spacing: -.02em; }
 .report-filters { gap: 6px; }
 .report-filters button { padding: 6px 11px; border-radius: 20px; font: 500 11px var(--font-mono); }
 .report-filters [aria-pressed=true] { background: var(--secondary); border-color: var(--series, var(--brand-teal)); }
@@ -235,7 +235,7 @@ body:has(.report-zoom[open]) { overflow: hidden; }
 .report .cs-page { padding: 0; }
 .report .cs-study { margin-top: 40px; padding: 0; border: 0; }
 .report .cs-study + .cs-study { padding-top: 52px; margin-top: 52px; border-top: 1px solid var(--border); }
-.report .prose h3 { font: 700 clamp(23px, 2.5vw, 29px)/1.26 Manrope, var(--font-sans); color: var(--brand-navy); letter-spacing: -.035em; margin: 12px 0 18px; text-wrap: balance; }
+.report .prose h3 { font: 400 clamp(18.5px, 1.6vw, 21.5px)/1.32 var(--font-serif); color: var(--foreground); letter-spacing: -.014em; margin: 10px 0 14px; text-wrap: balance; }
 .report .prose .cs-kicker { text-transform: uppercase; }
 .report .prose .cs-kicker span { text-transform: none; }
 .report .cs-toolbar { margin-top: 32px; }
@@ -268,13 +268,12 @@ body:has(.report-zoom[open]) { overflow: hidden; }
 }
 @media (max-width: 760px) {
   .report { --nav-height: 82px; }
-  .report h1 { font-size: clamp(31px, 7.7vw, 48px); line-height: 1.1; }
-  .report-head { padding: 38px 0 32px; }
+  .report h1 { font-size: clamp(22px, 5.6vw, 28px); line-height: 1.28; }
+  .report-head { padding: 28px 0 26px; }
   .report-eyebrow { font-size: 10px; gap: 9px; }
   .report-eyebrow::before, .report-eyebrow::after { width: 28px; }
-  .report .byline { grid-template-columns: repeat(2, 1fr); max-width: 380px; font-size: 14px; }
-  .report .institutions { font-size: 12.5px; margin-bottom: 24px; flex-direction: column; }
-  .report .institutions img { height: 22px; }
+  .report .byline { max-width: 440px; gap: 5px 14px; font-size: 13.5px; }
+  .report .institutions { font-size: 12.5px; margin-bottom: 20px; flex-direction: column; gap: 4px; }
   .report .resources > * { font-size: 12px; padding: 7px 9px; gap: 5px; }
   .report-toc button { font-size: 12px; padding-block: 12px; }
   .report #blog-overview { margin-top: 38px; }
