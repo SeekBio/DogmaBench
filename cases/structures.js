@@ -168,8 +168,40 @@ export function dimer(data, mode, focus) {
   return s;
 }
 
-export function disome(data, mode, focus) {
+// Rigid monomer anchored on the trailing body, in unpacked ångströms.
+const SWIVEL_R = [
+  [0.999117, -0.04172, -0.004967],
+  [0.041754, 0.999103, 0.007002],
+  [0.00467, -0.007204, 0.999963],
+];
+const SWIVEL_T = [-1.1792, 3.2432, -1.4406];
+const unswivel = (p) => SWIVEL_R.map((r, i) => r[0] * p[0] + r[1] * p[1] + r[2] * p[2] + SWIVEL_T[i]);
+
+export function disome(data, mode, focus = '') {
   const s = scene();
+  if (mode === 'swivel') {
+    s.frame = [];
+    for (const { sub, part, protein, id, rows } of data.chains) {
+      if (sub !== 'trailing') continue;
+      const points = rows.map((row) => unpack(row.slice(1, 4)));
+      s.frame.push(...points);
+      const label = (i) => `${protein} (${id}) ${rows[i][0]}`;
+      if (part === 'body') {
+        s.chain(points, colors.slate, 0.78, false);
+        points.forEach((p, i) => s.pick(p, `Fixed body · ${label(i)}`));
+      } else {
+        const rigid = points.map(unswivel);
+        s.chain(points, colors.teal, 1.32, true);
+        s.chain(rigid, colors.red, 0.72, false);
+        points.forEach((p, i) => {
+          const text = `${label(i)} · Δ ${distance(p, rigid[i]).toFixed(2)} Å`;
+          s.pick(p, 'Flex · ' + text);
+          s.pick(rigid[i], 'Rigid · ' + text);
+        });
+      }
+    }
+    return s;
+  }
   const contacts = mode === 'interface';
   const near = new Set(
     data.bonds.flatMap((b) => b[2].split(' · ').map((p, i) => (i ? 'leading' : 'trailing') + p.split(' ')[0])),

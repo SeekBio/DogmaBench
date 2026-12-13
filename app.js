@@ -36,7 +36,7 @@
   ];
 
   const state = {
-    page: "leaderboard",     // leaderboard | tasks | case-studies | run | announcement
+    page: "leaderboard",     // leaderboard | tasks | case-studies | run | blog
     domain: "all",           // all | DNA | RNA | Protein | crossmodal
     view: "table",           // table | pareto | matrix
     cohort: "all",           // all | rep
@@ -251,6 +251,10 @@
     const rect = tooltipEl.getBoundingClientRect();
     if (x + rect.width > window.innerWidth - 12) x = evt.clientX - rect.width - pad;
     if (y + rect.height > window.innerHeight - 12) y = evt.clientY - rect.height - pad;
+    if (state.page === "blog") {
+      x = Math.max(8, x);
+      y = Math.max(8, y);
+    }
     tooltipEl.style.left = x + "px";
     tooltipEl.style.top = y + "px";
   }
@@ -590,12 +594,12 @@
     meanTools:   { label: "Mean Container Tool Calls / Task", fmt: (v) => v.toFixed(0) },
   };
 
-  function renderParetoView(container, rows) {
-    const xMeta = PARETO_X_META[state.paretoX];
-    const yLabel = state.paretoY === "passPct" ? "Resolution Rate (Pass@1 %)" : "Scientific Completion (%)";
+  function renderParetoView(container, rows, chart = state, redraw = renderBoardContent, prefix = "") {
+    const xMeta = PARETO_X_META[chart.paretoX];
+    const yLabel = chart.paretoY === "passPct" ? "Resolution Rate (Pass@1 %)" : "Scientific Completion (%)";
     const pts = rows
-      .filter((r) => r[state.paretoX] != null && r[state.paretoX] > 0)
-      .map((r) => ({ ...r, xv: r[state.paretoX], yv: r[state.paretoY] }));
+      .filter((r) => r[chart.paretoX] != null && r[chart.paretoX] > 0)
+      .map((r) => ({ ...r, xv: r[chart.paretoX], yv: r[chart.paretoY] }));
 
     // Compute non-dominated Pareto frontier (minimize X, maximize Y)
     const sortedByX = [...pts].sort((a, b) => a.xv - b.xv || b.yv - a.yv);
@@ -614,22 +618,25 @@
     const pw = W - pad.l - pad.r;
     const ph = H - pad.t - pad.b;
 
-    const xs = pts.map((p) => state.paretoLogX ? Math.log10(p.xv) : p.xv);
+    const xs = pts.map((p) => chart.paretoLogX ? Math.log10(p.xv) : p.xv);
     const xminRaw = Math.min(...xs), xmaxRaw = Math.max(...xs);
     const xSpan = (xmaxRaw - xminRaw) || 1;
-    const xmin = xminRaw - 0.08 * xSpan;
+    const lowerBound = xminRaw - 0.08 * xSpan;
+    const xmin = prefix && !chart.paretoLogX ? Math.max(0, lowerBound) : lowerBound;
     const xmax = xmaxRaw + 0.12 * xSpan;
-    const ymin = 0, ymax = Math.min(100, Math.max(78, Math.ceil(Math.max(...pts.map((p) => p.yv + p.sePct), 70) / 10) * 10));
+    const completion = prefix && chart.paretoY === "scPct";
+    const ymin = completion ? Math.floor(Math.min(...pts.map((p) => p.yv)) / 5) * 5 - 5 : 0;
+    const ymax = Math.min(100, Math.max(78, Math.ceil(Math.max(...pts.map((p) => p.yv + p.sePct), 70) / 10) * 10));
 
     const sx = (v) => {
-      const tv = state.paretoLogX ? Math.log10(v) : v;
+      const tv = chart.paretoLogX ? Math.log10(v) : v;
       return pad.l + ((tv - xmin) / (xmax - xmin)) * pw;
     };
     const sy = (v) => pad.t + (1 - (v - ymin) / (ymax - ymin)) * ph;
 
     // X ticks
     let xTicks = [];
-    if (state.paretoLogX) {
+    if (chart.paretoLogX) {
       const minPow = Math.floor(xminRaw), maxPow = Math.ceil(xmaxRaw);
       for (let p = minPow; p <= maxPow; p++) {
         for (const mult of [1, 2, 5]) {
@@ -644,7 +651,8 @@
       }
     }
 
-    const yTicks = [0, 20, 40, 60, 80, 100].filter((t) => t <= ymax);
+    const yTicks = [];
+    for (let t = ymin; t <= ymax; t += completion ? 5 : 20) yTicks.push(t);
 
     // Build step-line path for Pareto frontier
     let stepPath = "";
@@ -661,6 +669,14 @@
     // Simple label de-overlap
     const placed = [];
     const offsets = [[9, -7], [9, 12], [-9, -8], [9, -18], [-9, 13], [0, -15]];
+    if (prefix) {
+      // Reserve point markers before placing labels on densely clustered axes.
+      for (const p of pts) {
+        const x = sx(p.xv), y = sy(p.yv);
+        placed.push({ x0: x - 6, y0: y - 6, x1: x + 6, y1: y + 6 });
+      }
+      for (let dy = 22; dy < 150; dy += 15) offsets.push([9, dy], [-9, dy], [9, -dy], [-9, -dy]);
+    }
     const labelNodes = pts.map((p) => {
       const cx = sx(p.xv), cy = sy(p.yv);
       const w = p.model.length * 6.2 + 8, h = 14;
@@ -671,6 +687,7 @@
         const y0 = cy + dy - h + 3;
         const box = { x0, y0, x1: x0 + w, y1: y0 + h };
         const clash = placed.some((b) => !(box.x1 < b.x0 || box.x0 > b.x1 || box.y1 < b.y0 || box.y0 > b.y1));
+        if (prefix && (box.x0 < pad.l || box.x1 > W - 4 || box.y0 < 2 || box.y1 > H - pad.b)) continue;
         if (!clash) {
           chosen = [dx, dy];
           anchor = anc;
@@ -687,19 +704,19 @@
           <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
             <label class="axis-group">
               <span>X-Axis:</span>
-              <select class="axis-select" id="pareto-x-sel">
-                ${Object.entries(PARETO_X_META).map(([k, v]) => `<option value="${k}" ${state.paretoX === k ? "selected" : ""}>${v.label}</option>`).join("")}
+              <select class="axis-select" id="${prefix}pareto-x-sel">
+                ${Object.entries(PARETO_X_META).map(([k, v]) => `<option value="${k}" ${chart.paretoX === k ? "selected" : ""}>${v.label}</option>`).join("")}
               </select>
             </label>
             <label class="axis-group">
               <span>Y-Axis:</span>
-              <select class="axis-select" id="pareto-y-sel">
-                <option value="passPct" ${state.paretoY === "passPct" ? "selected" : ""}>Resolution Rate (Pass@1)</option>
-                <option value="scPct" ${state.paretoY === "scPct" ? "selected" : ""}>Scientific Completion (410 Gates)</option>
+              <select class="axis-select" id="${prefix}pareto-y-sel">
+                <option value="passPct" ${chart.paretoY === "passPct" ? "selected" : ""}>Resolution Rate (Pass@1)</option>
+                <option value="scPct" ${chart.paretoY === "scPct" ? "selected" : ""}>Scientific Completion (410 Gates)</option>
               </select>
             </label>
-            <button type="button" class="small-btn ${state.paretoLogX ? "active" : ""}" id="pareto-log-btn">
-              Scale: <strong>${state.paretoLogX ? "Log₁₀" : "Linear"}</strong>
+            <button type="button" class="small-btn ${chart.paretoLogX ? "active" : ""}" id="${prefix}pareto-log-btn">
+              Scale: <strong>${chart.paretoLogX ? "Log₁₀" : "Linear"}</strong>
             </button>
           </div>
           <div style="font-size:12px;color:var(--muted-foreground)">
@@ -715,7 +732,7 @@
             `).join("")}
             ${xTicks.map((t) => `
               <line x1="${sx(t).toFixed(1)}" y1="${pad.t}" x2="${sx(t).toFixed(1)}" y2="${H - pad.b}" stroke="var(--border-subtle)" stroke-width="1" />
-              <text x="${sx(t).toFixed(1)}" y="${H - pad.b + 18}" text-anchor="middle" fill="var(--muted-foreground)" font-size="11" class="mono">${xMeta.fmt(t)}</text>
+              <text x="${sx(t).toFixed(1)}" y="${H - pad.b + 18}" text-anchor="middle" fill="var(--muted-foreground)" font-size="11" class="mono">${prefix && t === 0 ? "0" : xMeta.fmt(t)}</text>
             `).join("")}
             <line x1="${pad.l}" y1="${H - pad.b}" x2="${W - pad.r}" y2="${H - pad.b}" stroke="var(--border)" stroke-width="1.2" />
             <line x1="${pad.l}" y1="${pad.t}" x2="${pad.l}" y2="${H - pad.b}" stroke="var(--border)" stroke-width="1.2" />
@@ -726,11 +743,12 @@
 
             ${labelNodes.map(({ p, cx, cy, dx, dy, anchor }) => {
               const onF = frontierIds.has(p.id);
-              const errTop = state.paretoY === "passPct" ? sy(Math.min(ymax, p.yv + p.sePct)) : cy;
-              const errBot = state.paretoY === "passPct" ? sy(Math.max(0, p.yv - p.sePct)) : cy;
+              const errTop = chart.paretoY === "passPct" ? sy(Math.min(ymax, p.yv + p.sePct)) : cy;
+              const errBot = chart.paretoY === "passPct" ? sy(Math.max(0, p.yv - p.sePct)) : cy;
               return `
-                <g class="pareto-pt" data-pid="${p.id}" style="cursor:pointer">
-                  ${state.paretoY === "passPct" ? `<line x1="${cx.toFixed(1)}" y1="${errTop.toFixed(1)}" x2="${cx.toFixed(1)}" y2="${errBot.toFixed(1)}" stroke="${p.color}" stroke-opacity="0.35" stroke-width="1.4" />` : ""}
+                <g class="pareto-pt" data-pid="${p.id}" style="cursor:pointer" ${prefix ? `tabindex="0" aria-label="${p.model}, ${xMeta.fmt(p.xv)}, ${p.yv.toFixed(1)}%"` : ""}>
+                  ${prefix && Math.abs(dy) > 20 ? `<line x1="${cx}" y1="${cy}" x2="${cx + dx}" y2="${cy + dy - 4}" stroke="var(--muted-foreground)" opacity=".6"/>` : ""}
+                  ${chart.paretoY === "passPct" ? `<line x1="${cx.toFixed(1)}" y1="${errTop.toFixed(1)}" x2="${cx.toFixed(1)}" y2="${errBot.toFixed(1)}" stroke="${p.color}" stroke-opacity="0.35" stroke-width="1.4" />` : ""}
                   ${onF ? `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="9.5" fill="none" stroke="var(--active-accent)" stroke-width="1.5" opacity="0.65" />` : ""}
                   <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${onF ? 6 : 5}" fill="${p.color}" stroke="var(--card)" stroke-width="1.5" />
                   <text x="${(cx + dx).toFixed(1)}" y="${(cy + dy).toFixed(1)}" text-anchor="${anchor}"
@@ -744,23 +762,23 @@
       </div>
     `;
 
-    document.getElementById("pareto-x-sel").addEventListener("change", (e) => {
-      state.paretoX = e.target.value;
-      renderBoardContent();
+    container.querySelector("#" + prefix + "pareto-x-sel").addEventListener("change", (e) => {
+      chart.paretoX = e.target.value;
+      redraw();
     });
-    document.getElementById("pareto-y-sel").addEventListener("change", (e) => {
-      state.paretoY = e.target.value;
-      renderBoardContent();
+    container.querySelector("#" + prefix + "pareto-y-sel").addEventListener("change", (e) => {
+      chart.paretoY = e.target.value;
+      redraw();
     });
-    document.getElementById("pareto-log-btn").addEventListener("click", () => {
-      state.paretoLogX = !state.paretoLogX;
-      renderBoardContent();
+    container.querySelector("#" + prefix + "pareto-log-btn").addEventListener("click", () => {
+      chart.paretoLogX = !chart.paretoLogX;
+      redraw();
     });
 
     container.querySelectorAll(".pareto-pt").forEach((g) => {
       const pid = g.getAttribute("data-pid");
       const ptObj = pts.find((x) => x.id === pid);
-      g.addEventListener("mousemove", (evt) => {
+      const describe = (evt) => {
         showTooltip(evt, `
           <div style="font-weight:600;margin-bottom:4px">${ptObj.model} <span style="opacity:0.65;font-weight:400">· ${ptObj.harness}</span></div>
           <div class="mono" style="font-size:11.5px;line-height:1.6">
@@ -770,8 +788,17 @@
             Pareto Frontier: <strong>${frontierIds.has(pid) ? "Yes" : "No"}</strong>
           </div>
         `);
-      });
+      };
+      g.addEventListener("mousemove", describe);
       g.addEventListener("mouseleave", hideTooltip);
+      if (prefix) {
+        g.addEventListener("click", describe);
+        g.addEventListener("focus", () => {
+          const box = g.getBoundingClientRect();
+          describe({ clientX: box.left, clientY: box.top });
+        });
+        g.addEventListener("blur", hideTooltip);
+      }
     });
   }
 
@@ -787,8 +814,8 @@
     return `color-mix(in srgb, #eab308 ${Math.round(18 + frac * 62)}%, var(--bar-track))`;
   }
 
-  function renderMatrixView(container, rows) {
-    const tasks = DATA.active_tasks.filter((t) => state.domain === "all" || t.modality === state.domain);
+  function renderMatrixView(container, rows, chart = state, redraw = renderBoardContent, prefix = "") {
+    const tasks = DATA.active_tasks.filter((t) => chart.domain === "all" || t.modality === chart.domain);
     const modGroups = [];
     for (const d of DOMAINS.slice(1)) {
       const n = tasks.filter((t) => t.modality === d.id).length;
@@ -796,11 +823,11 @@
     }
 
     // Ensure selectedCell is valid for current filter
-    if (!tasks.some((t) => t.slug === state.selectedCell.slug)) {
-      state.selectedCell.slug = tasks[0]?.slug || DATA.active_tasks[0].slug;
+    if (!tasks.some((t) => t.slug === chart.selectedCell.slug)) {
+      chart.selectedCell.slug = tasks[0]?.slug || DATA.active_tasks[0].slug;
     }
-    if (!rows.some((r) => r.id === state.selectedCell.modelId) && rows[0]) {
-      state.selectedCell.modelId = rows[0].id;
+    if (!rows.some((r) => r.id === chart.selectedCell.modelId) && rows[0]) {
+      chart.selectedCell.modelId = rows[0].id;
     }
 
     container.innerHTML = `
@@ -811,8 +838,8 @@
           </div>
           <div style="display:flex;align-items:center;gap:10px">
             <div class="segmented">
-              <button type="button" class="seg-btn ${state.matrixMode === "gates" ? "active" : ""}" data-mmode="gates">Gate Completion</button>
-              <button type="button" class="seg-btn ${state.matrixMode === "binary" ? "active" : ""}" data-mmode="binary">Binary Pass@1</button>
+              <button type="button" class="seg-btn ${chart.matrixMode === "gates" ? "active" : ""}" data-mmode="gates">Gate Completion</button>
+              <button type="button" class="seg-btn ${chart.matrixMode === "binary" ? "active" : ""}" data-mmode="binary">Binary Pass@1</button>
             </div>
           </div>
         </div>
@@ -842,9 +869,10 @@
                   </td>
                   ${tasks.map((t) => {
                     const rec = r.tasks[t.slug];
-                    const isSel = state.selectedCell.modelId === r.id && state.selectedCell.slug === t.slug;
+                    const isSel = chart.selectedCell.modelId === r.id && chart.selectedCell.slug === t.slug;
                     return `<td class="m-cell" data-mid="${r.id}" data-slug="${t.slug}"
-                                style="background:${cellBgColor(rec, state.matrixMode)};${isSel ? "outline:2px solid var(--foreground);outline-offset:-2px;" : ""}"></td>`;
+                                ${prefix ? `aria-selected="${isSel}" aria-label="${r.model} · ${t.slug}" tabindex="${isSel ? 0 : -1}"` : ""}
+                                style="background:${cellBgColor(rec, chart.matrixMode)};${!prefix && isSel ? "outline:2px solid var(--foreground);outline-offset:-2px;" : ""}"></td>`;
                   }).join("")}
                   <td class="mono" style="text-align:right;padding:4px 8px;font-weight:600">${r.passPct.toFixed(0)}%</td>
                 </tr>
@@ -853,14 +881,14 @@
           </table>
         </div>
 
-        <div class="gate-inspector" id="gate-inspector"></div>
+        <div class="gate-inspector" ${prefix ? 'aria-live="polite"' : ""} id="${prefix}gate-inspector"></div>
       </div>
     `;
 
     container.querySelectorAll("[data-mmode]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.matrixMode = btn.getAttribute("data-mmode");
-        renderBoardContent();
+        chart.matrixMode = btn.getAttribute("data-mmode");
+        redraw();
       });
     });
 
@@ -868,8 +896,13 @@
       const mid = td.getAttribute("data-mid");
       const slug = td.getAttribute("data-slug");
       td.addEventListener("click", () => {
-        state.selectedCell = { modelId: mid, slug };
-        renderBoardContent();
+        chart.selectedCell = { modelId: mid, slug };
+        if (!prefix) return redraw();
+        container.querySelector('.m-cell[tabindex="0"]').tabIndex = -1;
+        td.tabIndex = 0;
+        container.querySelector(".m-cell[aria-selected=true]")?.setAttribute("aria-selected", "false");
+        td.setAttribute("aria-selected", "true");
+        renderGateInspector(container, chart, prefix);
       });
       td.addEventListener("mousemove", (evt) => {
         const m = DATA.models.find((x) => x.id === mid);
@@ -887,19 +920,20 @@
       td.addEventListener("mouseleave", hideTooltip);
     });
 
-    renderGateInspector();
+    renderGateInspector(container, chart, prefix);
   }
 
-  function renderGateInspector() {
-    const box = document.getElementById("gate-inspector");
+  function renderGateInspector(container, chart, prefix) {
+    const box = container.querySelector("#" + prefix + "gate-inspector");
     if (!box) return;
-    const m = DATA.models.find((x) => x.id === state.selectedCell.modelId) || DATA.models[0];
-    const tMeta = DATA.active_tasks.find((t) => t.slug === state.selectedCell.slug) || DATA.active_tasks[0];
+    const m = DATA.models.find((x) => x.id === chart.selectedCell.modelId) || DATA.models[0];
+    const tMeta = DATA.active_tasks.find((t) => t.slug === chart.selectedCell.slug) || DATA.active_tasks[0];
     const rec = m.tasks[tMeta.slug];
     if (!rec) return;
 
     const entries = Object.entries(rec.gates || {});
     box.innerHTML = `
+      ${prefix ? "<h4>Gate Inspector</h4>" : ""}
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px">
         <div>
           <span style="font-weight:600;font-size:13.5px">${m.model} · ${m.harness}</span>
@@ -908,8 +942,8 @@
         </div>
         <div class="mono" style="font-size:12px;color:var(--muted-foreground)">
           Gates: <strong>${rec.pg}/${rec.tg}</strong> (${rec.sc.toFixed(1)}%)
-          ${rec.cost != null ? ` · Cost: <strong>$${rec.cost.toFixed(2)}</strong>` : ""}
-          ${rec.tok != null ? ` · Tokens: <strong>${fmtTokens(rec.tok)}</strong>` : ""}
+          ${rec.cost != null ? ` · Cost: <strong>$${prefix ? rec.cost : rec.cost.toFixed(2)}</strong>` : prefix ? " · Cost: unavailable" : ""}
+          ${rec.tok != null ? ` · Tokens: <strong>${prefix ? rec.tok.toLocaleString("en-US") : fmtTokens(rec.tok)}</strong>` : prefix ? " · Tokens: unavailable" : ""}
           ${rec.tools != null ? ` · Tool calls: <strong>${rec.tools}</strong>` : ""}
         </div>
       </div>
@@ -1104,25 +1138,19 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
     `;
   }
 
-  function renderAnnouncementPage(root) {
-    root.innerHTML = `
-      <div class="doc-container">
-        <div class="doc-card">
-          <div class="mono" style="font-size:12px;color:var(--muted-foreground);margin-bottom:6px">RELEASE v0.1 · DECEMBER 2026</div>
-          <h2>Introducing DogmaBench 0.1</h2>
-          <p>DogmaBench is an open-source, execution-grounded benchmark designed to test whether AI agents can carry out real biomolecular research and design across the Central Dogma of molecular biology: <strong>DNA (10)</strong>, <strong>RNA (11)</strong>, <strong>Protein (12)</strong>, and <strong>Cross-Modal macromolecular complexes (13)</strong>, accompanied by <strong>13 archived tasks</strong>.</p>
-          <p>Across 15 frontier agent configurations from eight organizations, the top configuration (<code>GPT-6.2 Astra · Codex</code>) resolves <strong>67.4%</strong> of tasks (31/46), followed by <code>GPT-6 Astra</code> (63.0%), <code>GPT-6.1 Terra</code> (56.5%), <code>GPT-6.2 Sol</code> (54.3%), <code>Gemini 4 Hydrogen</code> (50.0%), and <code>Claude Opus 5</code> (43.5%). Comparing scores with general coding and broad science suites reveals a sharp separation between pipeline engineering (65%–82% gate completion) and domain biophysical validity (15%–67% end-to-end Pass@1).</p>
-        </div>
-      </div>
-    `;
-  }
-
-  const VALID_PAGES = new Set(["leaderboard", "tasks", "case-studies", "announcement", "run"]);
+  const VALID_PAGES = new Set(["leaderboard", "tasks", "case-studies", "blog", "run"]);
   function syncPageFromUrl() {
-    const h = (window.location.hash || "").replace(/^#\/?/, "").trim();
-    const q = new URLSearchParams(window.location.search).get("page") || "";
-    const target = VALID_PAGES.has(h) ? h : (VALID_PAGES.has(q) ? q : "");
-    if (target) state.page = target;
+    const url = new URL(location.href);
+    const hash = url.hash.replace(/^#\/?/, "").trim();
+    const query = url.searchParams.get("page");
+    const page = hash === "announcement" ? "blog" : hash;
+    if (query === "announcement") {
+      url.searchParams.delete("page");
+      history.replaceState(null, "", url);
+    }
+    const target = VALID_PAGES.has(page) ? page : query === "announcement" ? "blog" : query;
+    if (VALID_PAGES.has(target)) state.page = target;
+    if (hash === "announcement") pushPageHash("blog");
   }
   function pushPageHash(p) {
     const nextHash = p === "leaderboard" ? "" : "#" + p;
@@ -1132,9 +1160,9 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
   }
 
   // ---------------- Top-level Page Router ----------------
-  let casePage;
-  function renderAll() {
-    pushPageHash(state.page);
+  let activePage;
+  function renderAll(keepHash = false) {
+    if (!keepHash) pushPageHash(state.page);
     document.querySelectorAll("[data-nav-page]").forEach((btn) => {
       btn.classList.toggle("active", btn.getAttribute("data-nav-page") === state.page);
     });
@@ -1142,23 +1170,30 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
     const mainRoot = document.getElementById("app-root");
     if (!mainRoot) return;
 
-    if (casePage) {
-      casePage.abort();
-      casePage = null;
+    if (activePage) {
+      activePage.abort();
+      activePage = null;
       window.scrollTo(0, 0);
     }
-    if (state.page === "case-studies") {
+    if (state.page === "case-studies" || state.page === "blog") {
       window.scrollTo(0, 0);
-      casePage = new AbortController();
-      const { signal } = casePage;
-      mainRoot.innerHTML = '<p role="status">Loading case studies…</p>';
-      import("./cases/page.js?v=0.2.3")
-        .then(({ mount }) => !signal.aborted && mount(mainRoot, DATA.models, signal))
-        .catch((error) => {
-          if (signal.aborted) return;
-          console.error(error);
-          mainRoot.innerHTML = '<p role="alert">Could not load the case studies. Serve the site over HTTP and try again.</p>';
+      activePage = new AbortController();
+      const { signal } = activePage;
+      const blog = state.page === "blog";
+      const label = blog ? "technical report" : "case studies";
+      mainRoot.innerHTML = `<p role="status">Loading ${label}…</p>`;
+      const page = blog ? import("./blog/page.js?v=0.3.0") : import("./cases/page.js?v=0.3.0");
+      page.then(({ mount }) => {
+        if (signal.aborted) return;
+        return mount(mainRoot, DATA.models, signal, {
+          domains: DOMAINS, projectModels, renderMatrixView, renderParetoView, hideTooltip,
         });
+      }).catch((error) => {
+        if (signal.aborted) return;
+        activePage.abort();
+        console.error(error);
+        mainRoot.innerHTML = `<p role="alert">Could not load the ${label}. Serve the site over HTTP and try again.</p>`;
+      });
       return;
     }
     if (state.page === "tasks") {
@@ -1167,10 +1202,6 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
     }
     if (state.page === "run") {
       renderRunPage(mainRoot);
-      return;
-    }
-    if (state.page === "announcement") {
-      renderAnnouncementPage(mainRoot);
       return;
     }
 
@@ -1355,7 +1386,10 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
     window.addEventListener("hashchange", () => {
       const prev = state.page;
       syncPageFromUrl();
-      if (state.page !== prev) renderAll();
+      if (state.page !== prev) {
+        const reportLink = prev === "blog" && location.hash === "#leaderboard";
+        renderAll(reportLink);
+      }
     });
 
     renderAll();

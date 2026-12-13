@@ -1,6 +1,6 @@
-import { surface, inspect, meshQueue } from './renderer.js';
-import { rna, enzyme, dimer, disome, dimerParts, disomeParts, colors } from './structures.js';
-import { heatmaps } from './heatmaps.js';
+import { surface, inspect, meshQueue } from './renderer.js?v=0.3.0';
+import { rna, enzyme, dimer, disome, dimerParts, disomeParts, colors } from './structures.js?v=0.3.0';
+import { heatmaps } from './heatmaps.js?v=0.3.0';
 
 const icons = {
   play: 'M7 4l12 8-12 8Z',
@@ -101,7 +101,55 @@ function frontier(id) {
     <div class="cs-kicker">FRONTIER TASK ${id.toUpperCase()} <span>HELD OUT</span></div>
     <h2>${title}</h2><p>${intro}</p>
     <div class="cs-grid">
-      <article class="cs-card">
+      ${inspectorCard(id, title, modes)}
+    </div>
+  </section>`;
+}
+
+export function comparisons(data, models) {
+  const grid = (kind) => `<div class="cs-grid">${models.map((m, i) => card(m, kind, data, i)).join('')}</div>`;
+  const limit = data.limit.toFixed(2);
+  return {
+    rna: `<div class="cs-toolbar">
+        <div class="cs-key">Local lDDT <span>25</span><i class="cs-ramp"></i><span>88</span></div>
+        <small>${hint}</small>${spinAll}
+      </div>
+      ${grid('rna')}`,
+    enzyme: `<div class="cs-toolbar">
+        ${options('mode', [
+          ['assembly', 'Scaffold'],
+          ['site', 'Active site'],
+        ])}
+        <div class="cs-key">Offset <span>0.4</span><i class="cs-ramp reverse"></i><span>4.5 Å</span> <i class="cs-dot"></i>Target</div>
+        ${spinAll}
+      </div>
+      ${grid('enzyme')}
+      <p class="cs-caption">The four side chains are colored by functional-atom displacement after backbone alignment. Catalytic efficiency (kcat/KM, M⁻¹ s⁻¹) uses a log₁₀ bar across the assay range.</p>`,
+    micro: `<div class="cs-toolbar">
+        ${options('map', [
+          ['split', 'Split'],
+          ['observed', 'Experiment'],
+          ['predicted', 'Prediction'],
+        ])}
+        <div class="cs-key">Δ(WT − RAD21) <span>−${limit}</span><i class="cs-ramp diverge"></i><span>+${limit}</span></div>
+        <div class="cs-zoom">${button('minus', 'Zoom out on all maps', 'data-zoom=".6667"')}<span class="cs-scale"></span>${button('plus', 'Zoom in on all maps', 'data-zoom="1.5"')}${button('reset', 'Reset all maps', 'data-zoom="0"')}</div>
+      </div>
+      <div class="cs-grid">${models.map((m, i) => mapCard(m, data.models[i])).join('')}</div>
+      <p class="cs-caption">Hover or tap to compare smoothed Δ values at the same bins in all maps. Scroll to zoom and drag to pan. Both axes span bins 80–359 at 2 kb per bin. Pearson r uses the original query values.</p>`,
+  };
+}
+
+export function panelCard(letter, mode, title, values) {
+  return `<article class="cs-card" data-panel="${mode}">
+    <h3><b>${letter}</b><span>${title}</span>${button('expand', 'Enlarge panel ' + letter + ' · ' + title)}</h3>
+    ${stage(title)}
+    <div class="panel-metrics">${values.map((v) => `<span>${v}</span>`).join('')}</div>
+  </article>`;
+}
+
+export function inspectorCard(id, title, modes) {
+  const first = id === "f1";
+  return `<article class="cs-card">
         <div class="cs-view">
           <h3>${options('mode', modes)}${button('expand', 'Enlarge ' + id.toUpperCase())}</h3>
           ${stage(title)}
@@ -112,14 +160,11 @@ function frontier(id) {
           <select aria-label="Isolate a protein chain" ${first ? 'hidden' : ''}></select>
           <div class="cs-note"></div>
         </aside>
-      </article>
-    </div>
-  </section>`;
+      </article>`;
 }
 
 function content(data, models) {
-  const grid = (kind) => `<div class="cs-grid">${models.map((m, i) => card(m, kind, data, i)).join('')}</div>`;
-  const limit = data.limit.toFixed(2);
+  const grids = comparisons(data, models);
   return `<div class="cs-page">
     <div class="cs-heading">
       <div><h1 class="hero-title">CASE <span class="hero-title-accent">STUDIES</span></h1>
@@ -138,42 +183,19 @@ function content(data, models) {
       <div class="cs-kicker">CASE 01 <b>RNA</b> <span>T031</span> <span>Blind target <strong>t71</strong></span></div>
       <h2>3D RNA Ensemble Quality Assessment & Fold Selection</h2>
       <p>Qwen4-Max chose the best fold among these eight picks, ranking third out of ${data.folds} candidates by global lDDT (higher is closer to the reference). Yet only GPT-6.2 Astra and Gemini 4 Carbon solve the full task once cross-target generalization, uncertainty calibration, and 3D rotation invariance are tested.</p>
-      <div class="cs-toolbar">
-        <div class="cs-key">Local lDDT <span>25</span><i class="cs-ramp"></i><span>88</span></div>
-        <small>${hint}</small>${spinAll}
-      </div>
-      ${grid('rna')}
+      ${grids.rna}
     </section>
     <section class="cs-study" data-study="enzyme">
       <div class="cs-kicker">CASE 02 <b>PROTEIN</b> <span>T019</span> <span>Screening pool <strong>LYASE__selection_2</strong></span></div>
       <h2>De Novo Enzyme Catalytic-Array Scaffold Selection</h2>
       <p>LYASE_29 (1.82 Å) and LYASE_33 (1.84 Å) have nearly identical active-site RMSDs, yet differ by <strong>1,200×</strong> in catalytic efficiency (kcat/KM = 282 vs. 0.234 M⁻¹ s⁻¹).</p>
-      <div class="cs-toolbar">
-        ${options('mode', [
-          ['assembly', 'Scaffold'],
-          ['site', 'Active site'],
-        ])}
-        <div class="cs-key">Offset <span>0.4</span><i class="cs-ramp reverse"></i><span>4.5 Å</span> <i class="cs-dot"></i>Target</div>
-        ${spinAll}
-      </div>
-      ${grid('enzyme')}
-      <p class="cs-caption">The four side chains are colored by functional-atom displacement after backbone alignment. Catalytic efficiency (kcat/KM, M⁻¹ s⁻¹) uses a log₁₀ bar across the assay range.</p>
+      ${grids.enzyme}
     </section>
     <section class="cs-study" data-study="micro" data-mode="split">
       <div class="cs-kicker">CASE 03 <b>DNA</b> <span>T008</span> <span>Blind locus <strong>Q02</strong></span></div>
       <h2>Micro-C Cohesin Loop-Extrusion Perturbation & Virtual Insulator Map</h2>
       <p>Compare experimental changes (upper right) with blind predictions (lower left). Gemini 4 Carbon had the highest correlation across ${data.queries.toLocaleString('en-US')} queried bin pairs.</p>
-      <div class="cs-toolbar">
-        ${options('map', [
-          ['split', 'Split'],
-          ['observed', 'Experiment'],
-          ['predicted', 'Prediction'],
-        ])}
-        <div class="cs-key">Δ(WT − RAD21) <span>−${limit}</span><i class="cs-ramp diverge"></i><span>+${limit}</span></div>
-        <div class="cs-zoom">${button('minus', 'Zoom out on all maps', 'data-zoom=".6667"')}<span class="cs-scale"></span>${button('plus', 'Zoom in on all maps', 'data-zoom="1.5"')}${button('reset', 'Reset all maps', 'data-zoom="0"')}</div>
-      </div>
-      <div class="cs-grid">${models.map((m, i) => mapCard(m, data.models[i])).join('')}</div>
-      <p class="cs-caption">Hover or tap to compare smoothed Δ values at the same bins in all maps. Scroll to zoom and drag to pan. Both axes span bins 80–359 at 2 kb per bin. Pearson r uses the original query values.</p>
+      ${grids.micro}
     </section>
     <div class="cs-heading cs-front-title" data-study="frontier">
       <div><h2 class="hero-title">FRONTIER <span class="hero-title-accent">CASE STUDIES</span></h2>
@@ -213,6 +235,10 @@ const notes = {
       '78 of 82 contacts recovered',
       'Green links match the reference. Red marks 11 extra contacts and violet marks 4 missed contacts at the 12.5 Å cutoff. The Jaccard score was 0.839.',
     ],
+    swivel: [
+      'Trailing head swivel',
+      'The slate body anchors the two fits. Teal shows the flexible head and red shows the rigid monomer. Hover over the head to measure local displacement.',
+    ],
     channel: [
       'A 13-codon footprint',
       'The violet line connects channel landmarks, a schematic path through both subunits. Astra estimated a 230.15 Å contour and recovered the reference footprint of 13 codons.',
@@ -243,7 +269,7 @@ function inspector(section, id, data, view, change) {
     buttons.forEach((b) => b.setAttribute('aria-pressed', view.focus === b.dataset.part));
     select.value = view.focus.startsWith('m') ? '' : view.focus;
     const [title, text] = notes[id][view.mode];
-    section.querySelector('.cs-note').innerHTML =
+    view.card.querySelector('.cs-note').innerHTML =
       `<strong>${title}</strong><p>${text}</p><small>Select a colored part to isolate it. Select it again to restore the assembly.</small>`;
   };
 }
@@ -345,7 +371,7 @@ function controls(view, refresh) {
 
 function setup(section, id, data, signal, prepare) {
   const grid = section.querySelector('.cs-grid');
-  const dialog = document.querySelector('.cs-dialog');
+  const dialog = section.closest('.cs-page').querySelector('.cs-dialog');
   const group = section.querySelector('.cs-all');
   const factory = { rna, enzyme, f1: dimer, f2: disome }[id];
   const cache = new Map();
@@ -353,6 +379,7 @@ function setup(section, id, data, signal, prepare) {
     card,
     stage: card.querySelector('.cs-stage'),
     id: data.models?.[i][id],
+    fixedMode: card.dataset.panel,
     focus: '',
     yaw: 0,
     pitch: 0,
@@ -370,32 +397,38 @@ function setup(section, id, data, signal, prepare) {
       const on = !views.some((v) => v.play);
       views.forEach((v) => v.playing(on));
     };
+  // Fixed panels and the switchable inspector share one scissored surface and scene cache.
+  const inspectorView = views.find((v) => !v.id && !v.fixedMode);
+  function scene(view, mode, focus) {
+    if (focus) return factory(data, mode, focus);
+    const key = (view.id || '') + mode;
+    if (!cache.has(key)) cache.set(key, factory(view.id ? data[id][view.id] : data, mode, focus));
+    return cache.get(key);
+  }
   let updatePanel;
   const modes = section.querySelectorAll('[data-mode]');
   function change(mode, focus = '') {
     modes.forEach((b) => b.setAttribute('aria-pressed', b.dataset.mode === mode));
     for (const v of views) {
-      v.mode = mode;
+      if (v.fixedMode && v.scene) continue;
+      v.mode = v.fixedMode || mode;
       v.focus = focus;
-      if (v.id) {
-        const key = v.id + mode;
-        if (!cache.has(key)) cache.set(key, factory(data[id][v.id], mode));
-        v.scene = cache.get(key);
-      } else v.scene = factory(data, mode, focus);
+      v.scene = scene(v, v.mode, focus);
       v.reset();
     }
     updatePanel?.();
   }
   modes.forEach((b) => (b.onclick = () => change(b.dataset.mode)));
-  if (!group) updatePanel = inspector(section, id, data, views[0], change);
+  if (inspectorView) updatePanel = inspector(section, id, data, inspectorView, change);
   for (const view of views) {
     controls(view, refresh);
     const expand = view.card.querySelector('[data-action=expand]');
     expand.onclick = () => {
       const marker = document.createElement('div');
       marker.style.height = view.card.offsetHeight + 'px';
+      if (view === inspectorView) marker.style.gridColumn = '1 / -1';
       view.card.replaceWith(marker);
-      dialog.className = 'cs-dialog' + (group ? '' : ' cs-front');
+      dialog.className = 'cs-dialog' + (view === inspectorView ? ' cs-front' : '');
       dialog.append(view.card);
       dialog.showModal();
       relocate(view, dialog);
@@ -422,12 +455,16 @@ function setup(section, id, data, signal, prepare) {
   change('assembly');
 }
 
-export async function mount(root, catalog, signal) {
+export function mount(root, catalog, signal) {
+  return mountStudies(root, catalog, signal, content);
+}
+
+export async function mountStudies(root, catalog, signal, layout) {
   if (!document.getElementById('cs-css')) {
     const link = document.createElement('link');
     link.id = 'cs-css';
     link.rel = 'stylesheet';
-    link.href = new URL('page.css?v=0.2.3', import.meta.url);
+    link.href = new URL('page.css?v=0.3.0', import.meta.url);
     document.head.append(link);
   }
   async function load(file) {
@@ -440,7 +477,7 @@ export async function mount(root, catalog, signal) {
   );
   const data = await load('studies.json');
   if (signal.aborted) return;
-  root.innerHTML = content(data, models);
+  root.innerHTML = layout(data, models);
   const section = (id) => root.querySelector(`[data-study="${id}"]`);
   root.querySelectorAll('[data-jump]').forEach((b) => (b.onclick = () => section(b.dataset.jump).scrollIntoView()));
   const prepare = meshQueue(signal);
