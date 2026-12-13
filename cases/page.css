@@ -184,10 +184,27 @@
 .cs-map output { display: block; margin: 4px auto 12px; }
 .cs-front-title { border-top: 2px solid var(--ink); padding-top: 42px; scroll-margin-top: 62px; }
 .cs-front { --domain: var(--domain-crossmodal); }
-.cs-front .cs-grid { display: block; margin-top: 22px; }
-.cs-front .cs-card { display: grid; grid-template-columns: minmax(0,1fr) 310px; }
-.cs-front .cs-stage { height: clamp(370px,36vw,490px); }
-.cs-front .cs-tools output { font-size: 12px; }
+.cs-front .cs-toolbar small { margin-left: 0; }
+.cs-front .cs-all { margin-left: auto; }
+.cs-front .cs-grid { margin-top: 12px; }
+.cs-front .cs-card:not([data-panel]) { display: grid; grid-template-columns: minmax(0,1fr) 310px; grid-column: 1 / -1; }
+.cs-front .cs-card[data-panel] { display: flex; flex-direction: column; }
+[data-panel] h3 { min-height: 62px; font-size: 14px; line-height: 1.35; }
+[data-panel] h3 span { flex: 1; }
+[data-panel] h3 b { font: 500 17px var(--font-mono); color: var(--domain-crossmodal); margin-right: 8px; }
+.cs-grid [data-panel] .cs-stage { height: clamp(195px, 17vw, 230px); flex: 1 0 auto; }
+[data-panel] .cs-tools output { height: 48px; font-size: 10.5px; overflow-wrap: anywhere; }
+.panel-metrics {
+  background: color-mix(in srgb,var(--card) 54%,var(--background));
+  padding: 11px 15px;
+  display: grid;
+  gap: 4px;
+  font: 500 12px/1.45 var(--font-mono);
+  border-top: 1px solid var(--border-subtle);
+}
+.panel-metrics span:first-child { color: var(--teal); }
+.cs-front .cs-card:not([data-panel]) .cs-stage { height: clamp(370px,36vw,490px); }
+.cs-front .cs-card:not([data-panel]) .cs-tools output { font-size: 12px; }
 .cs-front aside {
   padding: 24px 21px;
   background: color-mix(in srgb,var(--secondary) 48%,var(--card));
@@ -219,7 +236,9 @@
 .cs-dialog::backdrop { background: #0c101bb0; }
 .cs-dialog .cs-stage { height: min(65dvh,700px); }
 .cs-dialog .cs-tools output { font-size: 13px; }
-.cs-dialog.cs-front { width: min(96vw,1260px); }
+.cs-dialog.cs-front, .cs-dialog:has([data-panel]) { width: min(96vw,1260px); }
+.cs-dialog [data-panel] .cs-stage { height: max(240px, calc(92dvh - 238px)); }
+.cs-dialog [data-panel] .panel-metrics { display: flex; flex-wrap: wrap; gap: 6px 25px; }
 body:has(.cs-dialog[open]) { overflow: hidden; }
 
 @media(max-width:1030px) {
@@ -234,12 +253,13 @@ body:has(.cs-dialog[open]) { overflow: hidden; }
 @media(max-width:800px) {
   .cs-page { padding-top: 26px; }
   .cs-study, .cs-front-title { scroll-margin-top: 84px; }
-  .cs-front .cs-card { display: block; }
+  .cs-front .cs-card:not([data-panel]) { display: block; }
   .cs-front aside { border: none; border-top: 1px solid var(--line); padding: 18px; }
-  .cs-front .cs-stage { height: min(70vw,370px); }
-  .cs-front .cs-tools output { font-size: 10px; }
+  .cs-front .cs-card:not([data-panel]) .cs-stage { height: min(70vw,370px); }
+  .cs-front .cs-grid [data-panel] .cs-stage { height: min(65vw, 285px); }
+  .cs-front .cs-tools output { font-size: 10px; overflow-wrap: anywhere; }
   .cs-page .cs-options button { font-size: 12px; padding: 6px 8px; }
-  .cs-front .cs-tools output { height: 43px; }
+  .cs-front .cs-card:not([data-panel]) .cs-tools output { height: 43px; }
   .cs-zoom { margin: 0; }
   .cs-front .cs-options { flex-wrap: wrap; }
 }

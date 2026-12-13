@@ -1,21 +1,7 @@
-import { comparisons, inspectorCard, panelCard } from '../cases/page.js?v=0.3.1';
-
-const panels = {
-  f1: [
-    ['assembly', 'Dimer', 'Mask-Free 2.99 Å Articulated Dimer', ['FSC 2.99 Å', 'Cα RMSD 0.03 / 0.41 Å', 'Hinge 1.34 Å']],
-    ['hinge', 'Hinge', 'De Novo Residue-112 Hinge Closure', ['Pivot Res 112', 'Closure 7.37 → 0.03 Å', 'Open (violet) vs. Holo']],
-    ['trace', 'Trace', 'Difference-Density R-Loop Trace & Pockets', ['197 Trace Pts', 'Core 1.46 Å', 'Pockets 1.18 Å']],
-    ['interface', 'Interface', 'Binding Groove vs. Overhang Dropout', ['Groove AUROC 0.948', 'Coverage 3.43 Å', 'Gate ≤ 2.40 Å (Fail)']],
-  ],
-  f2: [
-    ['assembly', 'Disome', '60-Chain 4-Module Disome Registration', ['Body 0.04–0.06 Å', 'Head 1.06–1.20 Å', '60S Clutter Rejected']],
-    ['interface', 'Contacts', 'Dual-Bridge 40S–40S Collision Interface', ['78 / 82 Contacts', 'Jaccard 0.839', 'RACK1–uS3 & eS1–uS4']],
-    ['swivel', 'Head swivel', 'Trailing 40S Intrasubunit Head Swivel', ['Swivel Δθ 2.40°', 'Truth 1.82°', 'Teal (Flex) vs. Rigid']],
-    ['channel', 'mRNA path', 'De Novo 5′→3′ mRNA Path & Footprint', ['Contour 230.15 Å', 'Error 0.21 Å', 'Footprint L = 13 Codons']],
-  ],
-};
+import { comparisons, frontierPanels, inspectorCard, panelCard } from '../cases/page.js?v=0.3.2';
 
 function frontier(id, title, text) {
+  const items = frontierPanels[id];
   return `<section class="cs-study cs-front" data-study="${id}">
     <div class="prose">
       <div class="cs-kicker">Frontier Task ${id.toUpperCase()}</div>
@@ -27,8 +13,8 @@ function frontier(id, title, text) {
       <button class="cs-all" type="button"></button>
     </div>
     <div class="cs-grid">
-      ${panels[id].map(([mode, , name, metrics], i) => panelCard('ABCD'[i], mode, name, metrics)).join('')}
-      ${inspectorCard(id, title, panels[id])}
+      ${items.map(([mode, , name, metrics], i) => panelCard('ABCD'[i], mode, name, metrics)).join('')}
+      ${inspectorCard(id, title, items)}
     </div>
   </section>`;
 }

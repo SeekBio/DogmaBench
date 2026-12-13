@@ -1,6 +1,6 @@
-import { surface, inspect, meshQueue } from './renderer.js?v=0.3.0';
-import { rna, enzyme, dimer, disome, dimerParts, disomeParts, colors } from './structures.js?v=0.3.0';
-import { heatmaps } from './heatmaps.js?v=0.3.0';
+import { surface, inspect, meshQueue } from './renderer.js?v=0.3.2';
+import { rna, enzyme, dimer, disome, dimerParts, disomeParts, colors } from './structures.js?v=0.3.2';
+import { heatmaps } from './heatmaps.js?v=0.3.2';
 
 const icons = {
   play: 'M7 4l12 8-12 8Z',
@@ -77,6 +77,21 @@ function mapCard(m, d) {
   </article>`;
 }
 
+export const frontierPanels = {
+  f1: [
+    ['assembly', 'Dimer', 'Mask-Free 2.99 Å Articulated Dimer', ['FSC 2.99 Å', 'Cα RMSD 0.03 / 0.41 Å', 'Hinge 1.34 Å']],
+    ['hinge', 'Hinge', 'De Novo Residue-112 Hinge Closure', ['Pivot Res 112', 'Closure 7.37 → 0.03 Å', 'Open (violet) vs. Holo']],
+    ['trace', 'Trace', 'Difference-Density R-Loop Trace & Pockets', ['197 Trace Pts', 'Core 1.46 Å', 'Pockets 1.18 Å']],
+    ['interface', 'Interface', 'Binding Groove vs. Overhang Dropout', ['Groove AUROC 0.948', 'Coverage 3.43 Å', 'Gate ≤ 2.40 Å (Fail)']],
+  ],
+  f2: [
+    ['assembly', 'Disome', '60-Chain 4-Module Disome Registration', ['Body 0.04–0.06 Å', 'Head 1.06–1.20 Å', '60S Clutter Rejected']],
+    ['interface', 'Contacts', 'Dual-Bridge 40S–40S Collision Interface', ['78 / 82 Contacts', 'Jaccard 0.839', 'RACK1–uS3 & eS1–uS4']],
+    ['swivel', 'Head swivel', 'Trailing 40S Intrasubunit Head Swivel', ['Swivel Δθ 2.40°', 'Truth 1.82°', 'Teal (Flex) vs. Rigid']],
+    ['channel', 'mRNA path', 'De Novo 5′→3′ mRNA Path & Footprint', ['Contour 230.15 Å', 'Error 0.21 Å', 'Footprint L = 13 Codons']],
+  ],
+};
+
 function frontier(id) {
   const first = id === 'f1';
   const title = first
@@ -85,23 +100,16 @@ function frontier(id) {
   const intro = first
     ? 'Fit a hinged dimer to cryo-EM maps, infer dual-spacer guide rules and locate cleavage sites from sequencing reads.'
     : 'Register two collided 40S subunits, model ribosome traffic with TASEP and redesign mRNA under sequence constraints.';
-  const modes = first
-    ? [
-        ['assembly', 'Dimer'],
-        ['hinge', 'Hinge'],
-        ['trace', 'Trace'],
-        ['interface', 'Interface'],
-      ]
-    : [
-        ['assembly', 'Disome'],
-        ['interface', 'Contacts'],
-        ['channel', 'mRNA path'],
-      ];
+  const items = frontierPanels[id];
   return `<section class="cs-study cs-front" data-study="${id}">
     <div class="cs-kicker">FRONTIER TASK ${id.toUpperCase()} <span>HELD OUT</span></div>
     <h2>${title}</h2><p>${intro}</p>
+    <div class="cs-toolbar">
+      <small>${hint}</small>${spinAll}
+    </div>
     <div class="cs-grid">
-      ${inspectorCard(id, title, modes)}
+      ${items.map(([mode, , name, vals], i) => panelCard('ABCD'[i], mode, name, vals)).join('')}
+      ${inspectorCard(id, title, items)}
     </div>
   </section>`;
 }
@@ -464,7 +472,7 @@ export async function mountStudies(root, catalog, signal, layout) {
     const link = document.createElement('link');
     link.id = 'cs-css';
     link.rel = 'stylesheet';
-    link.href = new URL('page.css?v=0.3.0', import.meta.url);
+    link.href = new URL('page.css?v=0.3.2', import.meta.url);
     document.head.append(link);
   }
   async function load(file) {
