@@ -57,6 +57,7 @@
   text-wrap: balance;
 }
 .cs-study p { font-size: 15px; line-height: 1.55; color: var(--soft); margin: 0; }
+.cs-study p strong { color: var(--foreground); font-weight: 600; }
 .cs-study .cs-caption { font-size: 13px; margin-top: 13px; }
 .cs-toolbar { flex-wrap: wrap; gap: 12px 24px; margin: 19px 0 13px; }
 .cs-key { font-size: 13px; font-weight: 500; gap: 8px; }
@@ -142,7 +143,14 @@
 .cs-metrics dt { font-size: 12px; color: var(--soft); }
 .cs-metrics dd { margin: 4px 0 0; font: 500 14px var(--font-mono); }
 .cs-metrics div:last-child { text-align: right; }
-.cs-metrics div:last-child dd, .cs-corr { color: var(--domain); }
+.cs-metrics div:last-child:not(.cs-eff) dd, .cs-corr { color: var(--domain); }
+.cs-metrics .cs-eff dd { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.cs-metrics .cs-eff-high dd { color: var(--teal); font-weight: 700; }
+.cs-metrics .cs-eff-mid dd { color: var(--domain); font-weight: 600; }
+.cs-metrics .cs-eff-low dd { color: var(--domain-crossmodal); font-weight: 500; }
+.cs-metrics .cs-eff-dead dd { color: var(--faint-foreground); font-weight: 400; }
+.cs-logbar { width: 64px; height: 4px; border-radius: 2px; background: var(--bar-track); overflow: hidden; display: block; }
+.cs-logbar b { display: block; height: 100%; border-radius: 2px; background: currentColor; }
 .cs-map h3 { padding: 13px; flex-wrap: wrap; }
 .cs-corr { font: 500 12px var(--font-mono); }
 .cs-plot {

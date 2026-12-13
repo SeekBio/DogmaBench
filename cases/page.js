@@ -23,7 +23,7 @@ const brand = (m) =>
 const spinAll = '<button class="cs-all" type="button"></button>';
 const hint = 'Drag to rotate · Scroll or pinch to zoom · Hover to inspect';
 const metrics = (rows) =>
-  `<dl class="cs-metrics">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
+  `<dl class="cs-metrics">${rows.map(([k, v, c]) => `<div${c ? ` class="${c}"` : ''}><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
 const stage = (
   label,
 ) => `<div class="cs-stage" tabindex="0" role="group" aria-label="${label}. Arrow keys rotate, plus and minus zoom, space toggles rotation, zero resets."></div>
@@ -31,6 +31,20 @@ const stage = (
     ${button('pause', 'Pause rotation')}<output></output>
     ${button('minus', 'Zoom out')}${button('plus', 'Zoom in')}${button('reset', 'Reset view')}
   </div>`;
+
+const LOG_MIN = Math.log10(0.02);
+const LOG_SPAN = Math.log10(300) - LOG_MIN;
+
+function effCell(eff) {
+  const val = Number(eff.toPrecision(3));
+  const tier = eff >= 100 ? 'high' : eff >= 5 ? 'mid' : eff >= 0.1 ? 'low' : 'dead';
+  const pct = Math.round(Math.max(6, Math.min(100, ((Math.log10(Math.max(eff, 0.02)) - LOG_MIN) / LOG_SPAN) * 100)));
+  return [
+    'kcat/KM',
+    `<span>${val}</span><i class="cs-logbar" aria-hidden="true"><b style="width:${pct}%"></b></i>`,
+    `cs-eff cs-eff-${tier}`,
+  ];
+}
 
 function card(m, kind, data, i) {
   const id = data.models[i][kind],
@@ -45,7 +59,7 @@ function card(m, kind, data, i) {
       : [
           ['Design', id],
           ['RMSD', entry.rmsd.toFixed(2) + ' Å'],
-          ['kcat/KM', Number(entry.eff.toPrecision(3))],
+          effCell(entry.eff),
         ];
   return `<article class="cs-card">
     <h3>${brand(m)}${button('expand', 'Enlarge ' + m.model + ' structure')}</h3>
@@ -123,7 +137,7 @@ function content(data, models) {
     <section class="cs-study" data-study="rna">
       <div class="cs-kicker">CASE 01 <b>RNA</b> <span>T031</span> <span>Blind target <strong>t71</strong></span></div>
       <h2>3D RNA Ensemble Quality Assessment & Fold Selection</h2>
-      <p>Qwen4-Max chose the best fold among these eight picks. It ranked third out of ${data.folds} candidates by global lDDT. Higher scores mean a closer match to the reference.</p>
+      <p>Qwen4-Max chose the best fold among these eight picks, ranking third out of ${data.folds} candidates by global lDDT (higher is closer to the reference). Yet only GPT-6.2 Astra and Gemini 4 Carbon solve the full task once cross-target generalization, uncertainty calibration, and 3D rotation invariance are tested.</p>
       <div class="cs-toolbar">
         <div class="cs-key">Local lDDT <span>25</span><i class="cs-ramp"></i><span>88</span></div>
         <small>${hint}</small>${spinAll}
@@ -133,7 +147,7 @@ function content(data, models) {
     <section class="cs-study" data-study="enzyme">
       <div class="cs-kicker">CASE 02 <b>PROTEIN</b> <span>T019</span> <span>Screening pool <strong>LYASE__selection_2</strong></span></div>
       <h2>De Novo Enzyme Catalytic-Array Scaffold Selection</h2>
-      <p>LYASE_29 and LYASE_33 have nearly identical array RMSDs, yet LYASE_29 is over 1,200 times as efficient in the assay.</p>
+      <p>LYASE_29 (1.82 Å) and LYASE_33 (1.84 Å) have nearly identical active-site RMSDs, yet differ by <strong>1,200×</strong> in catalytic efficiency (kcat/KM = 282 vs. 0.234 M⁻¹ s⁻¹).</p>
       <div class="cs-toolbar">
         ${options('mode', [
           ['assembly', 'Scaffold'],
@@ -143,7 +157,7 @@ function content(data, models) {
         ${spinAll}
       </div>
       ${grid('enzyme')}
-      <p class="cs-caption">The four side chains are colored by functional-atom displacement after backbone alignment. Catalytic efficiency (kcat/KM) is in M⁻¹ s⁻¹.</p>
+      <p class="cs-caption">The four side chains are colored by functional-atom displacement after backbone alignment. Catalytic efficiency (kcat/KM, M⁻¹ s⁻¹) uses a log₁₀ bar across the assay range.</p>
     </section>
     <section class="cs-study" data-study="micro" data-mode="split">
       <div class="cs-kicker">CASE 03 <b>DNA</b> <span>T008</span> <span>Blind locus <strong>Q02</strong></span></div>
@@ -413,7 +427,7 @@ export async function mount(root, catalog, signal) {
     const link = document.createElement('link');
     link.id = 'cs-css';
     link.rel = 'stylesheet';
-    link.href = new URL('page.css', import.meta.url);
+    link.href = new URL('page.css?v=0.2.3', import.meta.url);
     document.head.append(link);
   }
   async function load(file) {

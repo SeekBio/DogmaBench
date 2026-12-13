@@ -1152,7 +1152,7 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
       casePage = new AbortController();
       const { signal } = casePage;
       mainRoot.innerHTML = '<p role="status">Loading case studies…</p>';
-      import("./cases/page.js")
+      import("./cases/page.js?v=0.2.3")
         .then(({ mount }) => !signal.aborted && mount(mainRoot, DATA.models, signal))
         .catch((error) => {
           if (signal.aborted) return;
