@@ -38,7 +38,7 @@ const landscape = `
 
 const authors = [
   ['Xiangyu Wen', 1], ['Ruizhe Chen', 2], ['Hengrui Gu', 1], ['Haowen Xu', 2], ['Xuchen Li', 1],
-  ['Yujing Bian', 1], ['Wenlong Zhang', 2], ['Kun Li', 2], ['Kaixiong Zhou', 1],
+  ['Yujing Bian', 1], ['Kun Li', 2], ['Xia Hu', 2], ['Wenlong Zhang', 2], ['Kaixiong Zhou', 1],
 ];
 
 const sections = [
