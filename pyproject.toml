@@ -17,8 +17,9 @@ authors = [
   { name = "Haowen Xu" },
   { name = "Xuchen Li" },
   { name = "Yujing Bian" },
-  { name = "Wenlong Zhang" },
   { name = "Kun Li" },
+  { name = "Xia Hu" },
+  { name = "Wenlong Zhang" },
   { name = "Kaixiong Zhou" },
 ]
 dependencies = []

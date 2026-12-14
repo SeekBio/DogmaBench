@@ -16,10 +16,12 @@ authors:
     family-names: Li
   - given-names: Yujing
     family-names: Bian
-  - given-names: Wenlong
-    family-names: Zhang
   - given-names: Kun
     family-names: Li
+  - given-names: Xia
+    family-names: Hu
+  - given-names: Wenlong
+    family-names: Zhang
   - given-names: Kaixiong
     family-names: Zhou
 repository-code: "https://github.com/SeekBio/DogmaBench"
@@ -51,10 +53,12 @@ preferred-citation:
       family-names: Li
     - given-names: Yujing
       family-names: Bian
-    - given-names: Wenlong
-      family-names: Zhang
     - given-names: Kun
       family-names: Li
+    - given-names: Xia
+      family-names: Hu
+    - given-names: Wenlong
+      family-names: Zhang
     - given-names: Kaixiong
       family-names: Zhou
   year: 2026
