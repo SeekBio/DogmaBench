@@ -155,7 +155,7 @@
         if (rec.tools != null) { toolsSum += rec.tools; toolsN++; }
       }
 
-      // Scale total cost/tokens cleanly when a few tasks had missing raw token logs (e.g. hydrogen 42/46)
+      // Scale total cost/tokens over observed non-null cells (hydrogen 42/46, carbon 37/46)
       const meanCost = costN > 0 ? costSum / costN : null;
       const totalCost = meanCost != null ? meanCost * total : null;
       const meanTok = tokN > 0 ? tokSum / tokN : null;
@@ -1182,7 +1182,7 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
       const blog = state.page === "blog";
       const label = blog ? "technical report" : "case studies";
       mainRoot.innerHTML = `<p role="status">Loading ${label}…</p>`;
-      const page = blog ? import("./blog/page.js?v=0.3.3") : import("./cases/page.js?v=0.3.3");
+      const page = blog ? import("./blog/page.js?v=0.3.4") : import("./cases/page.js?v=0.3.4");
       page.then(({ mount }) => {
         if (signal.aborted) return;
         return mount(mainRoot, DATA.models, signal, {
