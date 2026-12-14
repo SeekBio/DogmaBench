@@ -10,10 +10,12 @@ authors:
     family-names: Chen
   - given-names: Hengrui
     family-names: Gu
-  - given-names: Xuchen
-    family-names: Li
   - given-names: Haowen
     family-names: Xu
+  - given-names: Xuchen
+    family-names: Li
+  - given-names: Yujing
+    family-names: Bian
   - given-names: Wenlong
     family-names: Zhang
   - given-names: Kun
@@ -43,10 +45,12 @@ preferred-citation:
       family-names: Chen
     - given-names: Hengrui
       family-names: Gu
-    - given-names: Xuchen
-      family-names: Li
     - given-names: Haowen
       family-names: Xu
+    - given-names: Xuchen
+      family-names: Li
+    - given-names: Yujing
+      family-names: Bian
     - given-names: Wenlong
       family-names: Zhang
     - given-names: Kun
