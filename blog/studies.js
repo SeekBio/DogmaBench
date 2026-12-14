@@ -1,4 +1,4 @@
-import { comparisons, frontierPanels, inspectorCard, panelCard } from '../cases/page.js?v=0.3.6';
+import { comparisons, frontierPanels, inspectorCard, panelCard } from '../cases/page.js?v=0.3.7';
 
 function frontier(id, title, text) {
   const items = frontierPanels[id];

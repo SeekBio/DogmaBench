@@ -1,7 +1,7 @@
-import { report } from './report.js?v=0.3.6';
-import { scaling } from './context.js?v=0.3.6';
-import { studies } from './studies.js?v=0.3.6';
-import { mountStudies } from '../cases/page.js?v=0.3.6';
+import { report } from './report.js?v=0.3.7';
+import { scaling } from './context.js?v=0.3.7';
+import { studies } from './studies.js?v=0.3.7';
+import { mountStudies } from '../cases/page.js?v=0.3.7';
 
 function charts(root, { domains, projectModels, renderMatrixView, renderParetoView, hideTooltip }, signal) {
   const matrix = root.querySelector('#blog-matrix');
@@ -87,6 +87,24 @@ function resources(root) {
   root.querySelector('[aria-controls="cite-modal"]').onclick = () => {
     document.getElementById('cite-modal').classList.add('open');
   };
+  const stage = root.querySelector('.video-stage');
+  if (stage) {
+    const video = stage.querySelector('video');
+    const playBtn = stage.querySelector('.video-play');
+    const startVideo = () => {
+      stage.classList.add('is-started');
+      video.controls = true;
+      video.play().catch(() => {});
+    };
+    playBtn.onclick = startVideo;
+    video.onclick = () => {
+      if (!stage.classList.contains('is-started')) startVideo();
+    };
+    video.addEventListener('play', () => {
+      stage.classList.add('is-started');
+      video.controls = true;
+    });
+  }
   const zoom = root.querySelector('.report-zoom');
   const image = zoom.querySelector('img');
   root.querySelectorAll('.report-paper button').forEach((b) => {

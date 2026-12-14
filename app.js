@@ -1182,7 +1182,7 @@ python3 eval/scientific_completion.py --trial-dir &lt;path/to/trial&gt; --task-d
       const blog = state.page === "blog";
       const label = blog ? "technical report" : "case studies";
       mainRoot.innerHTML = `<p role="status">Loading ${label}…</p>`;
-      const page = blog ? import("./blog/page.js?v=0.3.6") : import("./cases/page.js?v=0.3.6");
+      const page = blog ? import("./blog/page.js?v=0.3.7") : import("./cases/page.js?v=0.3.7");
       page.then(({ mount }) => {
         if (signal.aborted) return;
         return mount(mainRoot, DATA.models, signal, {
