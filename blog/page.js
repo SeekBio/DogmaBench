@@ -1,7 +1,7 @@
-import { report } from './report.js?v=0.3.2';
-import { scaling } from './context.js?v=0.3.2';
-import { studies } from './studies.js?v=0.3.2';
-import { mountStudies } from '../cases/page.js?v=0.3.2';
+import { report } from './report.js?v=0.3.3';
+import { scaling } from './context.js?v=0.3.3';
+import { studies } from './studies.js?v=0.3.3';
+import { mountStudies } from '../cases/page.js?v=0.3.3';
 
 function charts(root, { domains, projectModels, renderMatrixView, renderParetoView, hideTooltip }, signal) {
   const matrix = root.querySelector('#blog-matrix');

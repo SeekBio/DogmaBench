@@ -36,7 +36,7 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  width: min(100%, 560px);
+  width: min(100%, 660px);
   margin: auto;
   gap: 6px 20px;
   font: 500 14.5px/1.45 var(--font-sans);
