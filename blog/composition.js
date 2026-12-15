@@ -205,12 +205,6 @@ function buildTable() {
           </tr>
         </thead>
         ${rows}
-        <tfoot>
-          <tr>
-            <th scope="row" colspan="2">Total Canonical Suite <span>(+ 13 archived development tasks)</span></th>
-            <td class="num"><b>46</b></td>
-          </tr>
-        </tfoot>
       </table>
     </div>`;
 }

@@ -440,7 +440,7 @@ body:has(.report) .chart-tooltip { max-width: min(300px, calc(100vw - 16px)); ov
   font: 500 9.4px var(--font-mono);
   fill: var(--muted-foreground);
 }
-.report .comp-table-wrap { overflow-x: auto; }
+.report .comp-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 7px; }
 .report .comp-table {
   width: 100%;
   border-collapse: collapse;
@@ -458,7 +458,7 @@ body:has(.report) .chart-tooltip { max-width: min(300px, calc(100vw - 16px)); ov
   border-bottom: 1px solid var(--border);
 }
 .report .comp-table .num { text-align: right; }
-.report .comp-table tbody { border-bottom: 1px solid var(--border); }
+.report .comp-table tbody + tbody { border-top: 1px solid var(--border); }
 .report .comp-row + .comp-row td { border-top: 1px solid var(--border-subtle); }
 .report .comp-mod-cell {
   width: 158px;
