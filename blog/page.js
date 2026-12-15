@@ -1,7 +1,8 @@
-import { report } from './report.js?v=0.3.7';
-import { scaling } from './context.js?v=0.3.7';
-import { studies } from './studies.js?v=0.3.7';
-import { mountStudies } from '../cases/page.js?v=0.3.7';
+import { report } from './report.js?v=0.3.8';
+import { scaling } from './context.js?v=0.3.8';
+import { mountComposition } from './composition.js?v=0.3.8';
+import { studies } from './studies.js?v=0.3.8';
+import { mountStudies } from '../cases/page.js?v=0.3.8';
 
 function charts(root, { domains, projectModels, renderMatrixView, renderParetoView, hideTooltip }, signal) {
   const matrix = root.querySelector('#blog-matrix');
@@ -121,6 +122,7 @@ function resources(root) {
 export async function mount(root, catalog, signal, helpers) {
   root.innerHTML = report;
   resources(root);
+  mountComposition(root.querySelector('#blog-composition'));
   charts(root, helpers, signal);
   const loading = mountStudies(root.querySelector('#blog-studies'), catalog, signal, studies);
   navigation(root, signal, loading.then(() => true, () => false));
