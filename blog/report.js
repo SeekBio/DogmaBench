@@ -58,8 +58,8 @@ const header = `
     </div>
     <div class="resources">
       <a href="https://github.com/SEEK-Bio/DogmaBench" target="_blank" rel="noreferrer">Code & Tasks</a>
-      <a href="https://huggingface.co/datasets/SeekBio/DogmaBench" target="_blank" rel="noreferrer">Hugging Face Dataset</a>
-      <a href="https://huggingface.co/datasets/SeekBio/DogmaBench-Trajectories" target="_blank" rel="noreferrer">1,012 Agent Trajectories</a>
+      <a href="https://huggingface.co/datasets/SEEK-Bio/DogmaBench" target="_blank" rel="noreferrer">Hugging Face Dataset</a>
+      <a href="https://huggingface.co/datasets/SEEK-Bio/DogmaBench-Trajectories" target="_blank" rel="noreferrer">1,012 Agent Trajectories</a>
       <a href="#leaderboard">Interactive Leaderboard</a>
       <button type="button" aria-controls="cite-modal" aria-haspopup="dialog">Cite</button>
     </div>
@@ -75,7 +75,7 @@ const overview = `
     </div>
     <figure class="report-video">
       <div class="video-stage">
-        <video preload="metadata" playsinline poster="assets/demo_poster.jpg" src="https://huggingface.co/datasets/SeekBio/DogmaBench/resolve/main/assets/dogmabench_launch_demo_v2.mp4"></video>
+        <video preload="metadata" playsinline poster="assets/demo_poster.jpg" src="https://huggingface.co/datasets/SEEK-Bio/DogmaBench/resolve/main/assets/dogmabench_launch_demo_v2.mp4"></video>
         <button type="button" class="video-play" aria-label="Play DogmaBench overview video">
           <span class="video-play-icon" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.8-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z"/></svg>
