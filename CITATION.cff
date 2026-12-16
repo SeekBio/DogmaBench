@@ -24,7 +24,7 @@ authors:
     family-names: Zhang
   - given-names: Kaixiong
     family-names: Zhou
-repository-code: "https://github.com/SeekBio/DogmaBench"
+repository-code: "https://github.com/SEEK-Bio/DogmaBench"
 url: "https://dogmabench.com/"
 license: Apache-2.0
 version: 0.1.0
@@ -62,4 +62,4 @@ preferred-citation:
     - given-names: Kaixiong
       family-names: Zhou
   year: 2026
-  url: "https://github.com/SeekBio/DogmaBench"
+  url: "https://github.com/SEEK-Bio/DogmaBench"

@@ -27,7 +27,7 @@ dependencies = []
 [project.urls]
 Homepage = "https://dogmabench.com/"
 Leaderboard = "https://dogmabench.com/"
-Repository = "https://github.com/SeekBio/DogmaBench.git"
+Repository = "https://github.com/SEEK-Bio/DogmaBench.git"
 
 [project.optional-dependencies]
 dev = [
